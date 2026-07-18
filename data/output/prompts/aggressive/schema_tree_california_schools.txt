@@ -1,0 +1,524 @@
+database california_schools
+profile aggressive
+collection county_equity_assessment_panels
+  _id:string
+  county:string
+  districts_by_district_key:object
+    <DELIMITED_KEY#v1>:object [missing=90.55%]
+      active_school_count:integer
+      assessment_summary:object
+        ge_1500:integer
+        ge_1500_rate:null|number [missing=52.37%]
+        presence_state:string
+        record_count:integer
+        tested:integer
+      district:string
+      equity_by_academic_year:object
+        2014-2015:object [presence=99.8%]
+          enrollment_k12:number
+          free_meal_count_k12:number
+          frpm_count_k12:number
+          frpm_pct_k12:number
+          presence_state:string
+          school_count:integer
+      school_count:integer
+    <DELIMITED_KEY#v2>:object [missing=89.73%]
+      active_school_count:integer
+      assessment_summary:object
+        ge_1500:integer
+        ge_1500_rate:null [missing=100.0%]
+        presence_state:string
+        record_count:integer
+        tested:integer
+      district:string
+      equity_by_academic_year:object
+      school_count:integer
+  sat_frpm_readiness_by_record_type:object
+    D -> @sch_8be75429b04c
+    S -> @sch_8be75429b04c
+  schema_state:object
+    county_locale_panel:string
+    districts:string
+    sat:string
+    student_level_demographics:string
+collection district_rollups
+  _id:string
+  assessment_by_record_type:object
+    D:array [missing=64.2%]
+      []:object
+        cds:string
+        county_name:string
+        district_name:string
+        enroll12:integer
+        readiness:object
+          ge_1500_rate:number [missing=6.98%]
+          num_ge_1500:integer [missing=19.55%]
+        record_type:string
+        school_name:object
+          presence_state:string
+          value -> @sch_8738ab7a5560
+        scores:object
+          math:integer [missing=19.55%]
+          reading:integer [missing=19.55%]
+          score_presence_state:string
+          writing:integer [missing=19.55%]
+        tested:integer
+    S:array [missing=65.5%]
+      []:object
+        cds:string
+        county_name:string
+        district_name:string
+        enroll12:integer
+        readiness:object
+          ge_1500_rate:number [missing=11.78%]
+          num_ge_1500:integer [missing=31.92%]
+        record_type:string
+        school_name -> @sch_5aab1e7c0224
+        scores:object
+          math:integer [missing=31.92%]
+          reading:integer [missing=31.92%]
+          score_presence_state:string
+          writing:integer [missing=31.92%]
+        tested:integer
+  district_identity:object
+    county:string
+    district:string
+    district_key:string
+    source_state:string
+  equity_by_academic_year:object
+    2014-2015:object [missing=29.2%]
+      enrollment_k12:number
+      free_meal_count_k12:number
+      frpm_count_k12:number
+      frpm_pct_k12:number
+      presence_state:string
+      school_count:integer
+  panel_views:array
+    []:object
+      panel:string
+  program_mix:object
+    charter_count:integer
+    closed_count:integer
+    magnet_count:integer
+    presence_state:string
+    virtual_count:integer
+  schema_state:object
+    frpm:string
+    sat:string
+    schools:string
+    student_level_demographics:string
+collection school_profiles
+  _id:string
+  _provenance:object
+    source_keys:object
+      CDSCode:string
+      county:string
+      district:string
+    source_tables:array
+      []:string
+  assessment_panels:object
+    readiness_summary:object
+      ge_1500:integer
+      ge_1500_rate:number [missing=90.0%]
+      presence_state:string
+      record_count:integer
+      tested:integer
+    sat_by_record_type:object
+      D:array [missing=97.1%]
+        []:object
+          cds:string
+          county_name:string
+          district_name:string
+          enroll12:integer
+          readiness:object
+            ge_1500_rate:number [missing=10.71%]
+            num_ge_1500:integer [missing=17.86%]
+          record_type:string
+          school_name:object
+            presence_state:string
+            value -> @sch_8738ab7a5560
+          scores:object
+            math:integer [missing=17.86%]
+            reading:integer [missing=17.86%]
+            score_presence_state:string
+            writing:integer [missing=17.86%]
+          tested:integer
+      S:array [missing=91.09%]
+        []:object
+          cds:string
+          county_name:string
+          district_name:string
+          enroll12:integer
+          readiness:object
+            ge_1500_rate:number [missing=15.73%]
+            num_ge_1500:integer [missing=35.96%]
+          record_type:string
+          school_name -> @sch_5aab1e7c0224
+          scores:object
+            math:integer [missing=35.96%]
+            reading:integer [missing=35.96%]
+            score_presence_state:string
+            writing:integer [missing=35.96%]
+          tested:integer
+  equity_panels:object
+    frpm_by_academic_year:object
+      2014-2015:object [missing=44.64%]
+        county:string
+        district:string
+        grade_spans:array
+          []:object
+            enrollment:number [missing=0.18%]
+            grade_span:string
+            high_grade:string
+            low_grade:string
+            meal_programs:object
+              free_meal_count:number [missing=1.18%]
+              free_pct:number [missing=1.18%]
+              frpm_count:number [missing=0.9%]
+              frpm_pct:number [missing=0.9%]
+              frpm_presence_state:string
+        presence_state:string
+        school_snapshots:array
+          []:object
+            calpads_certified:boolean
+            district_type:string
+            nslp_provision_status:object
+              presence_state:string
+              value:string [missing=82.82%]
+            school_name:string
+            school_type:string [missing=0.18%]
+    grade_span_history:object
+      K-1:array [missing=99.41%]
+        [] -> @sch_fadee5881d77
+      K-11:array [missing=99.72%]
+        []:unknown
+      K-12:array [missing=95.47%]
+        []:object
+          academic_year:string
+          enrollment_k12:number
+          frpm_pct_k12:number [missing=3.85%]
+          presence_state:string
+          school_name:string
+      K-2:array [missing=99.3%]
+        [] -> @sch_fadee5881d77
+      K-3:array [missing=99.51%]
+        [] -> @sch_fadee5881d77
+      K-4:array [missing=99.47%]
+        [] -> @sch_fadee5881d77
+      K-5:array [missing=83.22%]
+        []:object
+          academic_year:string
+          enrollment_k12:number
+          frpm_pct_k12:number [missing=1.33%]
+          presence_state:string
+          school_name:string
+      K-6:array [missing=88.08%]
+        [] -> @sch_fadee5881d77
+      K-8:array [missing=93.19%]
+        [] -> @sch_fadee5881d77
+      P-5 -> @sch_d6d03bde6dc6
+      P-6 -> @sch_d6d03bde6dc6
+      <GRADE_SPAN#v1>:array [missing=98.86%]
+        []:unknown
+      <GRADE_SPAN#v2>:array [missing=98.1%]
+        [] -> @sch_fadee5881d77
+  panel_views:array
+    []:object
+      metrics_by_grade_span:object
+        K-1:object [missing=99.41%]
+          frpm -> @sch_edfa03eb6c2a
+          panel_presence_state -> @sch_e1df0697d5c6
+          profile_presence_state:string [missing=42.86%]
+          program_tags:array [missing=42.86%]
+            []:string
+          sat -> @sch_670a7dac3814
+          status:string [missing=42.86%]
+        K-11:object [missing=99.72%]
+          frpm:object [missing=50.0%]
+            enrollment_k12:integer
+            free_meal_count_k12:integer
+            frpm_count_k12:integer
+            frpm_pct_k12 -> @sch_8738ab7a5560
+            presence_state:string
+            school_count:integer
+          panel_presence_state -> @sch_e1df0697d5c6
+          profile_presence_state:string [missing=33.33%]
+          program_tags:array [missing=33.33%]
+            []:string
+          sat -> @sch_670a7dac3814
+          status:string [missing=33.33%]
+        K-12:object [missing=96.98%]
+          frpm:object [missing=50.0%]
+            enrollment_k12:number
+            free_meal_count_k12:number
+            frpm_count_k12:number
+            frpm_pct_k12:number [missing=63.33%]
+            presence_state:string
+            school_count:integer
+          panel_presence_state -> @sch_e1df0697d5c6
+          profile_presence_state:string [missing=49.15%]
+          program_tags:array [missing=49.15%]
+            []:string
+          sat:object [missing=50.0%]
+            ge_1500:integer
+            ge_1500_rate:number [missing=86.67%]
+            presence_state:string
+            record_count:integer
+            tested:integer
+          status:string [missing=49.15%]
+        K-2:object [missing=99.3%]
+          frpm:object [missing=50.0%]
+            enrollment_k12:number
+            free_meal_count_k12:number
+            frpm_count_k12:number
+            frpm_pct_k12:number [missing=25.0%]
+            presence_state:string
+            school_count:integer
+          panel_presence_state -> @sch_e1df0697d5c6
+          profile_presence_state:string [missing=42.86%]
+          program_tags:array [missing=42.86%]
+            []:string
+          sat -> @sch_670a7dac3814
+          status:string [missing=42.86%]
+        K-3:object [missing=99.39%]
+          frpm:object [missing=50.0%]
+            enrollment_k12:number
+            free_meal_count_k12:number
+            frpm_count_k12:number
+            frpm_pct_k12:number [missing=40.0%]
+            presence_state:string
+            school_count:integer
+          panel_presence_state -> @sch_e1df0697d5c6
+          profile_presence_state:string [missing=44.44%]
+          program_tags:array [missing=44.44%]
+            []:string
+          sat -> @sch_670a7dac3814
+          status:string [missing=44.44%]
+        K-4:object [missing=99.58%]
+          frpm -> @sch_edfa03eb6c2a
+          panel_presence_state -> @sch_e1df0697d5c6
+          profile_presence_state:string [missing=42.86%]
+          program_tags:array [missing=42.86%]
+            []:string
+          sat -> @sch_670a7dac3814
+          status:string [missing=42.86%]
+        K-5:object [missing=82.91%]
+          frpm:object [missing=50.0%]
+            enrollment_k12:number
+            free_meal_count_k12:number
+            frpm_count_k12:number
+            frpm_pct_k12:number [missing=9.47%]
+            presence_state:string
+            school_count:integer
+          panel_presence_state -> @sch_e1df0697d5c6
+          profile_presence_state:string [missing=49.85%]
+          program_tags:array [missing=49.85%]
+            []:string
+          sat -> @sch_670a7dac3814
+          status:string [missing=49.85%]
+        K-6:object [missing=87.27%]
+          frpm:object [missing=50.0%]
+            enrollment_k12:number
+            free_meal_count_k12:number
+            frpm_count_k12:number
+            frpm_pct_k12:number [missing=15.08%]
+            presence_state:string
+            school_count:integer
+          panel_presence_state -> @sch_e1df0697d5c6
+          profile_presence_state:string [missing=49.8%]
+          program_tags:array [missing=49.8%]
+            []:string
+          sat -> @sch_670a7dac3814
+          status:string [missing=49.8%]
+        K-7:object [missing=99.79%]
+          frpm:object [missing=50.0%]
+            enrollment_k12:number
+            free_meal_count_k12:number
+            frpm_count_k12:number
+            frpm_pct_k12:number
+            presence_state:string
+            school_count:integer
+          panel_presence_state -> @sch_e1df0697d5c6
+          profile_presence_state:string [missing=33.33%]
+          program_tags:array [missing=33.33%]
+            []:string
+          sat -> @sch_670a7dac3814
+          status:string [missing=33.33%]
+        K-8:object [missing=93.5%]
+          frpm:object [missing=50.0%]
+            enrollment_k12:number
+            free_meal_count_k12:number
+            frpm_count_k12:number
+            frpm_pct_k12:number [missing=21.88%]
+            presence_state:string
+            school_count:integer
+          panel_presence_state -> @sch_e1df0697d5c6
+          profile_presence_state:string [missing=49.61%]
+          program_tags:array [missing=49.61%]
+            []:string
+          sat -> @sch_670a7dac3814
+          status:string [missing=49.61%]
+        <GRADE_SPAN#v1>:object [missing=98.37%]
+          frpm:object [missing=50.0%]
+            enrollment_k12:number
+            free_meal_count_k12:number
+            frpm_count_k12:number
+            frpm_pct_k12:number [missing=38.88%]
+            presence_state:string
+            school_count:integer
+          panel_presence_state -> @sch_e1df0697d5c6
+          profile_presence_state:string [missing=36.6%]
+          program_tags:array [missing=36.6%]
+            []:string
+          sat:object [missing=50.0%]
+            ge_1500:integer
+            ge_1500_rate:null|number [missing=89.93%]
+            presence_state:string
+            record_count:integer
+            tested:integer
+          status:string [missing=36.6%]
+        <GRADE_SPAN#v2>:object [missing=98.85%]
+          frpm:object [missing=50.0%]
+            enrollment_k12:integer
+            free_meal_count_k12:integer
+            frpm_count_k12:integer
+            frpm_pct_k12:null [missing=100.0%]
+            presence_state:string
+            school_count:integer
+          panel_presence_state -> @sch_e1df0697d5c6
+          profile_presence_state:string [missing=17.09%]
+          program_tags:array [missing=17.09%]
+            []:string
+          sat:object [missing=50.0%]
+            ge_1500:integer
+            ge_1500_rate:null [missing=100.0%]
+            presence_state:string
+            record_count:integer
+            tested:integer
+          status:string [missing=17.09%]
+      panel:string
+  schema_state:object
+    external_demographics_table:string
+    frpm_panel:string
+    phone:string
+    sat_panel:string
+    school_name:string
+    website:string
+  school_profile:object
+    district_context:object
+      county:string
+      county_key:string
+      district:string
+      district_key:string
+      doc_code:string
+      doc_type:string
+    grade_span:object
+      instructional_level:object
+        code:string [missing=7.7%]
+        name:string [missing=7.7%]
+        presence_state:string
+      offered:string [missing=21.0%]
+      presence_state:string
+      served:string [missing=32.2%]
+      span_key:string
+    identity:object
+      cds_code:string
+      name -> @sch_5aab1e7c0224
+      nces:object
+        district:object
+          presence_state:string
+          value:string [missing=6.1%]
+        school:object
+          presence_state:string
+          value:string [missing=27.8%]
+      status:object
+        closed_date:object
+          presence_state:string
+          value:string [missing=67.4%]
+        open_date:object
+          presence_state:string
+          value:string [missing=7.7%]
+        type:string
+    locale:object
+      contact:object
+        extension:object
+          presence_state:string
+          value:string [missing=97.1%]
+        phone:object
+          presence_state:string
+          value:string [missing=34.4%]
+        website:object
+          presence_state:string
+          value:string [missing=59.0%]
+      geo:object
+        latitude:number [missing=26.5%]
+        longitude:number [missing=26.5%]
+        presence_state:string
+      mailing_address -> @sch_a81fe6b87d41
+      physical_address -> @sch_a81fe6b87d41
+    programs:object
+      charter:object
+        flag:boolean
+        funding_type:object
+          presence_state:string
+          value:string [missing=90.7%]
+        number:object
+          presence_state:string
+          value:string [missing=89.6%]
+        presence_state:string
+      educational_option:object
+        code:string [missing=31.4%]
+        name:string [missing=31.4%]
+        presence_state:string
+      magnet:object
+        flag:boolean
+        presence_state:string
+      tags:array
+        []:string
+      virtual:object
+        code:string [missing=39.0%]
+        delivery_mode:string
+        presence_state:string
+definitions subtrees
+  @sch_9058529626b5:object
+    district:string
+    district_key:string
+    ge_1500:integer
+    presence_state:string
+    tested:integer
+  @sch_8be75429b04c:array [missing=1.72%]
+    [] -> @sch_9058529626b5
+  @sch_8738ab7a5560:null [missing=100.0%]
+  @sch_5aab1e7c0224:object
+    presence_state:string
+    value:string
+  @sch_fadee5881d77:object
+    academic_year:string
+    enrollment_k12:number
+    frpm_pct_k12:number
+    presence_state:string
+    school_name:string
+  @sch_d6d03bde6dc6:array [missing=99.44%]
+    [] -> @sch_fadee5881d77
+  @sch_e1df0697d5c6:string [missing=50.0%]
+  @sch_edfa03eb6c2a:object [missing=50.0%]
+    enrollment_k12:number
+    free_meal_count_k12:number
+    frpm_count_k12:number
+    frpm_pct_k12:number [missing=50.0%]
+    presence_state:string
+    school_count:integer
+  @sch_670a7dac3814:object [missing=50.0%]
+    ge_1500:integer
+    ge_1500_rate -> @sch_8738ab7a5560
+    presence_state:string
+    record_count:integer
+    tested:integer
+  @sch_501d9f35034a:string [missing=1.2%]
+  @sch_a81fe6b87d41:object
+    city -> @sch_501d9f35034a
+    presence_state:string
+    state -> @sch_501d9f35034a
+    street -> @sch_501d9f35034a
+    street_abbreviation -> @sch_501d9f35034a
+    zip -> @sch_501d9f35034a

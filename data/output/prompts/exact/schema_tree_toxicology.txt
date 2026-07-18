@@ -1,0 +1,576 @@
+database toxicology
+profile exact
+collection molecular_components
+  _id -> @sch_55bd470a62fe
+  atom:object [missing=50.3%;template=@tpl_c040d0ab5517]
+    presence_state -> @sch_55bd470a62fe
+  bond:object [missing=49.35%;components=@cmp_7083f74aff5d]
+    bond_id -> @sch_55bd470a62fe
+  component_type -> @sch_55bd470a62fe
+  molecule_id -> @sch_55bd470a62fe
+  source_db -> @sch_55bd470a62fe
+collection molecule_graphs
+  _id -> @sch_55bd470a62fe
+  assay:object
+    label:object
+      interpretation -> @sch_55bd470a62fe
+      presence_state -> @sch_55bd470a62fe
+      value -> @sch_55bd470a62fe
+    supplemental_panel:object
+      presence_state -> @sch_55bd470a62fe
+      reason -> @sch_55bd470a62fe
+    tags:array
+      []:string
+    views:array
+      []:object
+        assay_id -> @sch_55bd470a62fe
+        bonds_by_type:object
+          #:array [missing=98.76%]
+            [] -> @sch_eed01b001fd1
+          -:array [missing=0.58%]
+            [] -> @sch_eed01b001fd1
+          =:array [missing=15.16%]
+            [] -> @sch_eed01b001fd1
+        label_presence_state -> @sch_55bd470a62fe
+        outcome_by_label:object
+          carcinogenic:object [missing=55.56%]
+            presence_state -> @sch_55bd470a62fe
+            raw_label -> @sch_55bd470a62fe
+          non_carcinogenic:object [missing=44.31%]
+            presence_state -> @sch_55bd470a62fe
+            raw_label -> @sch_55bd470a62fe
+  chemistry:object
+    adjacency_by_atom_id:object
+      TR006_42:array [missing=99.7%]
+        []:unknown
+      TR006_43:array [missing=99.7%]
+        []:unknown
+      TR006_44:array [missing=99.7%]
+        []:unknown
+      TR011_43:array [missing=99.63%]
+        []:unknown
+      TR011_44:array [missing=99.63%]
+        []:unknown
+      TR011_45:array [missing=99.63%]
+        []:unknown
+      TR101_26:array [missing=97.14%]
+        []:unknown
+      TR158_21:array [missing=92.31%]
+        []:unknown
+      TR172_29:array [missing=99.32%]
+        []:unknown
+      TR207_25:array
+        []:unknown
+      TR208_38:array [missing=99.46%]
+        []:unknown
+      TR208_39:array [missing=99.46%]
+        []:unknown
+      TR211_38:array [missing=98.41%]
+        []:unknown
+      TR211_39:array [missing=98.41%]
+        []:unknown
+      TR220_44:array [missing=99.67%]
+        []:unknown
+      TR220_45:array [missing=99.67%]
+        []:unknown
+      TR225_75:array [missing=99.52%]
+        []:unknown
+      TR238_14:array [missing=99.61%]
+        []:unknown
+      TR285_41:array [missing=99.6%]
+        []:unknown
+      TR331_9:array [missing=99.58%]
+        []:unknown
+      TR335_44:array [missing=99.66%]
+        []:unknown
+      TR336_42:array [missing=99.64%]
+        []:unknown
+      TR389_1:array [missing=99.69%]
+        []:unknown
+      TR397_85:array [missing=98.0%]
+        []:unknown
+      TR397_86:array [missing=98.0%]
+        []:unknown
+      TR397_87:array [missing=98.0%]
+        []:unknown
+      TR397_88:array [missing=98.0%]
+        []:unknown
+      TR405_83:array [missing=97.37%]
+        []:unknown
+      TR405_84:array [missing=97.37%]
+        []:unknown
+      TR412_37:array [missing=98.85%]
+        []:unknown
+      TR412_38:array [missing=98.85%]
+        []:unknown
+      TR430_83:array [missing=99.12%]
+        []:unknown
+      TR430_84:array [missing=99.12%]
+        []:unknown
+      TR430_85:array [missing=99.12%]
+        []:unknown
+      TR430_86:array [missing=99.12%]
+        []:unknown
+      TR438_73:array [missing=99.6%]
+        []:unknown
+      TR464_22:array [missing=99.55%]
+        []:unknown
+      TR495_1 -> @sch_f8af1f240781
+      TR495_2 -> @sch_f8af1f240781
+      TR495_3 -> @sch_f8af1f240781
+      TR495_4:array [missing=96.15%]
+        []:unknown
+      prefix(TR372_:[1,2,3,4,5,6,7,8,+30]):array [missing=93.33%]
+        [] -> @sch_0ef685162f82
+      prefix(TR094_:[1,2,3,4,5,6,7,8,+9]):array [missing=97.5%]
+        [] -> @sch_0ef685162f82
+      prefix(TR166_:[1,2,3,4,5,6,7,8,+28]):array [missing=87.5%]
+        [] -> @sch_0ef685162f82
+      prefix(TR029_:[1,2,3,4,5,6,7,8,+21]):array [missing=98.78%]
+        [] -> @sch_0ef685162f82
+      prefix(TR206_:[1,2,3,4,5,6,7,8,+3]):array [missing=90.91%]
+        [] -> @sch_0ef685162f82
+      prefix(TR158_:[1,2,3,4,5,6,7,8,+12]):array [missing=92.31%]
+        [] -> @sch_0ef685162f82
+      prefix(TR470_:[1,2,3,4,5,6,7,8,+3]):array [missing=98.89%]
+        [] -> @sch_0ef685162f82
+      prefix(TR151_:[1,2,3,4,5,6,7,8,+23]):array [missing=99.16%]
+        [] -> @sch_0ef685162f82
+      prefix(TR291_:[1,2,3,4,5,6,7,8,+16]):array [missing=98.77%]
+        [] -> @sch_0ef685162f82
+      keys([TR172_1,TR172_2,TR172_3,TR172_4,TR172_5,TR172_6,TR172_7,TR172_8,+75]):array [missing=99.32%]
+        [] -> @sch_0ef685162f82
+      prefix(TR160_:[1,2,3,4,5,6,7,8,+15]):array [missing=99.03%]
+        [] -> @sch_0ef685162f82
+      prefix(TR496_:[1,2,3,4,5,6,7,8,+101]):array [missing=96.67%]
+        [] -> @sch_0ef685162f82
+      keys([TR072_1,TR072_2,TR072_3,TR072_4,TR072_5,TR072_6,TR072_7,TR072_8,+142]):array [missing=99.62%]
+        [] -> @sch_0ef685162f82
+      prefix(TR439_:[1,2,3,4,5,6,7,8,+30]):array [missing=98.8%]
+        [] -> @sch_0ef685162f82
+      prefix(TR078_:[1,2,3,4,5,6,7,8,+27]):array [missing=99.08%]
+        [] -> @sch_0ef685162f82
+      keys([TR010_1,TR010_2,TR010_3,TR010_4,TR010_5,TR010_6,TR010_7,TR010_8,+72]):array [missing=99.45%]
+        [] -> @sch_0ef685162f82
+      keys([TR090_1,TR090_2,TR090_3,TR090_4,TR090_5,TR090_6,TR090_7,TR090_8,+164]):array [missing=99.61%]
+        [] -> @sch_0ef685162f82
+      keys([TR081_1,TR081_2,TR081_3,TR081_4,TR081_5,TR081_6,TR081_7,TR081_8,+46]):array [missing=99.34%]
+        [] -> @sch_0ef685162f82
+      prefix(TR210_:[1,2,3,4,5,6,7,8]):array [missing=99.1%]
+        [] -> @sch_0ef685162f82
+      prefix(TR406_:[1,2,3,4,5,6,7,8,+4]):array [missing=98.82%]
+        [] -> @sch_0ef685162f82
+      prefix(TR060_:[1,2,3,4,5,6,7,8,+95]):array [missing=96.77%]
+        [] -> @sch_0ef685162f82
+      prefix(TR247_:[1,2,3,4,5,6,7,8,+12]):array [missing=98.95%]
+        [] -> @sch_0ef685162f82
+      keys([TR130_1,TR130_2,TR130_3,TR130_4,TR130_5,TR130_6,TR130_7,TR130_8,+113]):array [missing=99.71%]
+        [] -> @sch_0ef685162f82
+      keys([TR091_1,TR091_2,TR091_3,TR091_4,TR091_5,TR091_6,TR091_7,TR091_8,+38]):array [missing=99.31%]
+        [] -> @sch_0ef685162f82
+      keys([TR035_1,TR035_2,TR035_3,TR035_4,TR035_5,TR035_6,TR035_7,TR035_8,+88]):array [missing=99.48%]
+        [] -> @sch_0ef685162f82
+      keys([TR077_1,TR077_2,TR077_3,TR077_4,TR077_5,TR077_6,TR077_7,TR077_8,+34]):array [missing=99.41%]
+        [] -> @sch_0ef685162f82
+      prefix(TR123_:[1,2,3,4,5,6,7,8,+14]):array [missing=75.0%]
+        [] -> @sch_0ef685162f82
+      keys([TR104_1,TR104_2,TR104_3,TR104_4,TR104_5,TR104_6,TR104_7,TR104_8,+58]):array [missing=99.39%]
+        [] -> @sch_0ef685162f82
+      keys([TR156_1,TR156_2,TR156_3,TR156_4,TR156_5,TR156_6,TR156_7,TR156_8,+48]):array [missing=99.15%]
+        [] -> @sch_0ef685162f82
+      prefix(TR000_:[1,2,3,4,5]):array [missing=97.3%]
+        [] -> @sch_0ef685162f82
+      prefix(TR110_:[1,2,3,4,5]):array [missing=98.36%]
+        [] -> @sch_0ef685162f82
+      prefix(TR334_:[1,2,3,4,5,6,7,8,+9]):array [missing=98.44%]
+        [] -> @sch_0ef685162f82
+      prefix(TR173_:[1,2,3,4,5,6,7,8,+17]):array [missing=85.71%]
+        [] -> @sch_0ef685162f82
+      keys([TR253_1,TR253_2,TR253_3,TR253_4,TR253_5,TR253_6,TR253_7,TR253_8,+119]):array [missing=99.47%]
+        [] -> @sch_0ef685162f82
+      prefix(TR217_:[1,2,3,4,5,6,7,8,+58]):array [missing=98.98%]
+        [] -> @sch_0ef685162f82
+      prefix(TR276_:[1,2,3,4,5,6,7,8,+10]):array [missing=99.0%]
+        [] -> @sch_0ef685162f82
+      prefix(TR378_:[1,2,3,4,5,6,7,8,+6]):array [missing=91.67%]
+        [] -> @sch_0ef685162f82
+      keys([TR339_1,TR339_2,TR339_3,TR339_4,TR339_5,TR339_6,TR339_7,TR339_8,+39]):array [missing=99.4%]
+        [] -> @sch_0ef685162f82
+      prefix(TR3:[30_1,30_2,30_3,30_4,30_5,30_6,30_7,30_8,+50]):array [missing=99.28%]
+        [] -> @sch_0ef685162f82
+      prefix(TR132_:[1,2,3,4,5,6,7,8,+6]):array [missing=98.53%]
+        [] -> @sch_0ef685162f82
+      keys([TR161_1,TR161_2,TR161_3,TR161_4,TR161_5,TR161_6,TR161_7,TR161_8,+50]):array [missing=99.07%]
+        [] -> @sch_0ef685162f82
+      prefix(TR007_:[1,2,3,4,5,6,7,8,+22]):array [missing=99.18%]
+        [] -> @sch_0ef685162f82
+      prefix(TR402_:[1,2,3,4,5,6,7,8,+1]):array [missing=98.94%]
+        [] -> @sch_0ef685162f82
+      keys([TR083_1,TR083_2,TR083_3,TR083_4,TR083_5,TR083_6,TR083_7,TR083_8,+78]):array [missing=99.55%]
+        [] -> @sch_0ef685162f82
+      keys([TR017_1,TR017_2,TR017_3,TR017_4,TR017_5,TR017_6,TR017_7,TR017_8,+401]):array [missing=99.68%]
+        [] -> @sch_0ef685162f82
+      prefix(TR061_:[1,2,3,4,5,6,7,8,+6]):array [missing=99.14%]
+        [] -> @sch_0ef685162f82
+      prefix(TR494_:[1,2,3,4,5,6,7,8,+16]):array [missing=98.61%]
+        [] -> @sch_0ef685162f82
+      prefix(TR0:[39_1,39_2,39_3,39_4,39_5,39_6,39_7,39_8,+74]):array [missing=99.29%]
+        [] -> @sch_0ef685162f82
+      prefix(TR066_:[1,2,3,4,5,6,7,8]):array [missing=88.89%]
+        [] -> @sch_0ef685162f82
+      keys([TR004_1,TR004_2,TR004_3,TR004_4,TR004_5,TR004_6,TR004_7,TR004_8,+49]):array [missing=99.43%]
+        [] -> @sch_0ef685162f82
+      keys([TR133_1,TR133_2,TR133_3,TR133_4,TR133_5,TR133_6,TR133_7,TR133_8,+62]):array [missing=99.38%]
+        [] -> @sch_0ef685162f82
+      prefix(TR074_:[1,2,3,4,5,6,7,8]):array [missing=98.46%]
+        [] -> @sch_0ef685162f82
+      prefix(TR148_:[1,2,3,4,5,6,7,8,+10]):array [missing=98.84%]
+        [] -> @sch_0ef685162f82
+      prefix(TR179_:[1,2,3,4,5,6,7,8,+8]):array [missing=96.3%]
+        [] -> @sch_0ef685162f82
+      prefix(TR369_:[1,2,3,4,5,6,7,8,+11]):array [missing=98.31%]
+        [] -> @sch_0ef685162f82
+      keys([TR019_1,TR019_2,TR019_3,TR019_4,TR019_5,TR019_6,TR019_7,TR019_8,+82]):array [missing=99.44%]
+        [] -> @sch_0ef685162f82
+      prefix(TR388_:[1,2,3,4,5,6,7,8,+4]):array [missing=95.83%]
+        [] -> @sch_0ef685162f82
+      prefix(TR191_:[1,2,3,4,5,6,7,8,+13]):array [missing=98.73%]
+        [] -> @sch_0ef685162f82
+      prefix(TR114_:[1,2,3,4,5,6,7,8,+10]):array [missing=98.81%]
+        [] -> @sch_0ef685162f82
+      prefix(TR397_:[1,2,3,4,5,6,7,8,+76]):array [missing=98.0%]
+        [] -> @sch_0ef685162f82
+      keys([TR032_1,TR032_2,TR032_3,TR032_4,TR032_5,TR032_6,TR032_7,TR032_8,+33]):array [missing=99.24%]
+        [] -> @sch_0ef685162f82
+      prefix(TR175_:[1,2,3,4,5,6,7,8,+59]):array [missing=95.24%]
+        [] -> @sch_0ef685162f82
+      prefix(TR204_:[1,2,3,4,5,6,7,8,+20]):array [missing=97.87%]
+        [] -> @sch_0ef685162f82
+      keys([TR025_1,TR025_2,TR025_3,TR025_4,TR025_5,TR025_6,TR025_7,TR025_8,+105]):array [missing=99.54%]
+        [] -> @sch_0ef685162f82
+      prefix(TR138_:[1,2,3,4,5,6,7,8,+23]):array [missing=98.39%]
+        [] -> @sch_0ef685162f82
+      prefix(TR080_:[1,2,3,4,5,6,7,8,+6]):array [missing=93.75%]
+        [] -> @sch_0ef685162f82
+      prefix(TR098_:[1,2,3,4,5,6,7,8,+23]):array [missing=98.72%]
+        [] -> @sch_0ef685162f82
+      keys([TR046_1,TR046_2,TR046_3,TR046_4,TR046_5,TR046_6,TR046_7,TR046_8,+26]):array [missing=99.19%]
+        [] -> @sch_0ef685162f82
+      prefix(TR298_:[1,2,3,4,5,6,7,8,+19]):array [missing=97.22%]
+        [] -> @sch_0ef685162f82
+      prefix(TR437_:[1,2,3,4,5,6,7,8,+3]):array [missing=97.73%]
+        [] -> @sch_0ef685162f82
+      keys([TR193_1,TR193_2,TR193_3,TR193_4,TR193_5,TR193_6,TR193_7,TR193_8,+144]):array [missing=99.3%]
+        [] -> @sch_0ef685162f82
+      keys([TR053_1,TR053_2,TR053_3,TR053_4,TR053_5,TR053_6,TR053_7,TR053_8,+26]):array [missing=99.37%]
+        [] -> @sch_0ef685162f82
+      keys([TR015_1,TR015_2,TR015_3,TR015_4,TR015_5,TR015_6,TR015_7,TR015_8,+186]):array [missing=99.69%]
+        [] -> @sch_0ef685162f82
+      prefix(TR4:[25_1,25_2,25_3,25_4,25_5,25_6,25_7,25_8,+116]):array [missing=99.12%]
+        [] -> @sch_0ef685162f82
+      prefix(TR184_:[1,2,3,4,5,6,7,8,+17]):array [missing=95.65%]
+        [] -> @sch_0ef685162f82
+      prefix(TR165_:[1,2,3,4,5,6,7,8,+11]):array [missing=98.28%]
+        [] -> @sch_0ef685162f82
+      prefix(TR416_:[1,2,3,4,5,6,7,8,+10]):array [missing=98.99%]
+        [] -> @sch_0ef685162f82
+      prefix(TR306_:[1,2,3,4,5]):array [missing=98.65%]
+        [] -> @sch_0ef685162f82
+      prefix(TR332_:[1,2,3,4,5,6,7,8,+7]):array [missing=98.18%]
+        [] -> @sch_0ef685162f82
+      prefix(TR040_:[1,2,3,4,5,6,7,8,+19]):array [missing=94.44%]
+        [] -> @sch_0ef685162f82
+      prefix(TR472_:[1,2,3,4,5,6,7,8,+5]):array [missing=98.25%]
+        [] -> @sch_0ef685162f82
+      prefix(TR482_:[1,2,3,4,5,6,7,8,+5]):array [missing=97.78%]
+        [] -> @sch_0ef685162f82
+      prefix(TR031_:[1,2,3,4,5,6,7,8,+28]):array [missing=98.67%]
+        [] -> @sch_0ef685162f82
+      prefix(TR137_:[1,2,3,4,5,6,7,8,+32]):array [missing=98.04%]
+        [] -> @sch_0ef685162f82
+      prefix(TR467_:[1,2,3,4,5,6,7,8,+2]):array [missing=92.86%]
+        [] -> @sch_0ef685162f82
+      prefix(TR139_:[1,2,3,4,5,6,7,8,+28]):array [missing=98.97%]
+        [] -> @sch_0ef685162f82
+      keys([TR006_1,TR006_2,TR006_3,TR006_4,TR006_5,TR006_6,TR006_7,TR006_8,+232]):array [missing=99.7%]
+        [] -> @sch_0ef685162f82
+      prefix(TR405_:[1,2,3,4,5,6,7,8,+74]):array [missing=97.37%]
+        [] -> @sch_0ef685162f82
+      prefix(TR490_:[1,2,3,4,5,6,7,8,+7]):array [missing=99.13%]
+        [] -> @sch_0ef685162f82
+      keys([TR140_1,TR140_2,TR140_3,TR140_4,TR140_5,TR140_6,TR140_7,TR140_8,+144]):array [missing=99.52%]
+        [] -> @sch_0ef685162f82
+      prefix(TR211_:[1,2,3,4,5,6,7,8,+29]):array [missing=98.41%]
+        [] -> @sch_0ef685162f82
+      keys([TR001_1,TR001_2,TR001_3,TR001_4,TR001_5,TR001_6,TR001_7,TR001_8,+155]):array [missing=99.65%]
+        [] -> @sch_0ef685162f82
+      prefix(TR076_:[1,2,3,4,5,6,7,8,+27]):array [missing=96.88%]
+        [] -> @sch_0ef685162f82
+      prefix(TR455_:[1,2,3,4,5,6,7,8,+35]):array [missing=98.92%]
+        [] -> @sch_0ef685162f82
+      prefix(TR101_:[1,2,3,4,5,6,7,8,+17]):array [missing=97.14%]
+        [] -> @sch_0ef685162f82
+      prefix(TR126_:[1,2,3,4,5,6,7,8,+18]):array [missing=98.15%]
+        [] -> @sch_0ef685162f82
+      prefix(TR117_:[1,2,3,4,5,6,7,8,+9]):array [missing=97.96%]
+        [] -> @sch_0ef685162f82
+      prefix(TR473_:[1,2,3,4,5,6,7,8,+13]):array [missing=98.75%]
+        [] -> @sch_0ef685162f82
+      prefix(TR107_:[1,2,3,4,5,6,7,8,+11]):array [missing=90.0%]
+        [] -> @sch_0ef685162f82
+      prefix(TR1:[77_1,77_2,77_3,77_4,77_5,77_6,77_7,77_8,+43]):array [missing=99.33%]
+        [] -> @sch_0ef685162f82
+      prefix(TR093_:[1,2,3,4,5,6,7,8,+24]):array [missing=97.56%]
+        [] -> @sch_0ef685162f82
+      keys([TR002_1,TR002_2,TR002_3,TR002_4,TR002_5,TR002_6,TR014_1,TR014_2,+231]):array [missing=99.67%]
+        [] -> @sch_0ef685162f82
+      prefix(TR259_:[1,2,3,4,5,6,7,8,+7]):array [missing=83.33%]
+        [] -> @sch_0ef685162f82
+      keys([TR056_1,TR056_2,TR056_3,TR056_4,TR056_5,TR056_6,TR056_7,TR056_8,+118]):array [missing=99.58%]
+        [] -> @sch_0ef685162f82
+      prefix(TR448_:[1,2,3,4,5,6,7,8,+8]):array [missing=99.09%]
+        [] -> @sch_0ef685162f82
+      prefix(TR196_:[1,2,3,4,5,6,7,8,+26]):array [missing=98.21%]
+        [] -> @sch_0ef685162f82
+      prefix(TR257_:[1,2,3,4,5,6,7,8,+22]):array [missing=96.0%]
+        [] -> @sch_0ef685162f82
+      prefix(TR412_:[1,2,3,4,5,6,7,8,+28]):array [missing=98.85%]
+        [] -> @sch_0ef685162f82
+      prefix(TR466_:[1,2,3,4,5,6,7,8,+10]):array [missing=66.67%]
+        [] -> @sch_0ef685162f82
+      prefix(TR041_:[1,2,3,4,5,6,7,8,+6]):array [missing=98.63%]
+        [] -> @sch_0ef685162f82
+      prefix(TR329_:[1,2,3,4,5,6,7,8,+5]):array [missing=99.27%]
+        [] -> @sch_0ef685162f82
+      keys([TR030_1,TR030_2,TR030_3,TR030_4,TR030_5,TR030_6,TR030_7,TR030_8,+115]):array [missing=99.51%]
+        [] -> @sch_0ef685162f82
+      prefix(TR207_:[1,2,3,4,5,6,7,8,+16]):array
+        [] -> @sch_0ef685162f82
+      prefix(TR047_:[1,2,3,4,5,6,7,8,+19]):array [missing=99.06%]
+        [] -> @sch_0ef685162f82
+      keys([TR028_1,TR028_2,TR028_3,TR028_4,TR028_5,TR028_6,TR028_7,TR028_8,+233]):array [missing=99.66%]
+        [] -> @sch_0ef685162f82
+      prefix(TR099_:[1,2,3,4,5,6,7,8,+21]):array [missing=98.51%]
+        [] -> @sch_0ef685162f82
+      prefix(TR304_:[1,2,3,4,5,6,7,8,+15]):array [missing=98.91%]
+        [] -> @sch_0ef685162f82
+      keys([TR071_1,TR071_2,TR071_3,TR071_4,TR071_5,TR071_6,TR071_7,TR071_8,+43]):array [missing=99.26%]
+        [] -> @sch_0ef685162f82
+      keys([TR048_1,TR048_2,TR048_3,TR048_4,TR048_5,TR048_6,TR048_7,TR048_8,+63]):array [missing=99.46%]
+        [] -> @sch_0ef685162f82
+      keys([TR009_1,TR009_2,TR009_3,TR009_4,TR009_5,TR009_6,TR009_7,TR009_8,+212]):array [missing=99.63%]
+        [] -> @sch_0ef685162f82
+      keys([TR102_1,TR102_2,TR102_3,TR102_4,TR102_5,TR102_6,TR102_7,TR102_8,+92]):array [missing=99.59%]
+        [] -> @sch_0ef685162f82
+      prefix(TR020_:[1,2,3,4,5,6,7,8,+21]):array [missing=80.0%]
+        [] -> @sch_0ef685162f82
+      prefix(TR353_:[1,2,3,4,5,6,7,8,+5]):array [missing=94.12%]
+        [] -> @sch_0ef685162f82
+      prefix(TR118_:[1,2,3,4,5,6,7,8,+16]):array [missing=96.43%]
+        [] -> @sch_0ef685162f82
+      keys([TR111_1,TR111_2,TR111_3,TR111_4,TR111_5,TR111_6,TR111_7,TR111_8,+43]):array [missing=99.22%]
+        [] -> @sch_0ef685162f82
+      keys([TR045_1,TR045_2,TR045_3,TR045_4,TR045_5,TR045_6,TR045_7,TR045_8,+45]):array [missing=99.21%]
+        [] -> @sch_0ef685162f82
+      prefix(TR024_:[1,2,3,4,5,6,7,8,+30]):array [missing=99.01%]
+        [] -> @sch_0ef685162f82
+      prefix(TR049_:[1,2,3,4,5,6,7,8,+35]):array [missing=94.74%]
+        [] -> @sch_0ef685162f82
+      prefix(TR135_:[1,2,3,4,5,6,7,8,+30]):array [missing=99.04%]
+        [] -> @sch_0ef685162f82
+      prefix(TR358_:[1,2,3,4,5,6,7,8,+38]):array [missing=96.97%]
+        [] -> @sch_0ef685162f82
+      prefix(TR361_:[1,2,3,4,5,6,7,8]):array [missing=99.02%]
+        [] -> @sch_0ef685162f82
+      prefix(TR022_:[1,2,3,4,5,6,7,8,+19]):array [missing=99.05%]
+        [] -> @sch_0ef685162f82
+      prefix(TR008_:[1,2,3,4,5,6,7,8,+16]):array [missing=96.55%]
+        [] -> @sch_0ef685162f82
+      keys([TR089_1,TR089_2,TR089_3,TR089_4,TR089_5,TR089_6,TR089_7,TR089_8,+36]):array [missing=99.36%]
+        [] -> @sch_0ef685162f82
+      keys([TR370_1,TR370_2,TR370_3,TR370_4,TR370_5,TR370_6,TR370_7,TR370_8,+48]):array [missing=99.42%]
+        [] -> @sch_0ef685162f82
+      prefix(TR185_:[1,2,3,4,5,6,7,8,+8]):array [missing=97.06%]
+        [] -> @sch_0ef685162f82
+      keys([TR033_1,TR033_2,TR033_3,TR033_4,TR033_5,TR033_6,TR033_7,TR033_8,+124]):array [missing=99.56%]
+        [] -> @sch_0ef685162f82
+      keys([TR228_1,TR228_2,TR228_3,TR228_4,TR228_5,TR228_6,TR236_1,TR236_2,+196]):array [missing=99.6%]
+        [] -> @sch_0ef685162f82
+      keys([TR036_1,TR036_2,TR036_3,TR036_4,TR036_5,TR036_6,TR036_7,TR036_8,+122]):array [missing=99.49%]
+        [] -> @sch_0ef685162f82
+      prefix(TR203_:[1,2,3,4,5,6,7,8,+5]):array [missing=95.0%]
+        [] -> @sch_0ef685162f82
+      prefix(TR096_:[1,2,3,4,5,6,7,8,+30]):array [missing=98.88%]
+        [] -> @sch_0ef685162f82
+      prefix(TR360_:[1,2,3,4,5,6,7,8,+12]):array [missing=98.57%]
+        [] -> @sch_0ef685162f82
+      prefix(TR463_:[1,2,3,4,5,6,7,8,+24]):array [missing=98.96%]
+        [] -> @sch_0ef685162f82
+      prefix(TR366_:[1,2,3,4,5,6,7,8,+6]):array [missing=97.67%]
+        [] -> @sch_0ef685162f82
+      prefix(TR289_:[1,2,3,4,5,6,7,8,+4]):array [missing=97.92%]
+        [] -> @sch_0ef685162f82
+      keys([TR287_1,TR287_2,TR287_3,TR287_4,TR287_5,TR287_6,TR287_7,TR287_8,+21]):array [missing=99.25%]
+        [] -> @sch_0ef685162f82
+      keys([TR063_1,TR063_2,TR063_3,TR063_4,TR063_5,TR063_6,TR063_7,TR063_8,+169]):array [missing=99.64%]
+        [] -> @sch_0ef685162f82
+      prefix(TR396_:[1,2,3,4,5,6,7,8]):array [missing=95.45%]
+        [] -> @sch_0ef685162f82
+      prefix(TR115_:[1,2,3,4,5,6,7,8,+18]):array [missing=98.11%]
+        [] -> @sch_0ef685162f82
+      prefix(TR105_:[1,2,3,4,5,6,7,8,+13]):array [missing=99.23%]
+        [] -> @sch_0ef685162f82
+      prefix(TR226_:[1,2,3,4,5,6,7,8,+23]):array [missing=99.11%]
+        [] -> @sch_0ef685162f82
+      prefix(TR054_:[1,2,3,4,5,6,7,8,+11]):array [missing=97.62%]
+        [] -> @sch_0ef685162f82
+      prefix(TR180_:[1,2,3,4,5,6,7,8,+10]):array [missing=98.08%]
+        [] -> @sch_0ef685162f82
+      prefix(TR122_:[1,2,3,4,5,6,7,8,+14]):array [missing=98.33%]
+        [] -> @sch_0ef685162f82
+      prefix(TR021_:[1,2,3,4,5,6,7,8,+45]):array [missing=98.59%]
+        [] -> @sch_0ef685162f82
+      keys([TR109_1,TR109_2,TR109_3,TR109_4,TR109_5,TR109_6,TR109_7,TR109_8,+69]):array [missing=99.35%]
+        [] -> @sch_0ef685162f82
+      prefix(TR465_:[1,2,3,4,5,6,7,8,+30]):array [missing=98.86%]
+        [] -> @sch_0ef685162f82
+      keys([TR012_1,TR012_2,TR012_3,TR012_4,TR012_5,TR012_6,TR012_7,TR012_8,+91]):array [missing=99.53%]
+        [] -> @sch_0ef685162f82
+      prefix(TR124_:[1,2,3,4,5,6,7,8,+42]):array [missing=98.55%]
+        [] -> @sch_0ef685162f82
+      keys([TR120_1,TR120_2,TR120_3,TR120_4,TR120_5,TR120_6,TR120_7,TR120_8,+311]):array [missing=99.57%]
+        [] -> @sch_0ef685162f82
+      keys([TR154_1,TR154_2,TR154_3,TR154_4,TR154_5,TR154_6,TR154_7,TR154_8,+51]):array [missing=99.17%]
+        [] -> @sch_0ef685162f82
+      prefix(TR146_:[1,2,3,4,5,6,7,8,+14]):array [missing=97.83%]
+        [] -> @sch_0ef685162f82
+      prefix(TR055_:[1,2,3,4,5,6,7,8]):array [missing=99.2%]
+        [] -> @sch_0ef685162f82
+      prefix(TR435_:[1,2,3,4,5,6,7,8,+47]):array [missing=50.0%]
+        [] -> @sch_0ef685162f82
+      prefix(TR174_:[1,2,3,4,5,6,7,8,+12]):array [missing=98.9%]
+        [] -> @sch_0ef685162f82
+      prefix(TR322_:[1,2,3,4,5,6,7,8,+19]):array [missing=98.68%]
+        [] -> @sch_0ef685162f82
+      keys([TR129_1,TR129_2,TR129_3,TR129_4,TR129_5,TR129_6,TR129_7,TR129_8,+73]):array [missing=99.5%]
+        [] -> @sch_0ef685162f82
+      prefix(TR483_:[1,2,3,4,5,6,7,8,+5]):array [missing=97.44%]
+        [] -> @sch_0ef685162f82
+      prefix(TR113_:[1,2,3,4,5,6,7,8,+15]):array [missing=98.48%]
+        [] -> @sch_0ef685162f82
+      prefix(TR484_:[1,2,3,4,5,6,7,8,+14]):array [missing=98.7%]
+        [] -> @sch_0ef685162f82
+    component_presence:object
+      atoms -> @sch_55bd470a62fe
+      bonds -> @sch_55bd470a62fe
+      connected_pairs -> @sch_55bd470a62fe
+      label -> @sch_55bd470a62fe
+    composition:object
+      atom_total:integer
+      bond_total:integer
+      bond_type_total:integer
+      element_total:integer
+    elements_by_symbol:object
+      br:object [missing=94.99%;template=@tpl_f6825ceebfb0]
+      c:object [missing=0.87%;template=@tpl_f6825ceebfb0]
+      ca:object [missing=99.53%;template=@tpl_f6825ceebfb0]
+      cl:object [missing=66.28%;template=@tpl_f6825ceebfb0]
+      cu:object [missing=99.12%;template=@tpl_f6825ceebfb0]
+      f:object [missing=99.04%;template=@tpl_f6825ceebfb0]
+      h:object [missing=4.08%;template=@tpl_f6825ceebfb0]
+      i:object [missing=98.36%;template=@tpl_f6825ceebfb0]
+      k:object [missing=99.64%;template=@tpl_f6825ceebfb0]
+      n:object [missing=45.48%;template=@tpl_f6825ceebfb0]
+      na:object [missing=94.94%;template=@tpl_f6825ceebfb0]
+      o:object [missing=30.9%;template=@tpl_f6825ceebfb0]
+      p:object [missing=92.9%;template=@tpl_f6825ceebfb0]
+      pb:object [missing=99.16%;template=@tpl_f6825ceebfb0]
+      s:object [missing=82.04%;template=@tpl_f6825ceebfb0]
+      sn:object [missing=99.28%;template=@tpl_f6825ceebfb0]
+      y:object [missing=99.48%;template=@tpl_f6825ceebfb0]
+      zn:object [missing=99.61%;template=@tpl_f6825ceebfb0]
+  identity:object
+    label -> @sch_55bd470a62fe
+    label_presence_state -> @sch_55bd470a62fe
+    molecule_id -> @sch_55bd470a62fe
+    source_db -> @sch_55bd470a62fe
+  provenance:object
+    source_columns:array
+      []:string
+    source_tables:array
+      []:string
+definitions subtrees
+  @sch_55bd470a62fe:string
+  @sch_eed01b001fd1:object [components=@cmp_7083f74aff5d]
+    bond_id -> @sch_55bd470a62fe
+  @sch_0ef685162f82:object [components=@cmp_ab8286d603a6]
+    bond_id -> @sch_55bd470a62fe
+  @sch_f8af1f240781:array [missing=96.15%]
+    [] -> @sch_0ef685162f82
+definitions templates
+  @tpl_f6825ceebfb0:unknown
+    atom_count:integer
+    atoms:array
+      []:object
+        atom_id:string
+        element:string
+        element_presence_state:string
+        neighbors:array
+          []:object
+            atom:object
+              atom_id:string
+              element:string
+              element_presence_state:string
+            atom_id:string
+            bond_id:string
+    presence_state:string
+  @tpl_c040d0ab5517:unknown
+    atom_id:string
+    element:string
+    element_presence_state:string
+    neighbors:array
+      []:object
+        atom:object
+          atom_id:string
+          element:string
+          element_presence_state:string
+        atom_id:string
+        bond_id:string
+definitions components
+  @cmp_ab8286d603a6:unknown
+    bond_context:object
+      connection_count:integer
+      presence_state:string
+    neighbor:object
+      atom_id:string
+      element:string
+      element_presence_state:string
+    neighbor_atom_id:string
+  @cmp_e0cebb00d4fa:unknown
+    element:string
+    element_presence_state:string
+  @cmp_7083f74aff5d:unknown
+    bond_type:string
+    bond_type_presence_state:string
+    endpoints:array
+      []:object
+        atom:object
+          atom_id:string
+          element:string
+          element_presence_state:string
+        atom_id:string
+        paired_atom:object
+          atom_id:string
+          element:string
+          element_presence_state:string
+        paired_atom_id:string
+  @cmp_be0fa9639059:unknown
+    atom:object
+      atom_id:string
+      element:string
+      element_presence_state:string
+    paired_atom:object
+      atom_id:string
+      element:string
+      element_presence_state:string
+    paired_atom_id:string

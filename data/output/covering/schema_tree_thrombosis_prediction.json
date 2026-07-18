@@ -1,0 +1,1940 @@
+{
+  "format": "schema-compression-profiles/covering",
+  "format_version": 1,
+  "profile": "covering",
+  "database_name": "thrombosis_prediction",
+  "source_exact_sha256": "8f9a94dd130d74345e83a337111219e66df3fa4e5091ded2777d1b2ee24058ce",
+  "source_canonical_sha256": "9cdfe89b2c1548fe263ac7e5d5bd689094497a48af5d81622667f57f32c21a57",
+  "root": {
+    "collections": {
+      "diagnosis_risk_panels": {
+        "field_count": 6,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": true,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "diagnosis_group": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "panel_state": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "external_outcome_followup": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "presence_state": {
+                "$schemaRef": "sch_55bd470a62fe"
+              }
+            },
+            "type": "object"
+          },
+          "patient_count": {
+            "$schemaRef": "sch_33cae01c0fe5"
+          },
+          "patients_by_risk_group": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "admitted_baseline": {
+                "items": {
+                  "$schemaRef": "sch_091436bd8997"
+                },
+                "missingOrNullPercentage": 43.69,
+                "type": "array"
+              },
+              "lab_signal_watch": {
+                "items": {
+                  "$schemaRef": "sch_091436bd8997"
+                },
+                "missingOrNullPercentage": 71.88,
+                "type": "array"
+              },
+              "routine_profile": {
+                "items": {
+                  "$schemaRef": "sch_091436bd8997"
+                },
+                "missingOrNullPercentage": 36.63,
+                "type": "array"
+              },
+              "thrombosis_observed": {
+                "$schemaRef": "sch_4162396a28d2"
+              }
+            },
+            "type": "object"
+          },
+          "patients_by_thrombosis_state": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "missing": {
+                "items": {
+                  "$schemaRef": "sch_091436bd8997"
+                },
+                "missingOrNullPercentage": 1.94,
+                "type": "array"
+              },
+              "negative": {
+                "items": {
+                  "$schemaRef": "sch_091436bd8997"
+                },
+                "missingOrNullPercentage": 85.42,
+                "type": "array"
+              },
+              "positive": {
+                "$schemaRef": "sch_4162396a28d2"
+              }
+            },
+            "type": "object"
+          }
+        },
+        "total_documents": 103
+      },
+      "measurement_code_bags": {
+        "field_count": 6,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": false,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "bag_state": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "presence_state": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "supplemental_reference_range": {
+                "$schemaRef": "sch_55bd470a62fe"
+              }
+            },
+            "type": "object"
+          },
+          "code": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "semantic_group": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "source_table": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "values_by_year": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "unknown_year": {
+                "missingOrNullPercentage": 73.68,
+                "properties": {
+                  "reading_count": {
+                    "$schemaRef": "sch_33cae01c0fe5"
+                  },
+                  "readings": {
+                    "items": {
+                      "properties": {
+                        "date": {
+                          "missingOrNullPercentage": 100.0,
+                          "type": null
+                        },
+                        "patient_id": {
+                          "missingOrNullPercentage": 70.59,
+                          "type": "integer"
+                        },
+                        "presence_state": {
+                          "$schemaRef": "sch_55bd470a62fe"
+                        },
+                        "value": {
+                          "missingOrNullPercentage": 0.0,
+                          "type": "number"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "missingOrNullPercentage": 0.0,
+                    "type": "array"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object",
+            "dynamic_key": true,
+            "dynamic_key_format_version": 1,
+            "dynamic_keys": [
+              {
+                "key_pattern": "YYYY",
+                "key_regex": "^(?:19|20)\\d{2}$",
+                "variant_id": "v1",
+                "example_keys": [
+                  "1981",
+                  "1990",
+                  "1999"
+                ],
+                "observed_key_count": 19,
+                "pattern_coverage_percentage": 95.0,
+                "structural_coverage_percentage": 100.0,
+                "structural_similarity": 1.0,
+                "source_key_hash": "0e74be8b85fbfc36ac9e898f13129f5b653581e8352fc411da68dc9aa4147619",
+                "value_schema": {
+                  "type": "object",
+                  "properties": {
+                    "reading_count": {
+                      "$schemaRef": "sch_33cae01c0fe5"
+                    },
+                    "readings": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "date": {
+                            "$schemaRef": "sch_55bd470a62fe"
+                          },
+                          "patient_id": {
+                            "type": "integer",
+                            "missingOrNullPercentage": 4.02,
+                            "missingOrNullPercentageRange": [
+                              0.0,
+                              21.1
+                            ]
+                          },
+                          "presence_state": {
+                            "$schemaRef": "sch_55bd470a62fe"
+                          },
+                          "state_bucket": {
+                            "type": "string",
+                            "missingOrNullPercentage": 9.22,
+                            "missingOrNullPercentageRange": [
+                              0.0,
+                              33.98
+                            ]
+                          },
+                          "value": {
+                            "type": "number",
+                            "missingOrNullPercentage": 0.0
+                          }
+                        }
+                      },
+                      "missingOrNullPercentage": 0.0
+                    }
+                  },
+                  "missingOrNullPercentage": 35.53,
+                  "missingOrNullPercentageRange": [
+                    4.17,
+                    62.5
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "total_documents": 25
+      },
+      "patient_clinical_profiles": {
+        "field_count": 6,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": true,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "diagnosis": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "diagnosis_group": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "exam_diagnoses_by_state": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "null": {
+                    "items": {
+                      "properties": {
+                        "diagnosis": {
+                          "missingOrNullPercentage": 100.0,
+                          "type": null
+                        },
+                        "event_time": {
+                          "$schemaRef": "sch_55bd470a62fe"
+                        },
+                        "event_type": {
+                          "$schemaRef": "sch_55bd470a62fe"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "missingOrNullPercentage": 99.54,
+                    "type": "array"
+                  },
+                  "present": {
+                    "items": {
+                      "properties": {
+                        "diagnosis": {
+                          "$schemaRef": "sch_55bd470a62fe"
+                        },
+                        "event_time": {
+                          "$schemaRef": "sch_55bd470a62fe"
+                        },
+                        "event_type": {
+                          "$schemaRef": "sch_55bd470a62fe"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "missingOrNullPercentage": 95.33,
+                    "type": "array"
+                  }
+                },
+                "type": "object"
+              },
+              "patient_diagnosis": {
+                "$schemaRef": "sch_987876124ad8"
+              }
+            },
+            "type": "object"
+          },
+          "identity": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "admission": {
+                "$schemaRef": "sch_987876124ad8"
+              },
+              "patient_id": {
+                "$schemaRef": "sch_33cae01c0fe5"
+              },
+              "profile_dates": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "birthday": {
+                    "missingOrNullPercentage": 0.0,
+                    "properties": {
+                      "presence_state": {
+                        "$schemaRef": "sch_55bd470a62fe"
+                      },
+                      "value": {
+                        "missingOrNullPercentage": 0.1,
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "description_date": {
+                    "missingOrNullPercentage": 0.0,
+                    "properties": {
+                      "presence_state": {
+                        "$schemaRef": "sch_55bd470a62fe"
+                      },
+                      "value": {
+                        "missingOrNullPercentage": 17.5,
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "first_clinical_date": {
+                    "missingOrNullPercentage": 0.0,
+                    "properties": {
+                      "presence_state": {
+                        "$schemaRef": "sch_55bd470a62fe"
+                      },
+                      "value": {
+                        "missingOrNullPercentage": 20.9,
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              },
+              "sex": {
+                "$schemaRef": "sch_987876124ad8"
+              },
+              "source_db": {
+                "$schemaRef": "sch_55bd470a62fe"
+              }
+            },
+            "type": "object"
+          },
+          "provenance": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "source_columns": {
+                "$schemaRef": "sch_e51b33f821ec"
+              },
+              "source_tables": {
+                "$schemaRef": "sch_e51b33f821ec"
+              }
+            },
+            "type": "object"
+          },
+          "risk_profile": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "clinical_risk_tags": {
+                "$schemaRef": "sch_e51b33f821ec"
+              },
+              "measurement_group_state_buckets": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "blood_count_panel": {
+                    "missingOrNullPercentage": 74.4,
+                    "properties": {
+                      "elevated": {
+                        "missingOrNullPercentage": 47.45,
+                        "type": "integer"
+                      },
+                      "null": {
+                        "missingOrNullPercentage": 25.49,
+                        "type": "integer"
+                      },
+                      "observed": {
+                        "missingOrNullPercentage": 0.39,
+                        "type": "integer"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "chemistry_panel": {
+                    "missingOrNullPercentage": 74.4,
+                    "properties": {
+                      "null": {
+                        "missingOrNullPercentage": 19.61,
+                        "type": "integer"
+                      },
+                      "observed": {
+                        "missingOrNullPercentage": 1.18,
+                        "type": "integer"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "coagulation_panel": {
+                    "missingOrNullPercentage": 74.4,
+                    "properties": {
+                      "low": {
+                        "missingOrNullPercentage": 71.2,
+                        "type": "integer"
+                      },
+                      "null": {
+                        "$schemaRef": "sch_33cae01c0fe5"
+                      },
+                      "observed": {
+                        "missingOrNullPercentage": 2.75,
+                        "type": "integer"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "immune_inflammation_panel": {
+                    "missingOrNullPercentage": 74.4,
+                    "properties": {
+                      "elevated": {
+                        "missingOrNullPercentage": 60.0,
+                        "type": "integer"
+                      },
+                      "null": {
+                        "$schemaRef": "sch_33cae01c0fe5"
+                      },
+                      "observed": {
+                        "missingOrNullPercentage": 25.88,
+                        "type": "integer"
+                      },
+                      "qualitative_present": {
+                        "missingOrNullPercentage": 5.88,
+                        "type": "integer"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              },
+              "risk_group": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "thrombosis_state": {
+                "$schemaRef": "sch_55bd470a62fe"
+              }
+            },
+            "type": "object"
+          },
+          "timeline": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "events": {
+                "items": {
+                  "properties": {
+                    "diagnosis": {
+                      "missingOrNullPercentage": 0.0,
+                      "properties": {
+                        "presence_state": {
+                          "$schemaRef": "sch_55bd470a62fe"
+                        },
+                        "value": {
+                          "missingOrNullPercentage": 7.84,
+                          "type": "string"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "event_id": {
+                      "$schemaRef": "sch_55bd470a62fe"
+                    },
+                    "event_time": {
+                      "$schemaRef": "sch_55bd470a62fe"
+                    },
+                    "event_type": {
+                      "$schemaRef": "sch_55bd470a62fe"
+                    },
+                    "evidence_by_code": {
+                      "missingOrNullPercentage": 0.0,
+                      "properties": {
+                        "acl_iga": {
+                          "$schemaRef": "sch_fd33f1efa880"
+                        },
+                        "acl_igg": {
+                          "$schemaRef": "sch_ace71d8c1b38"
+                        },
+                        "acl_igm": {
+                          "$schemaRef": "sch_ace71d8c1b38"
+                        },
+                        "ana": {
+                          "$schemaRef": "sch_fd33f1efa880"
+                        },
+                        "kct": {
+                          "$schemaRef": "sch_ca611ef26146"
+                        },
+                        "lac": {
+                          "missingOrNullPercentage": 0.0,
+                          "properties": {
+                            "code": {
+                              "$schemaRef": "sch_55bd470a62fe"
+                            },
+                            "presence_state": {
+                              "$schemaRef": "sch_55bd470a62fe"
+                            },
+                            "semantic_group": {
+                              "$schemaRef": "sch_55bd470a62fe"
+                            },
+                            "value": {
+                              "missingOrNullPercentage": 72.55,
+                              "type": "string"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "rvvt": {
+                          "$schemaRef": "sch_ca611ef26146"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "evidence_state_buckets": {
+                      "missingOrNullPercentage": 0.0,
+                      "properties": {
+                        "null": {
+                          "items": {
+                            "properties": {
+                              "code": {
+                                "$schemaRef": "sch_55bd470a62fe"
+                              },
+                              "value": {
+                                "missingOrNullPercentage": 100.0,
+                                "type": null
+                              }
+                            },
+                            "type": "object"
+                          },
+                          "missingOrNullPercentage": 23.53,
+                          "type": "array"
+                        },
+                        "present": {
+                          "items": {
+                            "properties": {
+                              "code": {
+                                "$schemaRef": "sch_55bd470a62fe"
+                              },
+                              "value": {
+                                "missingOrNullPercentage": 0.0,
+                                "type": "number"
+                              }
+                            },
+                            "type": "object"
+                          },
+                          "missingOrNullPercentage": 0.0,
+                          "type": "array"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "symptoms": {
+                      "missingOrNullPercentage": 0.0,
+                      "properties": {
+                        "presence_state": {
+                          "$schemaRef": "sch_55bd470a62fe"
+                        },
+                        "value": {
+                          "missingOrNullPercentage": 88.24,
+                          "type": "string"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "thrombosis": {
+                      "missingOrNullPercentage": 0.0,
+                      "properties": {
+                        "presence_state": {
+                          "$schemaRef": "sch_55bd470a62fe"
+                        },
+                        "state": {
+                          "$schemaRef": "sch_55bd470a62fe"
+                        },
+                        "value": {
+                          "$schemaRef": "sch_33cae01c0fe5"
+                        }
+                      },
+                      "type": "object"
+                    }
+                  },
+                  "type": "object"
+                },
+                "missingOrNullPercentage": 0.0,
+                "type": "array"
+              },
+              "lab_panels_by_year": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "1992": {
+                    "missingOrNullPercentage": 93.54,
+                    "properties": {
+                      "measurement_state_counts": {
+                        "$schemaRef": "sch_f0c4047e5110"
+                      },
+                      "panel_count": {
+                        "$schemaRef": "sch_33cae01c0fe5"
+                      },
+                      "panels": {
+                        "items": {
+                          "properties": {
+                            "event_time": {
+                              "$schemaRef": "sch_55bd470a62fe"
+                            },
+                            "measurement_groups_by_state": {
+                              "missingOrNullPercentage": 0.0,
+                              "properties": {
+                                "null": {
+                                  "$schemaRef": "sch_215e8087f303"
+                                },
+                                "present": {
+                                  "items": {
+                                    "$schemaRef": "sch_b4594ee627ae"
+                                  },
+                                  "missingOrNullPercentage": 4.5,
+                                  "type": "array"
+                                }
+                              },
+                              "type": "object"
+                            },
+                            "measurements_by_code": {
+                              "missingOrNullPercentage": 0.0,
+                              "properties": {
+                                "CRP": {
+                                  "missingOrNullPercentage": 0.0,
+                                  "properties": {
+                                    "code": {
+                                      "$schemaRef": "sch_55bd470a62fe"
+                                    },
+                                    "presence_state": {
+                                      "$schemaRef": "sch_55bd470a62fe"
+                                    },
+                                    "semantic_group": {
+                                      "$schemaRef": "sch_55bd470a62fe"
+                                    },
+                                    "state_bucket": {
+                                      "$schemaRef": "sch_55bd470a62fe"
+                                    },
+                                    "value": {
+                                      "missingOrNullPercentage": 13.49,
+                                      "type": "string"
+                                    }
+                                  },
+                                  "type": "object"
+                                },
+                                "RNP": {
+                                  "missingOrNullPercentage": 0.0,
+                                  "properties": {
+                                    "code": {
+                                      "$schemaRef": "sch_55bd470a62fe"
+                                    },
+                                    "presence_state": {
+                                      "$schemaRef": "sch_55bd470a62fe"
+                                    },
+                                    "semantic_group": {
+                                      "$schemaRef": "sch_55bd470a62fe"
+                                    },
+                                    "state_bucket": {
+                                      "$schemaRef": "sch_55bd470a62fe"
+                                    },
+                                    "value": {
+                                      "missingOrNullPercentage": 95.5,
+                                      "type": "string"
+                                    }
+                                  },
+                                  "type": "object"
+                                }
+                              },
+                              "type": "object",
+                              "dynamic_key": true,
+                              "dynamic_key_format_version": 1,
+                              "dynamic_keys": [
+                                {
+                                  "key_pattern": "CATEGORY",
+                                  "key_regex": "^.+$",
+                                  "variant_id": "v1",
+                                  "example_keys": [
+                                    "C3",
+                                    "GOT",
+                                    "PLT"
+                                  ],
+                                  "observed_key_count": 6,
+                                  "pattern_coverage_percentage": 100.0,
+                                  "structural_coverage_percentage": 33.33,
+                                  "structural_similarity": 1.0,
+                                  "source_key_hash": "97a5e42f717be1c5482acfc9428855e76eedaffcfa539280729336786772c2ec",
+                                  "value_schema": {
+                                    "type": "object",
+                                    "properties": {
+                                      "code": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "presence_state": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "semantic_group": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "state_bucket": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "value": {
+                                        "type": "integer",
+                                        "missingOrNullPercentage": 21.17,
+                                        "missingOrNullPercentageRange": [
+                                          12.11,
+                                          32.18
+                                        ]
+                                      }
+                                    },
+                                    "missingOrNullPercentage": 0.0
+                                  }
+                                },
+                                {
+                                  "key_pattern": "CATEGORY",
+                                  "key_regex": "^.+$",
+                                  "variant_id": "v2",
+                                  "example_keys": [
+                                    "APTT",
+                                    "DNA-II",
+                                    "TAT"
+                                  ],
+                                  "observed_key_count": 5,
+                                  "pattern_coverage_percentage": 100.0,
+                                  "structural_coverage_percentage": 27.78,
+                                  "structural_similarity": 1.0,
+                                  "source_key_hash": "08d5a830b02fdc83ceaeafc149b37a31480690ef313ec5775da7501181bda06e",
+                                  "value_schema": {
+                                    "$schemaRef": "sch_ff4d332bf768"
+                                  }
+                                },
+                                {
+                                  "key_pattern": "CATEGORY",
+                                  "key_regex": "^.+$",
+                                  "variant_id": "v3",
+                                  "example_keys": [
+                                    "FG",
+                                    "PT",
+                                    "WBC"
+                                  ],
+                                  "observed_key_count": 5,
+                                  "pattern_coverage_percentage": 100.0,
+                                  "structural_coverage_percentage": 27.78,
+                                  "structural_similarity": 1.0,
+                                  "source_key_hash": "964c41c183f0cb1290af36c5744692e39a42e6e9545c90080a972b98ff839031",
+                                  "value_schema": {
+                                    "type": "object",
+                                    "properties": {
+                                      "code": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "presence_state": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "semantic_group": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "state_bucket": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "value": {
+                                        "type": "number",
+                                        "missingOrNullPercentage": 45.54,
+                                        "missingOrNullPercentageRange": [
+                                          12.11,
+                                          96.54
+                                        ]
+                                      }
+                                    },
+                                    "missingOrNullPercentage": 0.0
+                                  }
+                                }
+                              ]
+                            },
+                            "panel_id": {
+                              "$schemaRef": "sch_55bd470a62fe"
+                            },
+                            "panel_state": {
+                              "$schemaRef": "sch_78dc5a16aeb5"
+                            },
+                            "year": {
+                              "$schemaRef": "sch_55bd470a62fe"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "missingOrNullPercentage": 0.0,
+                        "type": "array"
+                      },
+                      "presence_state": {
+                        "$schemaRef": "sch_55bd470a62fe"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "1993": {
+                    "missingOrNullPercentage": 93.04,
+                    "properties": {
+                      "measurement_state_counts": {
+                        "$schemaRef": "sch_f0c4047e5110"
+                      },
+                      "panel_count": {
+                        "$schemaRef": "sch_33cae01c0fe5"
+                      },
+                      "panels": {
+                        "items": {
+                          "properties": {
+                            "event_time": {
+                              "$schemaRef": "sch_55bd470a62fe"
+                            },
+                            "measurement_groups_by_state": {
+                              "missingOrNullPercentage": 0.0,
+                              "properties": {
+                                "null": {
+                                  "$schemaRef": "sch_215e8087f303"
+                                },
+                                "present": {
+                                  "items": {
+                                    "$schemaRef": "sch_b4594ee627ae"
+                                  },
+                                  "missingOrNullPercentage": 3.95,
+                                  "type": "array"
+                                }
+                              },
+                              "type": "object"
+                            },
+                            "measurements_by_code": {
+                              "missingOrNullPercentage": 0.0,
+                              "properties": {
+                                "CRP": {
+                                  "missingOrNullPercentage": 0.0,
+                                  "properties": {
+                                    "code": {
+                                      "$schemaRef": "sch_55bd470a62fe"
+                                    },
+                                    "presence_state": {
+                                      "$schemaRef": "sch_55bd470a62fe"
+                                    },
+                                    "semantic_group": {
+                                      "$schemaRef": "sch_55bd470a62fe"
+                                    },
+                                    "state_bucket": {
+                                      "$schemaRef": "sch_55bd470a62fe"
+                                    },
+                                    "value": {
+                                      "missingOrNullPercentage": 7.57,
+                                      "type": "string"
+                                    }
+                                  },
+                                  "type": "object"
+                                },
+                                "RNP": {
+                                  "missingOrNullPercentage": 0.0,
+                                  "properties": {
+                                    "code": {
+                                      "$schemaRef": "sch_55bd470a62fe"
+                                    },
+                                    "presence_state": {
+                                      "$schemaRef": "sch_55bd470a62fe"
+                                    },
+                                    "semantic_group": {
+                                      "$schemaRef": "sch_55bd470a62fe"
+                                    },
+                                    "state_bucket": {
+                                      "$schemaRef": "sch_55bd470a62fe"
+                                    },
+                                    "value": {
+                                      "missingOrNullPercentage": 98.03,
+                                      "type": "string"
+                                    }
+                                  },
+                                  "type": "object"
+                                }
+                              },
+                              "type": "object",
+                              "dynamic_key": true,
+                              "dynamic_key_format_version": 1,
+                              "dynamic_keys": [
+                                {
+                                  "key_pattern": "CATEGORY",
+                                  "key_regex": "^.+$",
+                                  "variant_id": "v1",
+                                  "example_keys": [
+                                    "C3",
+                                    "GOT",
+                                    "PLT"
+                                  ],
+                                  "observed_key_count": 6,
+                                  "pattern_coverage_percentage": 100.0,
+                                  "structural_coverage_percentage": 33.33,
+                                  "structural_similarity": 1.0,
+                                  "source_key_hash": "97a5e42f717be1c5482acfc9428855e76eedaffcfa539280729336786772c2ec",
+                                  "value_schema": {
+                                    "type": "object",
+                                    "properties": {
+                                      "code": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "presence_state": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "semantic_group": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "state_bucket": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "value": {
+                                        "type": "integer",
+                                        "missingOrNullPercentage": 14.8,
+                                        "missingOrNullPercentageRange": [
+                                          7.89,
+                                          25.0
+                                        ]
+                                      }
+                                    },
+                                    "missingOrNullPercentage": 0.0
+                                  }
+                                },
+                                {
+                                  "key_pattern": "CATEGORY",
+                                  "key_regex": "^.+$",
+                                  "variant_id": "v2",
+                                  "example_keys": [
+                                    "APTT",
+                                    "DNA-II",
+                                    "TAT"
+                                  ],
+                                  "observed_key_count": 5,
+                                  "pattern_coverage_percentage": 100.0,
+                                  "structural_coverage_percentage": 27.78,
+                                  "structural_similarity": 1.0,
+                                  "source_key_hash": "08d5a830b02fdc83ceaeafc149b37a31480690ef313ec5775da7501181bda06e",
+                                  "value_schema": {
+                                    "$schemaRef": "sch_ff4d332bf768"
+                                  }
+                                },
+                                {
+                                  "key_pattern": "CATEGORY",
+                                  "key_regex": "^.+$",
+                                  "variant_id": "v3",
+                                  "example_keys": [
+                                    "FG",
+                                    "PT",
+                                    "WBC"
+                                  ],
+                                  "observed_key_count": 5,
+                                  "pattern_coverage_percentage": 100.0,
+                                  "structural_coverage_percentage": 27.78,
+                                  "structural_similarity": 1.0,
+                                  "source_key_hash": "964c41c183f0cb1290af36c5744692e39a42e6e9545c90080a972b98ff839031",
+                                  "value_schema": {
+                                    "type": "object",
+                                    "properties": {
+                                      "code": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "presence_state": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "semantic_group": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "state_bucket": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "value": {
+                                        "type": "number",
+                                        "missingOrNullPercentage": 44.08,
+                                        "missingOrNullPercentageRange": [
+                                          7.89,
+                                          98.36
+                                        ]
+                                      }
+                                    },
+                                    "missingOrNullPercentage": 0.0
+                                  }
+                                }
+                              ]
+                            },
+                            "panel_id": {
+                              "$schemaRef": "sch_55bd470a62fe"
+                            },
+                            "panel_state": {
+                              "$schemaRef": "sch_78dc5a16aeb5"
+                            },
+                            "year": {
+                              "$schemaRef": "sch_55bd470a62fe"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "missingOrNullPercentage": 0.0,
+                        "type": "array"
+                      },
+                      "presence_state": {
+                        "$schemaRef": "sch_55bd470a62fe"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "1999": {
+                    "missingOrNullPercentage": 97.17,
+                    "properties": {
+                      "measurement_state_counts": {
+                        "$schemaRef": "sch_f0c4047e5110"
+                      },
+                      "panel_count": {
+                        "$schemaRef": "sch_33cae01c0fe5"
+                      },
+                      "panels": {
+                        "items": {
+                          "properties": {
+                            "event_time": {
+                              "$schemaRef": "sch_55bd470a62fe"
+                            },
+                            "measurement_groups_by_state": {
+                              "missingOrNullPercentage": 0.0,
+                              "properties": {
+                                "null": {
+                                  "$schemaRef": "sch_215e8087f303"
+                                },
+                                "present": {
+                                  "$schemaRef": "sch_215e8087f303"
+                                }
+                              },
+                              "type": "object"
+                            },
+                            "measurements_by_code": {
+                              "missingOrNullPercentage": 0.0,
+                              "properties": {
+                                "CRP": {
+                                  "missingOrNullPercentage": 0.0,
+                                  "properties": {
+                                    "code": {
+                                      "$schemaRef": "sch_55bd470a62fe"
+                                    },
+                                    "presence_state": {
+                                      "$schemaRef": "sch_55bd470a62fe"
+                                    },
+                                    "semantic_group": {
+                                      "$schemaRef": "sch_55bd470a62fe"
+                                    },
+                                    "state_bucket": {
+                                      "$schemaRef": "sch_55bd470a62fe"
+                                    },
+                                    "value": {
+                                      "missingOrNullPercentage": 10.2,
+                                      "type": "string"
+                                    }
+                                  },
+                                  "type": "object"
+                                }
+                              },
+                              "type": "object",
+                              "dynamic_key": true,
+                              "dynamic_key_format_version": 1,
+                              "dynamic_keys": [
+                                {
+                                  "key_pattern": "CATEGORY",
+                                  "key_regex": "^.+$",
+                                  "variant_id": "v1",
+                                  "example_keys": [
+                                    "APTT",
+                                    "GOT",
+                                    "PLT"
+                                  ],
+                                  "observed_key_count": 7,
+                                  "pattern_coverage_percentage": 100.0,
+                                  "structural_coverage_percentage": 38.89,
+                                  "structural_similarity": 1.0,
+                                  "source_key_hash": "52cf1fe9bb1179ee5bfb83229923bbe5269caa8a604ddb7894b716f8e2a786de",
+                                  "value_schema": {
+                                    "type": "object",
+                                    "properties": {
+                                      "code": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "presence_state": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "semantic_group": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "state_bucket": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "value": {
+                                        "type": "integer",
+                                        "missingOrNullPercentage": 26.53,
+                                        "missingOrNullPercentageRange": [
+                                          0.0,
+                                          91.84
+                                        ]
+                                      }
+                                    },
+                                    "missingOrNullPercentage": 0.0
+                                  }
+                                },
+                                {
+                                  "key_pattern": "CATEGORY",
+                                  "key_regex": "^.+$",
+                                  "variant_id": "v2",
+                                  "example_keys": [
+                                    "DNA",
+                                    "PIC",
+                                    "TAT"
+                                  ],
+                                  "observed_key_count": 5,
+                                  "pattern_coverage_percentage": 100.0,
+                                  "structural_coverage_percentage": 27.78,
+                                  "structural_similarity": 1.0,
+                                  "source_key_hash": "8b5fbf313d76dea29a2d56fa394a58c5f0afe8120fadff02ea031271595804e1",
+                                  "value_schema": {
+                                    "$schemaRef": "sch_ff4d332bf768"
+                                  }
+                                },
+                                {
+                                  "key_pattern": "CATEGORY",
+                                  "key_regex": "^.+$",
+                                  "variant_id": "v3",
+                                  "example_keys": [
+                                    "FG",
+                                    "PT",
+                                    "WBC"
+                                  ],
+                                  "observed_key_count": 5,
+                                  "pattern_coverage_percentage": 100.0,
+                                  "structural_coverage_percentage": 27.78,
+                                  "structural_similarity": 1.0,
+                                  "source_key_hash": "964c41c183f0cb1290af36c5744692e39a42e6e9545c90080a972b98ff839031",
+                                  "value_schema": {
+                                    "type": "object",
+                                    "properties": {
+                                      "code": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "presence_state": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "semantic_group": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "state_bucket": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "value": {
+                                        "type": "number",
+                                        "missingOrNullPercentage": 36.74,
+                                        "missingOrNullPercentageRange": [
+                                          0.0,
+                                          91.84
+                                        ]
+                                      }
+                                    },
+                                    "missingOrNullPercentage": 0.0
+                                  }
+                                }
+                              ]
+                            },
+                            "panel_id": {
+                              "$schemaRef": "sch_55bd470a62fe"
+                            },
+                            "panel_state": {
+                              "$schemaRef": "sch_78dc5a16aeb5"
+                            },
+                            "year": {
+                              "$schemaRef": "sch_55bd470a62fe"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "missingOrNullPercentage": 0.0,
+                        "type": "array"
+                      },
+                      "presence_state": {
+                        "$schemaRef": "sch_55bd470a62fe"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object",
+                "dynamic_key": true,
+                "dynamic_key_format_version": 1,
+                "dynamic_keys": [
+                  {
+                    "key_pattern": "YYYY",
+                    "key_regex": "^(?:19|20)\\d{2}$",
+                    "variant_id": "v1",
+                    "example_keys": [
+                      "1981",
+                      "1989",
+                      "1998"
+                    ],
+                    "observed_key_count": 16,
+                    "pattern_coverage_percentage": 100.0,
+                    "structural_coverage_percentage": 84.21,
+                    "structural_similarity": 0.9628,
+                    "source_key_hash": "eea92d413517a9ffaa0d910a32b73cc76fe1652fef3bf131f74bdd77cc95d376",
+                    "value_schema": {
+                      "type": "object",
+                      "properties": {
+                        "measurement_state_counts": {
+                          "type": "object",
+                          "properties": {
+                            "null": {
+                              "$schemaRef": "sch_33cae01c0fe5"
+                            },
+                            "present": {
+                              "type": "integer",
+                              "missingOrNullPercentage": 0.54,
+                              "missingOrNullPercentageRange": [
+                                0.0,
+                                3.85
+                              ]
+                            }
+                          },
+                          "missingOrNullPercentage": 0.0
+                        },
+                        "panel_count": {
+                          "$schemaRef": "sch_33cae01c0fe5"
+                        },
+                        "panels": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "event_time": {
+                                "$schemaRef": "sch_55bd470a62fe"
+                              },
+                              "measurement_groups_by_state": {
+                                "type": "object",
+                                "properties": {
+                                  "null": {
+                                    "$schemaRef": "sch_215e8087f303"
+                                  },
+                                  "present": {
+                                    "type": "array",
+                                    "items": {
+                                      "$schemaRef": "sch_b4594ee627ae"
+                                    },
+                                    "missingOrNullPercentage": 4.17,
+                                    "missingOrNullPercentageRange": [
+                                      0.87,
+                                      10.17
+                                    ]
+                                  }
+                                },
+                                "missingOrNullPercentage": 0.0
+                              },
+                              "measurements_by_code": {
+                                "type": "object",
+                                "properties": {
+                                  "APTT": {
+                                    "type": "object",
+                                    "properties": {
+                                      "code": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "presence_state": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "semantic_group": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "state_bucket": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "value": {
+                                        "type": [
+                                          "integer",
+                                          "null"
+                                        ],
+                                        "missingOrNullPercentage": 99.56,
+                                        "missingOrNullPercentageRange": [
+                                          93.04,
+                                          100.0
+                                        ]
+                                      }
+                                    },
+                                    "missingOrNullPercentage": 0.0
+                                  },
+                                  "C3": {
+                                    "$schemaRef": "sch_3ae96b83295a"
+                                  },
+                                  "C4": {
+                                    "$schemaRef": "sch_3ae96b83295a"
+                                  },
+                                  "CRP": {
+                                    "type": "object",
+                                    "properties": {
+                                      "code": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "presence_state": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "semantic_group": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "state_bucket": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "value": {
+                                        "type": "string",
+                                        "missingOrNullPercentage": 13.22,
+                                        "missingOrNullPercentageRange": [
+                                          3.5,
+                                          22.38
+                                        ]
+                                      }
+                                    },
+                                    "missingOrNullPercentage": 0.0
+                                  },
+                                  "DNA": {
+                                    "type": "object",
+                                    "properties": {
+                                      "code": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "presence_state": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "semantic_group": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "state_bucket": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "value": {
+                                        "type": [
+                                          "null",
+                                          "string"
+                                        ],
+                                        "missingOrNullPercentage": 99.33,
+                                        "missingOrNullPercentageRange": [
+                                          91.54,
+                                          100.0
+                                        ]
+                                      }
+                                    },
+                                    "missingOrNullPercentage": 0.0
+                                  },
+                                  "DNA-II": {
+                                    "$schemaRef": "sch_ff4d332bf768"
+                                  },
+                                  "FG": {
+                                    "type": "object",
+                                    "properties": {
+                                      "code": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "presence_state": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "semantic_group": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "state_bucket": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "value": {
+                                        "type": [
+                                          "null",
+                                          "number"
+                                        ],
+                                        "missingOrNullPercentage": 97.96,
+                                        "missingOrNullPercentageRange": [
+                                          93.48,
+                                          100.0
+                                        ]
+                                      }
+                                    },
+                                    "missingOrNullPercentage": 0.0
+                                  },
+                                  "GOT": {
+                                    "type": "object",
+                                    "properties": {
+                                      "code": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "presence_state": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "semantic_group": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "state_bucket": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "value": {
+                                        "type": "integer",
+                                        "missingOrNullPercentage": 18.24,
+                                        "missingOrNullPercentageRange": [
+                                          3.48,
+                                          39.71
+                                        ]
+                                      }
+                                    },
+                                    "missingOrNullPercentage": 0.0
+                                  },
+                                  "GPT": {
+                                    "type": "object",
+                                    "properties": {
+                                      "code": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "presence_state": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "semantic_group": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "state_bucket": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "value": {
+                                        "type": "integer",
+                                        "missingOrNullPercentage": 18.25,
+                                        "missingOrNullPercentageRange": [
+                                          3.82,
+                                          39.71
+                                        ]
+                                      }
+                                    },
+                                    "missingOrNullPercentage": 0.0
+                                  },
+                                  "HGB": {
+                                    "$schemaRef": "sch_ba0c34a6a8d3"
+                                  },
+                                  "LDH": {
+                                    "type": "object",
+                                    "properties": {
+                                      "code": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "presence_state": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "semantic_group": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "state_bucket": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "value": {
+                                        "type": "integer",
+                                        "missingOrNullPercentage": 18.07,
+                                        "missingOrNullPercentageRange": [
+                                          3.48,
+                                          39.71
+                                        ]
+                                      }
+                                    },
+                                    "missingOrNullPercentage": 0.0
+                                  },
+                                  "PIC": {
+                                    "type": "object",
+                                    "properties": {
+                                      "code": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "presence_state": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "semantic_group": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "state_bucket": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "value": {
+                                        "type": [
+                                          "integer",
+                                          "null"
+                                        ],
+                                        "missingOrNullPercentage": 99.62,
+                                        "missingOrNullPercentageRange": [
+                                          97.83,
+                                          100.0
+                                        ]
+                                      }
+                                    },
+                                    "missingOrNullPercentage": 0.0
+                                  },
+                                  "PLT": {
+                                    "type": "object",
+                                    "properties": {
+                                      "code": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "presence_state": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "semantic_group": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "state_bucket": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "value": {
+                                        "type": "integer",
+                                        "missingOrNullPercentage": 17.68,
+                                        "missingOrNullPercentageRange": [
+                                          1.59,
+                                          59.21
+                                        ]
+                                      }
+                                    },
+                                    "missingOrNullPercentage": 0.0
+                                  },
+                                  "PT": {
+                                    "type": "object",
+                                    "properties": {
+                                      "code": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "presence_state": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "semantic_group": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "state_bucket": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "value": {
+                                        "type": [
+                                          "null",
+                                          "number"
+                                        ],
+                                        "missingOrNullPercentage": 96.83,
+                                        "missingOrNullPercentageRange": [
+                                          93.04,
+                                          100.0
+                                        ]
+                                      }
+                                    },
+                                    "missingOrNullPercentage": 0.0
+                                  },
+                                  "RBC": {
+                                    "$schemaRef": "sch_ba0c34a6a8d3"
+                                  },
+                                  "RNP": {
+                                    "type": "object",
+                                    "properties": {
+                                      "code": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "presence_state": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "semantic_group": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "state_bucket": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "value": {
+                                        "type": [
+                                          "null",
+                                          "string"
+                                        ],
+                                        "missingOrNullPercentage": 98.27,
+                                        "missingOrNullPercentageRange": [
+                                          95.76,
+                                          100.0
+                                        ]
+                                      }
+                                    },
+                                    "missingOrNullPercentage": 0.0
+                                  },
+                                  "TAT": {
+                                    "type": "object",
+                                    "properties": {
+                                      "code": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "presence_state": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "semantic_group": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "state_bucket": {
+                                        "$schemaRef": "sch_55bd470a62fe"
+                                      },
+                                      "value": {
+                                        "type": [
+                                          "integer",
+                                          "null"
+                                        ],
+                                        "missingOrNullPercentage": 99.71,
+                                        "missingOrNullPercentageRange": [
+                                          98.52,
+                                          100.0
+                                        ]
+                                      }
+                                    },
+                                    "missingOrNullPercentage": 0.0
+                                  },
+                                  "WBC": {
+                                    "$schemaRef": "sch_ba0c34a6a8d3"
+                                  }
+                                },
+                                "missingOrNullPercentage": 0.0
+                              },
+                              "panel_id": {
+                                "$schemaRef": "sch_55bd470a62fe"
+                              },
+                              "panel_state": {
+                                "$schemaRef": "sch_78dc5a16aeb5"
+                              },
+                              "year": {
+                                "$schemaRef": "sch_55bd470a62fe"
+                              }
+                            }
+                          },
+                          "missingOrNullPercentage": 0.0
+                        },
+                        "presence_state": {
+                          "$schemaRef": "sch_55bd470a62fe"
+                        }
+                      },
+                      "missingOrNullPercentage": 93.67,
+                      "missingOrNullPercentageRange": [
+                        90.38,
+                        97.39
+                      ]
+                    }
+                  }
+                ]
+              },
+              "timeline_presence": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "examination": {
+                    "$schemaRef": "sch_55bd470a62fe"
+                  },
+                  "external_medication_history": {
+                    "$schemaRef": "sch_55bd470a62fe"
+                  },
+                  "laboratory": {
+                    "$schemaRef": "sch_55bd470a62fe"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          }
+        },
+        "total_documents": 1238
+      }
+    },
+    "database_name": "thrombosis_prediction",
+    "total_collections": 3
+  },
+  "definitions": {
+    "subtrees": {
+      "sch_55bd470a62fe": {
+        "missingOrNullPercentage": 0.0,
+        "type": "string"
+      },
+      "sch_33cae01c0fe5": {
+        "missingOrNullPercentage": 0.0,
+        "type": "integer"
+      },
+      "sch_e51b33f821ec": {
+        "items": {
+          "type": "string"
+        },
+        "missingOrNullPercentage": 0.0,
+        "type": "array"
+      },
+      "sch_987876124ad8": {
+        "missingOrNullPercentage": 0.0,
+        "properties": {
+          "presence_state": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "value": {
+            "$schemaRef": "sch_55bd470a62fe"
+          }
+        },
+        "type": "object"
+      },
+      "sch_091436bd8997": {
+        "properties": {
+          "clinical_risk_tags": {
+            "$schemaRef": "sch_e51b33f821ec"
+          },
+          "patient_id": {
+            "$schemaRef": "sch_33cae01c0fe5"
+          },
+          "risk_group": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "sex": {
+            "$schemaRef": "sch_987876124ad8"
+          },
+          "thrombosis_state": {
+            "$schemaRef": "sch_55bd470a62fe"
+          }
+        },
+        "type": "object"
+      },
+      "sch_4162396a28d2": {
+        "items": {
+          "$schemaRef": "sch_091436bd8997"
+        },
+        "missingOrNullPercentage": 96.43,
+        "type": "array"
+      },
+      "sch_fd33f1efa880": {
+        "missingOrNullPercentage": 0.0,
+        "properties": {
+          "code": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "presence_state": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "semantic_group": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "value": {
+            "$schemaRef": "sch_33cae01c0fe5"
+          }
+        },
+        "type": "object"
+      },
+      "sch_ace71d8c1b38": {
+        "missingOrNullPercentage": 0.0,
+        "properties": {
+          "code": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "presence_state": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "semantic_group": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "value": {
+            "missingOrNullPercentage": 0.0,
+            "type": "number"
+          }
+        },
+        "type": "object"
+      },
+      "sch_ca611ef26146": {
+        "missingOrNullPercentage": 0.0,
+        "properties": {
+          "code": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "presence_state": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "semantic_group": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "value": {
+            "missingOrNullPercentage": 76.47,
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "sch_f0c4047e5110": {
+        "missingOrNullPercentage": 0.0,
+        "properties": {
+          "null": {
+            "$schemaRef": "sch_33cae01c0fe5"
+          },
+          "present": {
+            "$schemaRef": "sch_33cae01c0fe5"
+          }
+        },
+        "type": "object"
+      },
+      "sch_b4594ee627ae": {
+        "properties": {
+          "code": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "semantic_group": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "state_bucket": {
+            "$schemaRef": "sch_55bd470a62fe"
+          }
+        },
+        "type": "object"
+      },
+      "sch_215e8087f303": {
+        "items": {
+          "$schemaRef": "sch_b4594ee627ae"
+        },
+        "missingOrNullPercentage": 0.0,
+        "type": "array"
+      },
+      "sch_ff4d332bf768": {
+        "type": "object",
+        "properties": {
+          "code": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "presence_state": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "semantic_group": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "state_bucket": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "value": {
+            "type": "null",
+            "missingOrNullPercentage": 100.0
+          }
+        },
+        "missingOrNullPercentage": 0.0
+      },
+      "sch_78dc5a16aeb5": {
+        "missingOrNullPercentage": 0.0,
+        "properties": {
+          "missing_code_count": {
+            "$schemaRef": "sch_33cae01c0fe5"
+          },
+          "presence_state": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "present_code_count": {
+            "$schemaRef": "sch_33cae01c0fe5"
+          }
+        },
+        "type": "object"
+      },
+      "sch_3ae96b83295a": {
+        "type": "object",
+        "properties": {
+          "code": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "presence_state": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "semantic_group": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "state_bucket": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "value": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "missingOrNullPercentage": 56.25,
+            "missingOrNullPercentageRange": [
+              20.38,
+              100.0
+            ]
+          }
+        },
+        "missingOrNullPercentage": 0.0
+      },
+      "sch_53fe92b1c032": {
+        "type": "number",
+        "missingOrNullPercentage": 10.87,
+        "missingOrNullPercentageRange": [
+          1.59,
+          23.37
+        ]
+      },
+      "sch_ba0c34a6a8d3": {
+        "type": "object",
+        "properties": {
+          "code": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "presence_state": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "semantic_group": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "state_bucket": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "value": {
+            "$schemaRef": "sch_53fe92b1c032"
+          }
+        },
+        "missingOrNullPercentage": 0.0
+      }
+    }
+  },
+  "validation": {
+    "coverage_passed": true,
+    "coverage_error_count": 0,
+    "coverage_errors": []
+  },
+  "metrics": {
+    "source_compact_bytes": 184699,
+    "output_compact_bytes": 28628,
+    "source_estimated_tokens": 62093,
+    "output_estimated_tokens": 8987,
+    "dynamic_key_groups": 11,
+    "generalized_key_count": 84,
+    "subtree_definitions": 17,
+    "exact_key_groups": 0,
+    "schema_references": 204,
+    "component_references": 0,
+    "template_references": 0,
+    "schema_nodes": 349,
+    "explicit_properties": 301
+  }
+}

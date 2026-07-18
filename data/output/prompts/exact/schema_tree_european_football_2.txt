@@ -1,0 +1,686 @@
+database european_football_2
+profile exact
+collection league_season_buckets
+  _id -> @sch_55bd470a62fe
+  country -> @sch_ef21bc83e8fb
+  league -> @sch_ef21bc83e8fb
+  matches_by_stage:object
+    1:object
+      fixtures:array
+        []:object [template=@tpl_70255be6b514]
+    10 -> @sch_f17534c671cc
+    11:object [missing=1.14%]
+      fixtures:array
+        []:object [template=@tpl_70255be6b514]
+    12:object [missing=1.14%]
+      fixtures:array
+        []:object [template=@tpl_70255be6b514]
+    13:object [missing=1.14%]
+      fixtures:array
+        []:object [template=@tpl_70255be6b514]
+    14 -> @sch_02dc487e1811
+    15 -> @sch_bb9aa52fdd44
+    16 -> @sch_cc16bda70748
+    17 -> @sch_a20afbbd8b88
+    18 -> @sch_02dc487e1811
+    19 -> @sch_bb9aa52fdd44
+    2 -> @sch_e598e00d9ebb
+    20:object [missing=1.14%]
+      fixtures:array
+        []:object [template=@tpl_70255be6b514]
+    21:object [missing=1.14%]
+      fixtures:array
+        []:object [template=@tpl_70255be6b514]
+    22:object [missing=1.14%]
+      fixtures:array
+        []:object [template=@tpl_70255be6b514]
+    23:object [missing=1.14%]
+      fixtures:array
+        []:object [template=@tpl_70255be6b514]
+    24:object [missing=1.14%]
+      fixtures:array
+        []:object [template=@tpl_70255be6b514]
+    25:object [missing=1.14%]
+      fixtures:array
+        []:object [template=@tpl_70255be6b514]
+    26:object [missing=1.14%]
+      fixtures:array
+        []:object [template=@tpl_70255be6b514]
+    27 -> @sch_f17534c671cc
+    28 -> @sch_cc16bda70748
+    29:object [missing=1.14%]
+      fixtures:array
+        []:object [template=@tpl_70255be6b514]
+    3:object
+      fixtures:array
+        []:object [template=@tpl_70255be6b514]
+    30 -> @sch_a20afbbd8b88
+    31 -> @sch_fc0e65ef15ee
+    32:object [missing=23.86%]
+      fixtures:array
+        []:object [template=@tpl_70255be6b514]
+    33 -> @sch_fc0e65ef15ee
+    34:object [missing=23.86%]
+      fixtures:array
+        []:object [template=@tpl_70255be6b514]
+    35:object [missing=45.45%]
+      fixtures:array
+        []:object [template=@tpl_70255be6b514]
+    36:object [missing=45.45%]
+      fixtures:array
+        []:object [template=@tpl_70255be6b514]
+    37 -> @sch_a9e769747523
+    38 -> @sch_a9e769747523
+    4 -> @sch_e598e00d9ebb
+    5:object
+      fixtures:array
+        []:object [template=@tpl_70255be6b514]
+    6:object
+      fixtures -> @sch_f8efbf70af63
+    7:object [missing=1.14%]
+      fixtures:array
+        []:object [template=@tpl_70255be6b514]
+    8:object [missing=1.14%]
+      fixtures:array
+        []:object [template=@tpl_70255be6b514]
+    9 -> @sch_cc16bda70748
+  schema_state:object
+    country -> @sch_55bd470a62fe
+    external_standings_feed -> @sch_55bd470a62fe
+    matches -> @sch_55bd470a62fe
+  season -> @sch_55bd470a62fe
+  team_table:array
+    []:object
+      goals_against -> @sch_33cae01c0fe5
+      goals_for -> @sch_33cae01c0fe5
+      played -> @sch_33cae01c0fe5
+      result_buckets_by_result:object
+        draws -> @sch_324100876bdc
+        losses -> @sch_324100876bdc
+        wins -> @sch_324100876bdc
+      team:object [template=@tpl_e20e2abb2245]
+  teams_by_result_bucket:object
+    away_win:object
+      teams:array
+        []:object [template=@tpl_61a2b966b8b8]
+    draw:object
+      teams:array
+        []:object [template=@tpl_61a2b966b8b8]
+    home_win:object
+      teams:array
+        []:object [template=@tpl_61a2b966b8b8]
+    scheduled_or_missing_score:object
+      teams:array
+        []:unknown
+collection match_documents
+  _id -> @sch_55bd470a62fe
+  betting_market:object
+    bookmakers_by_code:object
+      B365:object [missing=10.91%;components=@cmp_a7399c64e6e9]
+        state -> @sch_55bd470a62fe
+      BS:object [missing=39.84%;components=@cmp_a7399c64e6e9]
+        state -> @sch_55bd470a62fe
+      BW -> @sch_053807f42ede
+      GB:object [missing=39.54%;components=@cmp_a7399c64e6e9]
+        state -> @sch_55bd470a62fe
+      IW -> @sch_f4cdd92e2cd7
+      LB:object [missing=11.21%;components=@cmp_a7399c64e6e9]
+        state -> @sch_55bd470a62fe
+      PS:object [missing=59.21%;components=@cmp_a7399c64e6e9]
+        state -> @sch_55bd470a62fe
+      SJ:object [missing=28.43%;components=@cmp_a7399c64e6e9]
+        state -> @sch_55bd470a62fe
+      VC -> @sch_f4cdd92e2cd7
+      WH -> @sch_053807f42ede
+    schema_state -> @sch_55bd470a62fe
+  competition:object
+    country -> @sch_ef21bc83e8fb
+    date:object
+      state -> @sch_55bd470a62fe
+      value -> @sch_55bd470a62fe
+    league -> @sch_ef21bc83e8fb
+    season -> @sch_55bd470a62fe
+    stage -> @sch_33cae01c0fe5
+  identity:object
+    match_api_id -> @sch_33cae01c0fe5
+    match_api_id_state -> @sch_55bd470a62fe
+    match_id -> @sch_33cae01c0fe5
+  lineups:object
+    away:object
+      formation_slots_by_role:object [template=@tpl_ad7eac123bc2]
+      players:array
+        []:object [template=@tpl_72fd52cbc6a1]
+      schema_state -> @sch_55bd470a62fe
+    home:object
+      formation_slots_by_role:object [template=@tpl_ad7eac123bc2]
+      players:array
+        []:object [template=@tpl_72fd52cbc6a1]
+      schema_state -> @sch_55bd470a62fe
+  observability:object
+    keys([card_feed_state,goal_event_feed_state,lineup_coordinates_state,possession_feed_state,shot_feed_state]) -> @sch_55bd470a62fe
+  scoreline:object
+    away_goals -> @sch_33cae01c0fe5
+    goal_total -> @sch_33cae01c0fe5
+    home_goals -> @sch_33cae01c0fe5
+    status_bucket -> @sch_55bd470a62fe
+  teams:object
+    away:object [template=@tpl_e20e2abb2245]
+    home:object [template=@tpl_e20e2abb2245]
+collection player_profiles
+  _id -> @sch_55bd470a62fe
+  attribute_timeline:object
+    by_year:object
+      2007:object
+        snapshots:array
+          []:object [template=@tpl_28f896c4e30f]
+      2008:object [missing=49.5%]
+        snapshots:array
+          []:object [template=@tpl_28f896c4e30f]
+      2009:object [missing=42.48%]
+        snapshots:array
+          []:object [template=@tpl_28f896c4e30f]
+      2010:object [missing=37.47%]
+        snapshots:array
+          []:object [template=@tpl_28f896c4e30f]
+      2011:object [missing=35.97%]
+        snapshots:array
+          []:object [template=@tpl_28f896c4e30f]
+      2012:object [missing=33.97%]
+        snapshots -> @sch_218657aeb553
+      2013:object [missing=31.0%]
+        snapshots -> @sch_2fb273fad8a7
+      2014:object [missing=31.1%]
+        snapshots -> @sch_2fb273fad8a7
+      2015:object [missing=31.93%]
+        snapshots -> @sch_218657aeb553
+      2016:object [missing=47.45%]
+        snapshots -> @sch_218657aeb553
+    preferred_foot_state -> @sch_55bd470a62fe
+  player -> @sch_57b269a8a7ae
+  rating_by_season:object
+    2007 -> @sch_f430c315f592
+    2008:object [missing=49.5%;components=@cmp_b931b9a1babb]
+      state -> @sch_55bd470a62fe
+    2009:object [missing=42.48%;components=@cmp_b931b9a1babb]
+      state -> @sch_55bd470a62fe
+    2010:object [missing=37.47%;components=@cmp_b931b9a1babb]
+      state -> @sch_55bd470a62fe
+    2011:object [missing=35.97%;components=@cmp_b931b9a1babb]
+      state -> @sch_55bd470a62fe
+    2012:object [missing=33.97%;components=@cmp_b931b9a1babb]
+      state -> @sch_55bd470a62fe
+    2013:object [missing=31.0%;components=@cmp_b931b9a1babb]
+      state -> @sch_55bd470a62fe
+    2014:object [missing=31.1%;components=@cmp_b931b9a1babb]
+      state -> @sch_55bd470a62fe
+    2015:object [missing=31.93%;components=@cmp_b931b9a1babb]
+      state -> @sch_55bd470a62fe
+    2016:object [missing=47.45%;components=@cmp_b931b9a1babb]
+      state -> @sch_55bd470a62fe
+  schema_state:object
+    attributes -> @sch_55bd470a62fe
+    birthday -> @sch_55bd470a62fe
+    external_transfer_feed -> @sch_55bd470a62fe
+    profile -> @sch_55bd470a62fe
+collection team_profiles
+  _id -> @sch_55bd470a62fe
+  attribute_timeline:object
+    by_year:object
+      2010:object [missing=19.4%]
+        snapshots -> @sch_3bd7ac84c5ac
+      2011 -> @sch_6b08bbac87ae
+      2012 -> @sch_3f7b161cf547
+      2013 -> @sch_3f7b161cf547
+      2014 -> @sch_6b08bbac87ae
+      2015:object [missing=18.12%]
+        snapshots -> @sch_3bd7ac84c5ac
+    schema_state -> @sch_55bd470a62fe
+  matches_by_season:object
+    2008/2009:object [missing=37.12%]
+      fixtures:array
+        []:object [template=@tpl_6c6f93f5be32]
+          keys([country,date,league,result_bucket,side]) -> @sch_55bd470a62fe
+      summary -> @sch_d3a0647dd689
+    2009/2010:object [missing=37.92%]
+      fixtures -> @sch_b3afa44a6b11
+      summary -> @sch_d3a0647dd689
+    2010/2011 -> @sch_07512ea06cad
+    2011/2012 -> @sch_07512ea06cad
+    2012/2013:object [missing=37.58%]
+      fixtures -> @sch_b3afa44a6b11
+      summary -> @sch_d3a0647dd689
+    2013/2014:object [missing=41.61%]
+      fixtures -> @sch_b3afa44a6b11
+      summary -> @sch_d3a0647dd689
+    2014/2015:object [missing=36.91%]
+      fixtures -> @sch_b3afa44a6b11
+      summary -> @sch_d3a0647dd689
+    2015/2016:object [missing=36.91%]
+      fixtures:array
+        []:object [template=@tpl_6c6f93f5be32]
+          keys([country,date,league,result_bucket,side]) -> @sch_55bd470a62fe
+      summary -> @sch_d3a0647dd689
+  players:array
+    []:object
+      first_seen_match_id -> @sch_33cae01c0fe5
+      player -> @sch_57b269a8a7ae
+      rating_by_season:object
+        2007 -> @sch_f430c315f592
+        2008:object [missing=19.6%;components=@cmp_b931b9a1babb]
+          state -> @sch_55bd470a62fe
+        2009:object [missing=18.26%;components=@cmp_b931b9a1babb]
+          state -> @sch_55bd470a62fe
+        2010:object [missing=15.45%;components=@cmp_b931b9a1babb]
+          state -> @sch_55bd470a62fe
+        2011:object [missing=18.66%;components=@cmp_b931b9a1babb]
+          state -> @sch_55bd470a62fe
+        2012:object [missing=22.01%;components=@cmp_b931b9a1babb]
+          state -> @sch_55bd470a62fe
+        2013:object [missing=25.82%;components=@cmp_b931b9a1babb]
+          state -> @sch_55bd470a62fe
+        2014:object [missing=32.51%;components=@cmp_b931b9a1babb]
+          state -> @sch_55bd470a62fe
+        2015:object [missing=39.69%;components=@cmp_b931b9a1babb]
+          state -> @sch_55bd470a62fe
+        2016:object [missing=59.13%;components=@cmp_b931b9a1babb]
+          state -> @sch_55bd470a62fe
+  schema_state:object
+    attributes -> @sch_55bd470a62fe
+    external_injury_feed -> @sch_55bd470a62fe
+    matches -> @sch_55bd470a62fe
+    players -> @sch_55bd470a62fe
+  team:object [template=@tpl_e20e2abb2245]
+definitions subtrees
+  @sch_55bd470a62fe:string
+  @sch_33cae01c0fe5:integer
+  @sch_ef21bc83e8fb:object
+    id -> @sch_33cae01c0fe5
+    name -> @sch_55bd470a62fe
+  @sch_f17534c671cc:object [missing=1.14%]
+    fixtures:array
+      []:object [template=@tpl_70255be6b514]
+  @sch_2193396ebe04:object [template=@tpl_70255be6b514]
+  @sch_f8efbf70af63:array
+    [] -> @sch_2193396ebe04
+  @sch_02dc487e1811:object [missing=1.14%]
+    fixtures -> @sch_f8efbf70af63
+  @sch_e8f7393dccdc:object [template=@tpl_70255be6b514]
+  @sch_da5ddde6a3f1:array
+    [] -> @sch_e8f7393dccdc
+  @sch_bb9aa52fdd44:object [missing=1.14%]
+    fixtures -> @sch_da5ddde6a3f1
+  @sch_3a0ea3da7335:object [template=@tpl_70255be6b514]
+  @sch_62a0705c09c2:array
+    [] -> @sch_3a0ea3da7335
+  @sch_cc16bda70748:object [missing=1.14%]
+    fixtures -> @sch_62a0705c09c2
+  @sch_0b317704ddde:object [template=@tpl_70255be6b514]
+  @sch_4987164e7e23:array
+    [] -> @sch_0b317704ddde
+  @sch_a20afbbd8b88:object [missing=1.14%]
+    fixtures -> @sch_4987164e7e23
+  @sch_2a026b2436b5:object [template=@tpl_70255be6b514]
+  @sch_4d184ac71a06:array
+    [] -> @sch_2a026b2436b5
+  @sch_e598e00d9ebb:object
+    fixtures -> @sch_4d184ac71a06
+  @sch_ef221e213350:object [template=@tpl_70255be6b514]
+  @sch_660fbb9aaf14:array
+    [] -> @sch_ef221e213350
+  @sch_fc0e65ef15ee:object [missing=23.86%]
+    fixtures -> @sch_660fbb9aaf14
+  @sch_98e524392494:object [template=@tpl_70255be6b514]
+  @sch_44b99f55b247:array
+    [] -> @sch_98e524392494
+  @sch_a9e769747523:object [missing=54.55%]
+    fixtures -> @sch_44b99f55b247
+  @sch_bfda9b930b11:object [components=@cmp_76d9c81706c2]
+    match_id -> @sch_33cae01c0fe5
+  @sch_eaf9faff4e2a:array
+    [] -> @sch_bfda9b930b11
+  @sch_324100876bdc:object
+    matches -> @sch_eaf9faff4e2a
+  @sch_053807f42ede:object [missing=11.01%;components=@cmp_a7399c64e6e9]
+    state -> @sch_55bd470a62fe
+  @sch_f4cdd92e2cd7:object [missing=11.31%;components=@cmp_a7399c64e6e9]
+    state -> @sch_55bd470a62fe
+  @sch_218657aeb553:array
+    []:object [template=@tpl_28f896c4e30f]
+  @sch_9e12268b0b8c:object [template=@tpl_28f896c4e30f]
+  @sch_2fb273fad8a7:array
+    [] -> @sch_9e12268b0b8c
+  @sch_57b269a8a7ae:object [components=@cmp_84fb7001f12d]
+    name -> @sch_55bd470a62fe
+  @sch_f430c315f592:object [components=@cmp_b931b9a1babb]
+    state -> @sch_55bd470a62fe
+  @sch_a1ba5028c7ed:object [components=@cmp_c37607cb0955]
+    passing -> @sch_33cae01c0fe5
+  @sch_7744eaad36c4:object [components=@cmp_4d5bbd63c211]
+    passing -> @sch_33cae01c0fe5
+  @sch_d43125f6ca65:object
+    aggression -> @sch_33cae01c0fe5
+    line -> @sch_55bd470a62fe
+    pressure -> @sch_33cae01c0fe5
+    width -> @sch_33cae01c0fe5
+  @sch_48f06acff438:object
+    build_up -> @sch_a1ba5028c7ed
+    chance_creation -> @sch_7744eaad36c4
+    date -> @sch_55bd470a62fe
+    defence -> @sch_d43125f6ca65
+    presence_state -> @sch_55bd470a62fe
+  @sch_3bd7ac84c5ac:array
+    [] -> @sch_48f06acff438
+  @sch_6b08bbac87ae:object [missing=18.39%]
+    snapshots -> @sch_3bd7ac84c5ac
+  @sch_3f7b161cf547:object [missing=19.06%]
+    snapshots -> @sch_3bd7ac84c5ac
+  @sch_d3a0647dd689:object
+    keys([draws,goals_against,goals_for,played,wins]) -> @sch_33cae01c0fe5
+  @sch_156ea6132069:object [template=@tpl_6c6f93f5be32]
+    keys([country,date,league,result_bucket,side]) -> @sch_55bd470a62fe
+  @sch_b3afa44a6b11:array
+    [] -> @sch_156ea6132069
+  @sch_a7a41f255d05:object [template=@tpl_6c6f93f5be32]
+    keys([country,date,league,result_bucket,side]) -> @sch_55bd470a62fe
+  @sch_15e12df81f43:array
+    [] -> @sch_a7a41f255d05
+  @sch_07512ea06cad:object [missing=37.58%]
+    fixtures -> @sch_15e12df81f43
+    summary -> @sch_d3a0647dd689
+definitions templates
+  @tpl_e20e2abb2245:unknown
+    long_name:string
+    name_state:string
+    short_name:string
+    team_api_id:integer
+    team_fifa_api_id:integer [missing=0.46%]
+  @tpl_70255be6b514:unknown
+    away:object
+      long_name:string
+      name_state:string
+      short_name:string
+      team_api_id:integer
+      team_fifa_api_id:integer [missing=0.69%]
+    date:string
+    home:object
+      long_name:string
+      name_state:string
+      short_name:string
+      team_api_id:integer
+      team_fifa_api_id:integer [missing=0.46%]
+    match_id:integer
+    result_bucket:string
+  @tpl_87da6ff45345:unknown
+    coordinates:object
+      state:string
+      x:integer
+      y:integer
+    player:object
+      birthday:object
+        state:string
+        value:string
+      body:object
+        height:object
+          state:string
+          value:integer
+        weight:object
+          state:string
+          value:integer
+      name:string
+      player_api_id:integer
+      player_fifa_api_id:integer
+    slot:integer
+  @tpl_ad7eac123bc2:unknown
+    attack:object [missing=4.6%]
+      players:array
+        []:object
+          coordinates:object
+            state:string
+            x:integer
+            y:integer
+          player:object
+            birthday:object
+              state:string
+              value:string
+            body:object
+              height:object
+                state:string
+                value:integer
+              weight:object
+                state:string
+                value:integer
+            name:string
+            player_api_id:integer
+            player_fifa_api_id:integer
+          slot:integer
+    goalkeeper_defence:object [missing=4.9%]
+      players:array
+        []:object
+          coordinates:object
+            state:string
+            x:integer
+            y:integer
+          player:object
+            birthday:object
+              state:string
+              value:string
+            body:object
+              height:object
+                state:string
+                value:integer
+              weight:object
+                state:string
+                value:integer
+            name:string
+            player_api_id:integer
+            player_fifa_api_id:integer
+          slot:integer
+    midfield:object [missing=4.6%]
+      players:array
+        []:object
+          coordinates:object
+            state:string
+            x:integer
+            y:integer
+          player:object
+            birthday:object
+              state:string
+              value:string
+            body:object
+              height:object
+                state:string
+                value:integer
+              weight:object
+                state:string
+                value:integer
+            name:string
+            player_api_id:integer
+            player_fifa_api_id:integer
+          slot:integer
+    unknown:object [missing=96.42%]
+      players:array
+        []:object
+          coordinates:object
+            state:string
+            x:null [missing=100.0%]
+            y:null [missing=100.0%]
+          player:object
+            birthday:object
+              state:string
+              value:string
+            body:object
+              height:object
+                state:string
+                value:integer
+              weight:object
+                state:string
+                value:integer
+            name:string
+            player_api_id:integer
+            player_fifa_api_id:integer
+          slot:integer
+  @tpl_6c6f93f5be32:unknown
+    match_id:integer
+    opponent:object
+      long_name:string
+      name_state:string
+      short_name:string
+      team_api_id:integer
+      team_fifa_api_id:integer
+    score:object
+      against:integer
+      for:integer
+    stage:integer
+  @tpl_28f896c4e30f:unknown
+    date:string
+    overall_rating:integer
+    pace:object
+      acceleration:integer
+      agility:integer
+      sprint_speed:integer
+    potential:integer
+    technical:object
+      ball_control:integer
+      dribbling:integer
+      finishing:integer
+      short_passing:integer
+    work_rate:object
+      attacking:string
+      defensive:string
+  @tpl_72fd52cbc6a1:unknown
+    coordinates:object
+      state:string
+      x:integer [missing=3.25%]
+      y:integer [missing=3.25%]
+    player:object
+      birthday:object
+        state:string
+        value:string
+      body:object
+        height:object
+          state:string
+          value:integer
+        weight:object
+          state:string
+          value:integer
+      name:string
+      player_api_id:integer
+      player_fifa_api_id:integer
+    rating_by_season:object
+      2007:object
+        latest_date:string
+        overall_rating:integer
+        potential:integer
+        sprint_speed:integer
+        state:string
+      2008:object [missing=30.72%]
+        latest_date:string
+        overall_rating:integer
+        potential:integer
+        sprint_speed:integer
+        state:string
+      2009:object [missing=24.41%]
+        latest_date:string
+        overall_rating:integer
+        potential:integer
+        sprint_speed:integer
+        state:string
+      2010:object [missing=15.38%]
+        latest_date:string
+        overall_rating:integer
+        potential:integer
+        sprint_speed:integer
+        state:string
+      2011:object [missing=12.25%]
+        latest_date:string
+        overall_rating:integer
+        potential:integer
+        sprint_speed:integer
+        state:string
+      2012:object [missing=11.18%]
+        latest_date:string
+        overall_rating:integer
+        potential:integer
+        sprint_speed:integer
+        state:string
+      2013:object [missing=10.99%]
+        latest_date:string
+        overall_rating:integer
+        potential:integer
+        sprint_speed:integer
+        state:string
+      2014:object [missing=14.04%]
+        latest_date:string
+        overall_rating:integer
+        potential:integer
+        sprint_speed:integer
+        state:string
+      2015:object [missing=20.37%]
+        latest_date:string
+        overall_rating:integer
+        potential:integer
+        sprint_speed:integer
+        state:string
+      2016:object [missing=42.35%]
+        latest_date:string
+        overall_rating:integer
+        potential:integer
+        sprint_speed:integer
+        state:string
+    role:string
+    slot:integer
+  @tpl_c760e1e09285:unknown
+    state:string
+    x:integer
+    y:integer
+  @tpl_61a2b966b8b8:unknown
+    match_id:integer
+    score:object
+      away:integer
+      home:integer
+    team:object
+      long_name:string
+      name_state:string
+      short_name:string
+      team_api_id:integer
+      team_fifa_api_id:integer [missing=0.46%]
+  @tpl_84d0e8d84cc9:unknown
+    ball_control:integer
+    dribbling:integer
+    finishing:integer
+    short_passing:integer
+definitions components
+  @cmp_b931b9a1babb:unknown
+    latest_date:string
+    overall_rating:integer
+    potential:integer
+    sprint_speed:integer
+  @cmp_a7399c64e6e9:unknown
+    away:number
+    draw:number
+    home:number
+  @cmp_84fb7001f12d:unknown
+    birthday:object
+      state:string
+      value:string
+    body:object
+      height:object
+        state:string
+        value:integer
+      weight:object
+        state:string
+        value:integer
+    player_api_id:integer
+    player_fifa_api_id:integer
+  @cmp_c37607cb0955:unknown
+    passing_class:string
+    speed:integer
+    speed_class:string
+  @cmp_76d9c81706c2:unknown
+    score:object
+      against:integer
+      for:integer
+    side:string
+  @cmp_4d5bbd63c211:unknown
+    crossing:integer
+    shooting:integer

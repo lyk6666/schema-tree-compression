@@ -1,0 +1,246 @@
+database codebase_community
+profile covering
+collection community_threads
+  _id:objectId
+  answers:object
+    items:array
+      []:object
+        accepted_state -> @sch_55bd470a62fe
+        answer_id -> @sch_33cae01c0fe5
+        comments_by_year:object
+          <YYYY#v1>:object [missing=88.42%]
+            count -> @sch_33cae01c0fe5
+            max_score -> @sch_33cae01c0fe5
+            positive_count -> @sch_33cae01c0fe5
+            year -> @sch_55bd470a62fe
+        created_at -> @sch_55bd470a62fe
+        lifecycle:object
+          community_owned_state -> @sch_55bd470a62fe
+          last_activity_at -> @sch_55bd470a62fe
+          last_edit_at:string [missing=62.9%]
+        owner:object
+          display_name:string [missing=0.09%]
+          presence_state -> @sch_55bd470a62fe
+          reputation_bucket -> @sch_55bd470a62fe
+          user_id:integer [missing=1.56%]
+        quality_bucket -> @sch_55bd470a62fe
+        score -> @sch_33cae01c0fe5
+        votes_by_type:object
+          <INTEGER#v1>:object [missing=95.66%]
+            bounty_total -> @sch_33cae01c0fe5
+            count -> @sch_33cae01c0fe5
+            evidence -> @sch_1b23f5d61aa7
+            first_vote_date -> @sch_55bd470a62fe
+            known_voter_state -> @sch_55bd470a62fe
+            last_vote_date -> @sch_55bd470a62fe
+            vote_type_id -> @sch_33cae01c0fe5
+    summary:object
+      accepted_answer_state -> @sch_55bd470a62fe
+      declared_count -> @sch_33cae01c0fe5
+      materialized_count -> @sch_33cae01c0fe5
+  comments:object
+    by_year:object
+      <YYYY#v1>:object [missing=86.58%]
+        count -> @sch_33cae01c0fe5
+        max_score -> @sch_33cae01c0fe5
+        positive_count -> @sch_33cae01c0fe5
+        year -> @sch_55bd470a62fe
+    highlighted:array
+      []:object
+        author_state -> @sch_55bd470a62fe
+        comment_id -> @sch_33cae01c0fe5
+        created_at -> @sch_55bd470a62fe
+        display_name:string [missing=98.43%]
+        score -> @sch_33cae01c0fe5
+        user_id:integer [missing=1.57%]
+    summary_state -> @sch_55bd470a62fe
+  identity:object
+    accepted_answer_id:integer [missing=66.0%]
+    question_id -> @sch_33cae01c0fe5
+    source_post_type_id -> @sch_33cae01c0fe5
+    thread_id -> @sch_55bd470a62fe
+  link_graph:object
+    accepted_answer_snapshot:object
+      answer_id:integer [missing=66.1%]
+      created_at:string [missing=66.1%]
+      owner_user_id:integer [missing=66.4%]
+      score:integer [missing=66.1%]
+      state -> @sch_55bd470a62fe
+    by_type:object
+      1:array [missing=82.8%]
+        [] -> @sch_bac831dbb5dc
+      3:array [missing=97.6%]
+        [] -> @sch_bac831dbb5dc
+    state -> @sch_55bd470a62fe
+  observability:object
+    accepted_answer_state -> @sch_55bd470a62fe
+    closed_state -> @sch_55bd470a62fe
+    tag_state -> @sch_55bd470a62fe
+  owner:object
+    display_name -> @sch_55bd470a62fe
+    presence_state -> @sch_55bd470a62fe
+    reputation_bucket -> @sch_55bd470a62fe
+    user_id:integer [missing=1.7%]
+  question:object
+    created_at -> @sch_55bd470a62fe
+    favorite_count -> @sch_33cae01c0fe5
+    last_activity_at -> @sch_55bd470a62fe
+    lifecycle:object
+      closed_at:string [missing=95.9%]
+      community_owned_at:string [missing=99.0%]
+      last_edit_at:string [missing=35.4%]
+      last_editor:object
+        display_name:string [missing=99.1%]
+        presence_state -> @sch_55bd470a62fe
+        user_id:integer [missing=36.2%]
+    post_id -> @sch_33cae01c0fe5
+    score -> @sch_33cae01c0fe5
+    status_bucket -> @sch_55bd470a62fe
+    title -> @sch_55bd470a62fe
+    view_count -> @sch_33cae01c0fe5
+  revision_timeline:object
+    by_year:object
+      <YYYY#v1>:object [missing=78.57%]
+        editor_presence_state -> @sch_55bd470a62fe
+        events:array
+          []:object
+            count -> @sch_33cae01c0fe5
+            history_type_id -> @sch_33cae01c0fe5
+            latest_event_at -> @sch_55bd470a62fe
+        year -> @sch_55bd470a62fe
+    state -> @sch_55bd470a62fe
+  taxonomy:object
+    raw_tags:array
+      []:string
+    tags_by_name:object
+      <CATEGORY#v1>:object [missing=99.19%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads:array
+          []:object
+            accepted_answer_state -> @sch_55bd470a62fe
+            question_id -> @sch_33cae01c0fe5
+            status_bucket -> @sch_55bd470a62fe
+            thread_id -> @sch_55bd470a62fe
+            year -> @sch_55bd470a62fe
+        wiki_state -> @sch_55bd470a62fe
+  votes:object
+    by_type:object
+      <INTEGER#v1>:object [missing=96.88%]
+        bounty_total -> @sch_33cae01c0fe5
+        count -> @sch_33cae01c0fe5
+        evidence -> @sch_1b23f5d61aa7
+        first_vote_date -> @sch_55bd470a62fe
+        known_voter_state -> @sch_55bd470a62fe
+        last_vote_date -> @sch_55bd470a62fe
+        vote_type_id -> @sch_33cae01c0fe5
+    state -> @sch_55bd470a62fe
+collection tag_topic_ecosystems
+  _id:objectId
+  identity:object
+    tag_id -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+  threads_by_status_by_year:object
+    accepted_closed:object [missing=80.2%]
+      <YYYY#v1>:object [missing=67.74%]
+        threads -> @sch_2e00faca0fba
+    accepted_open:object [missing=9.8%]
+      <YYYY#v1>:object [missing=43.85%]
+        threads -> @sch_2e00faca0fba
+    unanswered_closed:object [missing=49.8%]
+      <YYYY#v1>:object [missing=59.17%]
+        threads -> @sch_2e00faca0fba
+    unanswered_open:object [missing=3.2%]
+      <YYYY#v1>:object [missing=33.71%]
+        threads -> @sch_2e00faca0fba
+  topic:object
+    count_bucket -> @sch_55bd470a62fe
+    declared_count -> @sch_33cae01c0fe5
+    excerpt_state -> @sch_55bd470a62fe
+    wiki_state -> @sch_55bd470a62fe
+  wiki_posts:object
+    excerpt:object
+      last_activity_at:string [missing=42.2%]
+      post_id:integer [missing=42.2%]
+      score:integer [missing=42.2%]
+      state -> @sch_55bd470a62fe
+    wiki:object
+      last_activity_at:string [missing=42.1%]
+      post_id:integer [missing=42.1%]
+      score:integer [missing=42.1%]
+      state -> @sch_55bd470a62fe
+collection user_reputation_profiles
+  _id:objectId
+  activity:object
+    by_year:object
+      <YYYY#v1>:object [missing=84.77%]
+        answer:object [missing=63.3%]
+          count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          score_total -> @sch_33cae01c0fe5
+        comment:object [missing=35.83%]
+          count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          score_total -> @sch_33cae01c0fe5
+        other_post:object [missing=90.1%]
+          count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          score_total -> @sch_33cae01c0fe5
+        question_accepted:object [missing=64.41%]
+          count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          score_total -> @sch_33cae01c0fe5
+        question_closed:object [missing=93.92%;presence=80.0%]
+          count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          score_total -> @sch_33cae01c0fe5
+        question_open:object [missing=45.46%]
+          count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          score_total -> @sch_33cae01c0fe5
+  badge_ecosystem:object
+    by_name:object
+      <CATEGORY#v1>:object [missing=96.9%]
+        badge_name -> @sch_55bd470a62fe
+        count -> @sch_33cae01c0fe5
+        first_awarded_at -> @sch_55bd470a62fe
+        last_awarded_at -> @sch_55bd470a62fe
+    state -> @sch_55bd470a62fe
+  identity:object
+    account_id -> @sch_33cae01c0fe5
+    display_name -> @sch_55bd470a62fe
+    user_id -> @sch_33cae01c0fe5
+  profile:object
+    age:integer [missing=77.9%]
+    age_state -> @sch_55bd470a62fe
+    created_at -> @sch_55bd470a62fe
+    last_access_at -> @sch_55bd470a62fe
+    location:string [missing=69.4%]
+    location_state -> @sch_55bd470a62fe
+  reputation:object
+    bucket -> @sch_55bd470a62fe
+    down_votes -> @sch_33cae01c0fe5
+    score -> @sch_33cae01c0fe5
+    up_votes -> @sch_33cae01c0fe5
+    views -> @sch_33cae01c0fe5
+definitions subtrees
+  @sch_55bd470a62fe:string
+  @sch_33cae01c0fe5:integer
+  @sch_340d7cee47e7:object
+    columns:array
+      []:string
+    table -> @sch_55bd470a62fe
+  @sch_1b23f5d61aa7:object
+    source -> @sch_340d7cee47e7
+  @sch_bac831dbb5dc:object
+    created_at -> @sch_55bd470a62fe
+    related_post_id -> @sch_33cae01c0fe5
+  @sch_7cc4d5bdd068:object
+    answer_count -> @sch_33cae01c0fe5
+    question_id -> @sch_33cae01c0fe5
+    score -> @sch_33cae01c0fe5
+    status_bucket -> @sch_55bd470a62fe
+    title -> @sch_55bd470a62fe
+    year -> @sch_55bd470a62fe
+  @sch_2e00faca0fba:array
+    [] -> @sch_7cc4d5bdd068

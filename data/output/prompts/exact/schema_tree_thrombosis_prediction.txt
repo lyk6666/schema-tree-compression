@@ -1,0 +1,607 @@
+database thrombosis_prediction
+profile exact
+collection diagnosis_risk_panels
+  _id -> @sch_55bd470a62fe
+  diagnosis_group -> @sch_55bd470a62fe
+  panel_state:object
+    external_outcome_followup -> @sch_55bd470a62fe
+    presence_state -> @sch_55bd470a62fe
+  patient_count -> @sch_33cae01c0fe5
+  patients_by_risk_group:object
+    admitted_baseline:array [missing=43.69%]
+      [] -> @sch_b5c9d15ead17
+    lab_signal_watch:array [missing=71.88%]
+      [] -> @sch_b5c9d15ead17
+    routine_profile:array [missing=36.63%]
+      [] -> @sch_b5c9d15ead17
+    thrombosis_observed:array [missing=96.43%]
+      [] -> @sch_b5c9d15ead17
+  patients_by_thrombosis_state:object
+    missing:array [missing=1.94%]
+      [] -> @sch_b5c9d15ead17
+    negative:array [missing=85.42%]
+      [] -> @sch_b5c9d15ead17
+    positive:array [missing=96.43%]
+      [] -> @sch_b5c9d15ead17
+collection measurement_code_bags
+  _id -> @sch_55bd470a62fe
+  bag_state:object
+    presence_state -> @sch_55bd470a62fe
+    supplemental_reference_range -> @sch_55bd470a62fe
+  code -> @sch_55bd470a62fe
+  semantic_group -> @sch_55bd470a62fe
+  source_table -> @sch_55bd470a62fe
+  values_by_year:object
+    1981 -> @sch_0328a7d1bf64
+    1982:object [missing=62.5%]
+      reading_count -> @sch_33cae01c0fe5
+      readings -> @sch_247edf2e5f45
+    1983 -> @sch_0328a7d1bf64
+    1984 -> @sch_0328a7d1bf64
+    1985 -> @sch_6b82790ff198
+    1986 -> @sch_c5ec151174ad
+    1987 -> @sch_c5ec151174ad
+    1988 -> @sch_c5ec151174ad
+    1989 -> @sch_6b82790ff198
+    1990 -> @sch_64d13fe634e0
+    1991 -> @sch_64d13fe634e0
+    1992:object [missing=8.33%]
+      reading_count -> @sch_33cae01c0fe5
+      readings:array
+        []:object [template=@tpl_95c1610eb2fe]
+    1993:object [missing=8.33%]
+      reading_count -> @sch_33cae01c0fe5
+      readings:array
+        []:object [template=@tpl_95c1610eb2fe]
+    1994:object [missing=8.33%]
+      reading_count -> @sch_33cae01c0fe5
+      readings:array
+        []:object [template=@tpl_95c1610eb2fe]
+    1995:object [missing=8.33%]
+      reading_count -> @sch_33cae01c0fe5
+      readings:array
+        []:object [template=@tpl_95c1610eb2fe]
+    1996:object [missing=8.33%]
+      reading_count -> @sch_33cae01c0fe5
+      readings:array
+        []:object [template=@tpl_95c1610eb2fe]
+    1997:object [missing=4.17%]
+      reading_count -> @sch_33cae01c0fe5
+      readings:array
+        []:object [template=@tpl_95c1610eb2fe]
+    1998:object [missing=12.5%]
+      reading_count -> @sch_33cae01c0fe5
+      readings:array
+        []:object [template=@tpl_95c1610eb2fe]
+    1999:object [missing=45.83%]
+      reading_count -> @sch_33cae01c0fe5
+      readings -> @sch_247edf2e5f45
+    unknown_year:object [missing=73.68%]
+      reading_count -> @sch_33cae01c0fe5
+      readings:array
+        []:object [template=@tpl_95c1610eb2fe]
+collection patient_clinical_profiles
+  _id -> @sch_55bd470a62fe
+  diagnosis:object
+    diagnosis_group -> @sch_55bd470a62fe
+    exam_diagnoses_by_state:object
+      null:array [missing=99.54%]
+        []:object [components=@cmp_5f97999b6ea4]
+          diagnosis:null [missing=100.0%]
+      present:array [missing=95.33%]
+        []:object [components=@cmp_5f97999b6ea4]
+          diagnosis -> @sch_55bd470a62fe
+    patient_diagnosis -> @sch_987876124ad8
+  identity:object [components=@cmp_bd240c7c8688]
+    admission -> @sch_987876124ad8
+    profile_dates:object
+      birthday:object
+        presence_state -> @sch_55bd470a62fe
+        value:string [missing=0.1%]
+      description_date:object
+        presence_state -> @sch_55bd470a62fe
+        value:string [missing=17.5%]
+      first_clinical_date:object
+        presence_state -> @sch_55bd470a62fe
+        value:string [missing=20.9%]
+    source_db -> @sch_55bd470a62fe
+  provenance:object
+    source_columns:array
+      []:string
+    source_tables:array
+      []:string
+  risk_profile:object [components=@cmp_6dba13b0e670]
+    measurement_group_state_buckets:object
+      blood_count_panel:object [missing=74.4%]
+        elevated:integer [missing=47.45%]
+        null:integer [missing=25.49%]
+        observed:integer [missing=0.39%]
+      chemistry_panel:object [missing=74.4%]
+        null:integer [missing=19.61%]
+        observed:integer [missing=1.18%]
+      coagulation_panel:object [missing=74.4%]
+        low:integer [missing=71.2%]
+        null -> @sch_33cae01c0fe5
+        observed:integer [missing=2.75%]
+      immune_inflammation_panel:object [missing=74.4%]
+        elevated:integer [missing=60.0%]
+        null -> @sch_33cae01c0fe5
+        observed:integer [missing=25.88%]
+        qualitative_present:integer [missing=5.88%]
+  timeline:object
+    events:array
+      []:object [components=@cmp_5f97999b6ea4]
+        diagnosis:object
+          presence_state -> @sch_55bd470a62fe
+          value:string [missing=7.84%]
+        event_id -> @sch_55bd470a62fe
+        evidence_by_code:object
+          acl_iga -> @sch_e10c31e6160a
+          acl_igg -> @sch_e20602c26be9
+          acl_igm -> @sch_e20602c26be9
+          ana -> @sch_e10c31e6160a
+          kct:object [template=@tpl_e4503cef4f86]
+          lac:object [template=@tpl_e4503cef4f86]
+          rvvt:object [template=@tpl_e4503cef4f86]
+        evidence_state_buckets:object
+          null:array [missing=23.53%]
+            []:object
+              code -> @sch_55bd470a62fe
+              value:null [missing=100.0%]
+          present:array
+            []:object
+              code -> @sch_55bd470a62fe
+              value:number
+        symptoms:object
+          presence_state -> @sch_55bd470a62fe
+          value:string [missing=88.24%]
+        thrombosis:object
+          presence_state -> @sch_55bd470a62fe
+          state -> @sch_55bd470a62fe
+          value -> @sch_33cae01c0fe5
+    lab_panels_by_year:object
+      1981:object [missing=93.7%;template=@tpl_7935eac3f5f7]
+      1982:object [missing=93.29%;template=@tpl_7935eac3f5f7]
+      1983:object [missing=93.08%;template=@tpl_7935eac3f5f7]
+      1984:object [missing=92.56%;template=@tpl_7935eac3f5f7]
+      1985:object [missing=91.67%;template=@tpl_7935eac3f5f7]
+      1986:object [missing=91.47%;template=@tpl_7935eac3f5f7]
+      1987:object [missing=97.09%;template=@tpl_7935eac3f5f7]
+      1988:object [missing=96.89%;template=@tpl_7935eac3f5f7]
+      1989:object [missing=97.39%;template=@tpl_7935eac3f5f7]
+      1990:object [missing=96.79%;template=@tpl_7935eac3f5f7]
+      1991:object [missing=95.43%;template=@tpl_7935eac3f5f7]
+      1992:object [missing=93.54%;template=@tpl_7935eac3f5f7]
+      1993:object [missing=93.04%;template=@tpl_7935eac3f5f7]
+      1994:object [missing=91.11%;template=@tpl_7935eac3f5f7]
+      1995:object [missing=90.38%;template=@tpl_7935eac3f5f7]
+      1996:object [missing=90.89%;template=@tpl_7935eac3f5f7]
+      1997:object [missing=92.61%;template=@tpl_7935eac3f5f7]
+      1998:object [missing=94.43%;template=@tpl_7935eac3f5f7]
+      1999:object [missing=97.17%;template=@tpl_7935eac3f5f7]
+    timeline_presence:object
+      examination -> @sch_55bd470a62fe
+      external_medication_history -> @sch_55bd470a62fe
+      laboratory -> @sch_55bd470a62fe
+definitions subtrees
+  @sch_55bd470a62fe:string
+  @sch_33cae01c0fe5:integer
+  @sch_b5c9d15ead17:object [components=@cmp_bd240c7c8688,@cmp_6dba13b0e670]
+  @sch_f237a8e8b873:object [template=@tpl_95c1610eb2fe]
+  @sch_247edf2e5f45:array
+    [] -> @sch_f237a8e8b873
+  @sch_0328a7d1bf64:object [missing=58.33%]
+    reading_count -> @sch_33cae01c0fe5
+    readings -> @sch_247edf2e5f45
+  @sch_6b82790ff198:object [missing=54.17%]
+    reading_count -> @sch_33cae01c0fe5
+    readings -> @sch_247edf2e5f45
+  @sch_c5ec151174ad:object [missing=50.0%]
+    reading_count -> @sch_33cae01c0fe5
+    readings -> @sch_247edf2e5f45
+  @sch_64d13fe634e0:object [missing=37.5%]
+    reading_count -> @sch_33cae01c0fe5
+    readings -> @sch_247edf2e5f45
+  @sch_987876124ad8:object
+    presence_state -> @sch_55bd470a62fe
+    value -> @sch_55bd470a62fe
+  @sch_e10c31e6160a:object [template=@tpl_e4503cef4f86]
+  @sch_e20602c26be9:object [template=@tpl_e4503cef4f86]
+definitions templates
+  @tpl_34bbfa890f1d:unknown
+    event_time:string
+    measurement_groups_by_state:object
+      null:array
+        []:object
+          code:string
+          semantic_group:string
+          state_bucket:string
+      present:array [missing=7.18%]
+        []:object
+          code:string
+          semantic_group:string
+          state_bucket:string
+    measurements_by_code:object
+      APTT:object
+        code:string
+        presence_state:string
+        semantic_group:string
+        state_bucket:string
+        value:null [missing=100.0%]
+      C3:object
+        code:string
+        presence_state:string
+        semantic_group:string
+        state_bucket:string
+        value:integer [missing=36.46%]
+      C4:object
+        code:string
+        presence_state:string
+        semantic_group:string
+        state_bucket:string
+        value:integer [missing=36.46%]
+      CRP:object
+        code:string
+        presence_state:string
+        semantic_group:string
+        state_bucket:string
+        value:string [missing=12.71%]
+      DNA:object
+        code:string
+        presence_state:string
+        semantic_group:string
+        state_bucket:string
+        value:null [missing=100.0%]
+      DNA-II:object
+        code:string
+        presence_state:string
+        semantic_group:string
+        state_bucket:string
+        value:null [missing=100.0%]
+      FG:object
+        code:string
+        presence_state:string
+        semantic_group:string
+        state_bucket:string
+        value:number [missing=95.58%]
+      GOT:object
+        code:string
+        presence_state:string
+        semantic_group:string
+        state_bucket:string
+        value:integer [missing=17.68%]
+      GPT:object
+        code:string
+        presence_state:string
+        semantic_group:string
+        state_bucket:string
+        value:integer [missing=17.68%]
+      HGB:object
+        code:string
+        presence_state:string
+        semantic_group:string
+        state_bucket:string
+        value:number [missing=11.05%]
+      LDH:object
+        code:string
+        presence_state:string
+        semantic_group:string
+        state_bucket:string
+        value:integer [missing=17.68%]
+      PIC:object
+        code:string
+        presence_state:string
+        semantic_group:string
+        state_bucket:string
+        value:integer [missing=98.34%]
+      PLT:object
+        code:string
+        presence_state:string
+        semantic_group:string
+        state_bucket:string
+        value:integer [missing=11.05%]
+      PT:object
+        code:string
+        presence_state:string
+        semantic_group:string
+        state_bucket:string
+        value:number [missing=93.37%]
+      RBC:object
+        code:string
+        presence_state:string
+        semantic_group:string
+        state_bucket:string
+        value:number [missing=11.05%]
+      RNP:object
+        code:string
+        presence_state:string
+        semantic_group:string
+        state_bucket:string
+        value:string [missing=96.13%]
+      TAT:object
+        code:string
+        presence_state:string
+        semantic_group:string
+        state_bucket:string
+        value:integer [missing=99.45%]
+      WBC:object
+        code:string
+        presence_state:string
+        semantic_group:string
+        state_bucket:string
+        value:number [missing=11.05%]
+    panel_id:string
+    panel_state:object
+      missing_code_count:integer
+      presence_state:string
+      present_code_count:integer
+    year:string
+  @tpl_2a1dc1bfea0e:unknown
+    APTT:object
+      code:string
+      presence_state:string
+      semantic_group:string
+      state_bucket:string
+      value:null [missing=100.0%]
+    C3:object
+      code:string
+      presence_state:string
+      semantic_group:string
+      state_bucket:string
+      value:integer [missing=20.42%]
+    C4:object
+      code:string
+      presence_state:string
+      semantic_group:string
+      state_bucket:string
+      value:integer [missing=20.42%]
+    CRP:object
+      code:string
+      presence_state:string
+      semantic_group:string
+      state_bucket:string
+      value:string [missing=5.04%]
+    DNA:object
+      code:string
+      presence_state:string
+      semantic_group:string
+      state_bucket:string
+      value:null [missing=100.0%]
+    DNA-II:object
+      code:string
+      presence_state:string
+      semantic_group:string
+      state_bucket:string
+      value:null [missing=100.0%]
+    FG:object
+      code:string
+      presence_state:string
+      semantic_group:string
+      state_bucket:string
+      value:number [missing=95.76%]
+    GOT:object
+      code:string
+      presence_state:string
+      semantic_group:string
+      state_bucket:string
+      value:integer [missing=6.63%]
+    GPT:object
+      code:string
+      presence_state:string
+      semantic_group:string
+      state_bucket:string
+      value:integer [missing=6.37%]
+    HGB:object
+      code:string
+      presence_state:string
+      semantic_group:string
+      state_bucket:string
+      value:number [missing=3.45%]
+    LDH:object
+      code:string
+      presence_state:string
+      semantic_group:string
+      state_bucket:string
+      value:integer [missing=6.1%]
+    PIC:object
+      code:string
+      presence_state:string
+      semantic_group:string
+      state_bucket:string
+      value:null [missing=100.0%]
+    PLT:object
+      code:string
+      presence_state:string
+      semantic_group:string
+      state_bucket:string
+      value:integer [missing=3.45%]
+    PT:object
+      code:string
+      presence_state:string
+      semantic_group:string
+      state_bucket:string
+      value:number [missing=95.49%]
+    RBC:object
+      code:string
+      presence_state:string
+      semantic_group:string
+      state_bucket:string
+      value:number [missing=3.45%]
+    RNP:object
+      code:string
+      presence_state:string
+      semantic_group:string
+      state_bucket:string
+      value:string [missing=98.14%]
+    TAT:object
+      code:string
+      presence_state:string
+      semantic_group:string
+      state_bucket:string
+      value:integer [missing=99.47%]
+    WBC:object
+      code:string
+      presence_state:string
+      semantic_group:string
+      state_bucket:string
+      value:number [missing=3.45%]
+  @tpl_7935eac3f5f7:unknown
+    measurement_state_counts:object
+      null:integer
+      present:integer
+    panel_count:integer
+    panels:array
+      []:object
+        event_time:string
+        measurement_groups_by_state:object
+          null:array
+            []:object
+              code:string
+              semantic_group:string
+              state_bucket:string
+          present:array [missing=7.18%]
+            []:object
+              code:string
+              semantic_group:string
+              state_bucket:string
+        measurements_by_code:object
+          APTT:object
+            code:string
+            presence_state:string
+            semantic_group:string
+            state_bucket:string
+            value:null [missing=100.0%]
+          C3:object
+            code:string
+            presence_state:string
+            semantic_group:string
+            state_bucket:string
+            value:integer [missing=36.46%]
+          C4:object
+            code:string
+            presence_state:string
+            semantic_group:string
+            state_bucket:string
+            value:integer [missing=36.46%]
+          CRP:object
+            code:string
+            presence_state:string
+            semantic_group:string
+            state_bucket:string
+            value:string [missing=12.71%]
+          DNA:object
+            code:string
+            presence_state:string
+            semantic_group:string
+            state_bucket:string
+            value:null [missing=100.0%]
+          DNA-II:object
+            code:string
+            presence_state:string
+            semantic_group:string
+            state_bucket:string
+            value:null [missing=100.0%]
+          FG:object
+            code:string
+            presence_state:string
+            semantic_group:string
+            state_bucket:string
+            value:number [missing=95.58%]
+          GOT:object
+            code:string
+            presence_state:string
+            semantic_group:string
+            state_bucket:string
+            value:integer [missing=17.68%]
+          GPT:object
+            code:string
+            presence_state:string
+            semantic_group:string
+            state_bucket:string
+            value:integer [missing=17.68%]
+          HGB:object
+            code:string
+            presence_state:string
+            semantic_group:string
+            state_bucket:string
+            value:number [missing=11.05%]
+          LDH:object
+            code:string
+            presence_state:string
+            semantic_group:string
+            state_bucket:string
+            value:integer [missing=17.68%]
+          PIC:object
+            code:string
+            presence_state:string
+            semantic_group:string
+            state_bucket:string
+            value:integer [missing=98.34%]
+          PLT:object
+            code:string
+            presence_state:string
+            semantic_group:string
+            state_bucket:string
+            value:integer [missing=11.05%]
+          PT:object
+            code:string
+            presence_state:string
+            semantic_group:string
+            state_bucket:string
+            value:number [missing=93.37%]
+          RBC:object
+            code:string
+            presence_state:string
+            semantic_group:string
+            state_bucket:string
+            value:number [missing=11.05%]
+          RNP:object
+            code:string
+            presence_state:string
+            semantic_group:string
+            state_bucket:string
+            value:string [missing=96.13%]
+          TAT:object
+            code:string
+            presence_state:string
+            semantic_group:string
+            state_bucket:string
+            value:integer [missing=99.45%]
+          WBC:object
+            code:string
+            presence_state:string
+            semantic_group:string
+            state_bucket:string
+            value:number [missing=11.05%]
+        panel_id:string
+        panel_state:object
+          missing_code_count:integer
+          presence_state:string
+          present_code_count:integer
+        year:string
+    presence_state:string
+  @tpl_95c1610eb2fe:unknown
+    date:string
+    patient_id:integer
+    presence_state:string
+    state_bucket:string
+    value:number
+  @tpl_e4503cef4f86:unknown
+    code:string
+    presence_state:string
+    semantic_group:string
+    value:string [missing=76.47%]
+definitions components
+  @cmp_bd240c7c8688:unknown
+    patient_id:integer
+    sex:object
+      presence_state:string
+      value:string
+  @cmp_6dba13b0e670:unknown
+    clinical_risk_tags:array
+      []:string
+    risk_group:string
+    thrombosis_state:string
+  @cmp_5f97999b6ea4:unknown
+    event_time:string
+    event_type:string

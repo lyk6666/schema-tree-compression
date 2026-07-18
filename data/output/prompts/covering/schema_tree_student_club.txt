@@ -1,0 +1,257 @@
+database student_club
+profile covering
+collection club_event_plans_v2
+  _id -> @sch_55bd470a62fe
+  _provenance:object
+    source_keys:object
+      event_id -> @sch_55bd470a62fe
+    source_tables:array
+      []:string
+  attendance:object
+    attendee_count -> @sch_33cae01c0fe5
+    attendees:array
+      []:object
+        account:object
+          academic_profile:object
+            major:object [missing=2.38%]
+              college -> @sch_55bd470a62fe
+              department -> @sch_55bd470a62fe
+              name -> @sch_55bd470a62fe
+            major_id:string [missing=2.38%]
+            presence_state -> @sch_55bd470a62fe
+          address_profile -> @sch_a0f662e150a9
+          club_role -> @sch_5aae0ea20d9b
+          member_id -> @sch_55bd470a62fe
+          profile -> @sch_61deb9fb4893
+        attendance_context:object
+          role -> @sch_55bd470a62fe
+          role_presence_state -> @sch_55bd470a62fe
+          shirt_size -> @sch_55bd470a62fe
+        finance_by_category:object
+          Advertisement:object [missing=91.43%]
+            expense_count -> @sch_33cae01c0fe5
+            expense_total -> @sch_390c5df8ba28
+            expenses -> @sch_df051b146140
+            income_context -> @sch_6b0071f2aec2
+            presence_state -> @sch_55bd470a62fe
+          Food:object [missing=93.06%]
+            expense_count -> @sch_33cae01c0fe5
+            expense_total -> @sch_390c5df8ba28
+            expenses -> @sch_df051b146140
+            income_context -> @sch_6b0071f2aec2
+            presence_state -> @sch_55bd470a62fe
+          Speaker Gifts:object [missing=95.08%]
+            expense_count -> @sch_33cae01c0fe5
+            expense_total -> @sch_390c5df8ba28
+            expenses -> @sch_df051b146140
+            income_context -> @sch_6b0071f2aec2
+            presence_state -> @sch_55bd470a62fe
+        member_presence_state -> @sch_55bd470a62fe
+    participation_by_role:object
+      <CATEGORY#v1>:object [missing=60.85%]
+        attendee_count -> @sch_33cae01c0fe5
+        members:array
+          []:object
+            member_id -> @sch_55bd470a62fe
+            name -> @sch_55bd470a62fe
+        presence_state -> @sch_55bd470a62fe
+    presence_state -> @sch_55bd470a62fe
+  budget_by_category:object
+    <CATEGORY#v1>:object [missing=71.26%]
+      amount_total -> @sch_390c5df8ba28
+      budget_count -> @sch_33cae01c0fe5
+      budgets:array
+        []:object
+          amounts:object
+            allocated -> @sch_33cae01c0fe5
+            overspent:boolean
+            remaining -> @sch_390c5df8ba28
+            spent -> @sch_390c5df8ba28
+          budget_id -> @sch_55bd470a62fe
+          category -> @sch_55bd470a62fe
+          expense_events:array
+            []:object
+              approval:object
+                is_approved:boolean
+                presence_state -> @sch_55bd470a62fe
+                value:string [missing=2.86%]
+              cost -> @sch_390c5df8ba28
+              description -> @sch_55bd470a62fe
+              expense_date -> @sch_55bd470a62fe
+              expense_id -> @sch_55bd470a62fe
+              paid_by:object
+                member_id -> @sch_55bd470a62fe
+                member_presence_state -> @sch_55bd470a62fe
+                name -> @sch_55bd470a62fe
+          schema_state:object
+            category -> @sch_55bd470a62fe
+            expenses -> @sch_55bd470a62fe
+          status -> @sch_55bd470a62fe
+      expense_chain:object
+        approved_cost_total -> @sch_390c5df8ba28
+        expense_count -> @sch_33cae01c0fe5
+        presence_state -> @sch_55bd470a62fe
+      presence_state -> @sch_55bd470a62fe
+      remaining_total -> @sch_390c5df8ba28
+      spent_total -> @sch_390c5df8ba28
+      status_by_state:object
+        Closed:object [missing=44.15%]
+          budget_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          remaining_total -> @sch_390c5df8ba28
+        Open:object [missing=45.95%;presence=80.0%]
+          budget_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          remaining_total -> @sch_390c5df8ba28
+        Planning:object [missing=62.12%;presence=80.0%]
+          budget_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          remaining_total -> @sch_390c5df8ba28
+  event:object
+    event_id -> @sch_55bd470a62fe
+    name -> @sch_55bd470a62fe
+    notes:object
+      presence_state -> @sch_55bd470a62fe
+      value:string [missing=52.38%]
+    schedule:object
+      date_presence_state -> @sch_55bd470a62fe
+      starts_at -> @sch_55bd470a62fe
+    status -> @sch_55bd470a62fe
+    type -> @sch_55bd470a62fe
+  finance_rollup:object
+    allocated_total -> @sch_390c5df8ba28
+    category_count -> @sch_33cae01c0fe5
+    remaining_total -> @sch_390c5df8ba28
+    spent_total -> @sch_390c5df8ba28
+  schema_state:object
+    attendance -> @sch_55bd470a62fe
+    budgets -> @sch_55bd470a62fe
+    external_rsvp_feed -> @sch_55bd470a62fe
+    location -> @sch_55bd470a62fe
+    notes -> @sch_55bd470a62fe
+  venue:object
+    location:string [missing=14.29%]
+    presence_state -> @sch_55bd470a62fe
+collection club_member_accounts_v2
+  _id -> @sch_55bd470a62fe
+  _provenance:object
+    source_keys:object
+      member_id -> @sch_55bd470a62fe
+    source_tables:array
+      []:string
+  account:object
+    academic_profile:object
+      major:object [missing=3.03%]
+        college -> @sch_55bd470a62fe
+        department -> @sch_55bd470a62fe
+        name -> @sch_55bd470a62fe
+      major_id:string [missing=3.03%]
+      presence_state -> @sch_55bd470a62fe
+    address_profile -> @sch_a0f662e150a9
+    club_role -> @sch_5aae0ea20d9b
+    member_id -> @sch_55bd470a62fe
+    profile -> @sch_61deb9fb4893
+  finance:object
+    expense_by_category:object
+      <CATEGORY#v1>:object [missing=90.99%]
+        cost_total -> @sch_390c5df8ba28
+        expense_count -> @sch_33cae01c0fe5
+        expenses:array
+          []:object
+            approval_state -> @sch_55bd470a62fe
+            cost -> @sch_390c5df8ba28
+            description -> @sch_55bd470a62fe
+            expense_id -> @sch_55bd470a62fe
+        presence_state -> @sch_55bd470a62fe
+    income_by_source:object
+      Dues:object [missing=6.06%]
+        amount_total -> @sch_390c5df8ba28
+        income_count -> @sch_33cae01c0fe5
+        payments:array
+          []:object
+            amount -> @sch_33cae01c0fe5
+            date_received -> @sch_55bd470a62fe
+            income_id -> @sch_55bd470a62fe
+            notes:object
+              presence_state -> @sch_55bd470a62fe
+              value:null [missing=100.0%]
+        presence_state -> @sch_55bd470a62fe
+    summary:object
+      expense_total -> @sch_390c5df8ba28
+      income_total -> @sch_390c5df8ba28
+  participation:object
+    attendance_presence_state -> @sch_55bd470a62fe
+    event_count -> @sch_33cae01c0fe5
+    events:array
+      []:object
+        budget_by_category:object
+          <CATEGORY#v1>:object [missing=62.68%]
+            allocated_total -> @sch_390c5df8ba28
+            budget_count -> @sch_33cae01c0fe5
+            status_by_state:object
+              Closed:object [missing=0.87%]
+                budget_count -> @sch_33cae01c0fe5
+                presence_state -> @sch_55bd470a62fe
+                remaining_total -> @sch_390c5df8ba28
+              Open:object [missing=95.24%;presence=40.0%]
+                budget_count -> @sch_33cae01c0fe5
+                presence_state -> @sch_55bd470a62fe
+                remaining_total -> @sch_390c5df8ba28
+              Planning:object [missing=96.88%;presence=20.0%]
+                budget_count -> @sch_33cae01c0fe5
+                presence_state -> @sch_55bd470a62fe
+                remaining_total -> @sch_390c5df8ba28
+        event:object
+          date -> @sch_55bd470a62fe
+          location:object
+            presence_state -> @sch_55bd470a62fe
+            value:string [missing=0.68%]
+          name -> @sch_55bd470a62fe
+          status -> @sch_55bd470a62fe
+          type -> @sch_55bd470a62fe
+        event_id -> @sch_55bd470a62fe
+        event_presence_state -> @sch_55bd470a62fe
+  schema_state:object
+    advisor_account -> @sch_55bd470a62fe
+    expenses -> @sch_55bd470a62fe
+    income -> @sch_55bd470a62fe
+    major -> @sch_55bd470a62fe
+    zip_code -> @sch_55bd470a62fe
+definitions subtrees
+  @sch_55bd470a62fe:string
+  @sch_33cae01c0fe5:integer
+  @sch_062deb52911d:object
+    city -> @sch_55bd470a62fe
+    county -> @sch_55bd470a62fe
+    short_state -> @sch_55bd470a62fe
+    state -> @sch_55bd470a62fe
+    zip_type -> @sch_55bd470a62fe
+  @sch_a0f662e150a9:object
+    presence_state -> @sch_55bd470a62fe
+    zip -> @sch_33cae01c0fe5
+    zip_code -> @sch_062deb52911d
+  @sch_5aae0ea20d9b:object
+    is_officer:boolean
+    position -> @sch_55bd470a62fe
+    presence_state -> @sch_55bd470a62fe
+  @sch_987876124ad8:object
+    presence_state -> @sch_55bd470a62fe
+    value -> @sch_55bd470a62fe
+  @sch_61deb9fb4893:object
+    display_name -> @sch_55bd470a62fe
+    email -> @sch_55bd470a62fe
+    first_name -> @sch_55bd470a62fe
+    last_name -> @sch_55bd470a62fe
+    phone -> @sch_987876124ad8
+    shirt_size -> @sch_55bd470a62fe
+  @sch_390c5df8ba28:number
+  @sch_6a548427518f:object
+    approved_presence_state -> @sch_55bd470a62fe
+    cost -> @sch_390c5df8ba28
+    description -> @sch_55bd470a62fe
+    expense_id -> @sch_55bd470a62fe
+  @sch_df051b146140:array
+    [] -> @sch_6a548427518f
+  @sch_6b0071f2aec2:object
+    income_presence_state -> @sch_55bd470a62fe
+    member_income_total -> @sch_390c5df8ba28

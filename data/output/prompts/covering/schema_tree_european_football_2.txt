@@ -1,0 +1,337 @@
+database european_football_2
+profile covering
+collection league_season_buckets
+  _id -> @sch_55bd470a62fe
+  country -> @sch_ef21bc83e8fb
+  league -> @sch_ef21bc83e8fb
+  matches_by_stage:object
+    <INTEGER#v1>:object [missing=8.49%]
+      fixtures:array
+        []:object
+          away:object
+            long_name -> @sch_55bd470a62fe
+            name_state -> @sch_55bd470a62fe
+            short_name -> @sch_55bd470a62fe
+            team_api_id -> @sch_33cae01c0fe5
+            team_fifa_api_id:integer [missing=0.67%]
+          date -> @sch_55bd470a62fe
+          home:object
+            long_name -> @sch_55bd470a62fe
+            name_state -> @sch_55bd470a62fe
+            short_name -> @sch_55bd470a62fe
+            team_api_id -> @sch_33cae01c0fe5
+            team_fifa_api_id:integer [missing=0.67%]
+          match_id -> @sch_33cae01c0fe5
+          result_bucket -> @sch_55bd470a62fe
+  schema_state:object
+    country -> @sch_55bd470a62fe
+    external_standings_feed -> @sch_55bd470a62fe
+    matches -> @sch_55bd470a62fe
+  season -> @sch_55bd470a62fe
+  team_table:array
+    []:object
+      goals_against -> @sch_33cae01c0fe5
+      goals_for -> @sch_33cae01c0fe5
+      played -> @sch_33cae01c0fe5
+      result_buckets_by_result:object
+        draws -> @sch_eee3b4ced54d
+        losses -> @sch_eee3b4ced54d
+        wins -> @sch_eee3b4ced54d
+      team -> @sch_27b2e618ee72
+  teams_by_result_bucket:object
+    away_win:object
+      teams:array
+        []:object
+          match_id -> @sch_33cae01c0fe5
+          score -> @sch_73f231399331
+          team:object
+            long_name -> @sch_55bd470a62fe
+            name_state -> @sch_55bd470a62fe
+            short_name -> @sch_55bd470a62fe
+            team_api_id -> @sch_33cae01c0fe5
+            team_fifa_api_id -> @sch_33cae01c0fe5
+    draw:object
+      teams:array
+        []:object
+          match_id -> @sch_33cae01c0fe5
+          score -> @sch_73f231399331
+          team -> @sch_27b2e618ee72
+    home_win:object
+      teams:array
+        []:object
+          match_id -> @sch_33cae01c0fe5
+          score -> @sch_73f231399331
+          team:object
+            long_name -> @sch_55bd470a62fe
+            name_state -> @sch_55bd470a62fe
+            short_name -> @sch_55bd470a62fe
+            team_api_id -> @sch_33cae01c0fe5
+            team_fifa_api_id:integer [missing=0.68%]
+    scheduled_or_missing_score:object
+      teams:array
+        []:unknown
+collection match_documents
+  _id -> @sch_55bd470a62fe
+  betting_market:object
+    bookmakers_by_code:object
+      <CATEGORY#v1>:object [missing=23.38%]
+        away:number
+        draw:number
+        home:number
+        state -> @sch_55bd470a62fe
+    schema_state -> @sch_55bd470a62fe
+  competition:object
+    country -> @sch_ef21bc83e8fb
+    date -> @sch_37f76b6d0b43
+    league -> @sch_ef21bc83e8fb
+    season -> @sch_55bd470a62fe
+    stage -> @sch_33cae01c0fe5
+  identity:object
+    match_api_id -> @sch_33cae01c0fe5
+    match_api_id_state -> @sch_55bd470a62fe
+    match_id -> @sch_33cae01c0fe5
+  lineups:object
+    away:object
+      formation_slots_by_role:object
+        attack -> @sch_65ae9d8487f6
+        goalkeeper_defence:object [missing=4.9%]
+          players -> @sch_5d29129ea103
+        midfield -> @sch_65ae9d8487f6
+        unknown -> @sch_d05bd63fd0b3
+      players:array
+        []:object
+          coordinates:object
+            state -> @sch_55bd470a62fe
+            x:integer [missing=3.25%]
+            y:integer [missing=3.25%]
+          player -> @sch_90460fe4cc6f
+          rating_by_season:object
+            <YYYY#v1>:object [missing=18.17%]
+              latest_date -> @sch_55bd470a62fe
+              overall_rating -> @sch_33cae01c0fe5
+              potential -> @sch_33cae01c0fe5
+              sprint_speed -> @sch_33cae01c0fe5
+              state -> @sch_55bd470a62fe
+          role -> @sch_55bd470a62fe
+          slot -> @sch_33cae01c0fe5
+      schema_state -> @sch_55bd470a62fe
+    home:object
+      formation_slots_by_role:object
+        attack -> @sch_65ae9d8487f6
+        goalkeeper_defence:object [missing=4.8%]
+          players -> @sch_5d29129ea103
+        midfield -> @sch_65ae9d8487f6
+        unknown -> @sch_d05bd63fd0b3
+      players:array
+        []:object
+          coordinates:object
+            state -> @sch_55bd470a62fe
+            x:integer [missing=3.44%]
+            y:integer [missing=3.44%]
+          player -> @sch_90460fe4cc6f
+          rating_by_season:object
+            <YYYY#v1>:object [missing=17.67%]
+              latest_date -> @sch_55bd470a62fe
+              overall_rating -> @sch_33cae01c0fe5
+              potential -> @sch_33cae01c0fe5
+              sprint_speed -> @sch_33cae01c0fe5
+              state -> @sch_55bd470a62fe
+          role -> @sch_55bd470a62fe
+          slot -> @sch_33cae01c0fe5
+      schema_state -> @sch_55bd470a62fe
+  observability:object
+    card_feed_state -> @sch_55bd470a62fe
+    goal_event_feed_state -> @sch_55bd470a62fe
+    lineup_coordinates_state -> @sch_55bd470a62fe
+    possession_feed_state -> @sch_55bd470a62fe
+    shot_feed_state -> @sch_55bd470a62fe
+  scoreline:object
+    away_goals -> @sch_33cae01c0fe5
+    goal_total -> @sch_33cae01c0fe5
+    home_goals -> @sch_33cae01c0fe5
+    status_bucket -> @sch_55bd470a62fe
+  teams:object
+    away:object
+      long_name -> @sch_55bd470a62fe
+      name_state -> @sch_55bd470a62fe
+      short_name -> @sch_55bd470a62fe
+      team_api_id -> @sch_33cae01c0fe5
+      team_fifa_api_id:integer [missing=0.5%]
+    home:object
+      long_name -> @sch_55bd470a62fe
+      name_state -> @sch_55bd470a62fe
+      short_name -> @sch_55bd470a62fe
+      team_api_id -> @sch_33cae01c0fe5
+      team_fifa_api_id:integer [missing=0.3%]
+collection player_profiles
+  _id -> @sch_55bd470a62fe
+  attribute_timeline:object
+    by_year:object
+      <YYYY#v1>:object [missing=34.09%]
+        snapshots:array
+          []:object
+            date -> @sch_55bd470a62fe
+            overall_rating -> @sch_3e086f6f2595
+            pace:object
+              acceleration -> @sch_3e086f6f2595
+              agility:integer [missing=2.28%]
+              sprint_speed -> @sch_3e086f6f2595
+            potential -> @sch_3e086f6f2595
+            technical:object
+              ball_control -> @sch_3e086f6f2595
+              dribbling -> @sch_3e086f6f2595
+              finishing -> @sch_3e086f6f2595
+              short_passing -> @sch_3e086f6f2595
+            work_rate:object
+              attacking:string [missing=2.97%]
+              defensive:string [missing=0.57%]
+    preferred_foot_state -> @sch_55bd470a62fe
+  player -> @sch_90460fe4cc6f
+  rating_by_season:object
+    <YYYY#v1>:object [missing=34.09%]
+      latest_date -> @sch_55bd470a62fe
+      overall_rating -> @sch_33cae01c0fe5
+      potential -> @sch_33cae01c0fe5
+      sprint_speed -> @sch_33cae01c0fe5
+      state -> @sch_55bd470a62fe
+  schema_state:object
+    attributes -> @sch_55bd470a62fe
+    birthday -> @sch_55bd470a62fe
+    external_transfer_feed -> @sch_55bd470a62fe
+    profile -> @sch_55bd470a62fe
+collection team_profiles
+  _id -> @sch_55bd470a62fe
+  attribute_timeline:object
+    by_year:object
+      <YYYY#v1>:object [missing=18.74%]
+        snapshots:array
+          []:object
+            build_up:object
+              passing -> @sch_33cae01c0fe5
+              passing_class -> @sch_55bd470a62fe
+              speed -> @sch_33cae01c0fe5
+              speed_class -> @sch_55bd470a62fe
+            chance_creation:object
+              crossing -> @sch_33cae01c0fe5
+              passing -> @sch_33cae01c0fe5
+              shooting -> @sch_33cae01c0fe5
+            date -> @sch_55bd470a62fe
+            defence:object
+              aggression -> @sch_33cae01c0fe5
+              line -> @sch_55bd470a62fe
+              pressure -> @sch_33cae01c0fe5
+              width -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+    schema_state -> @sch_55bd470a62fe
+  matches_by_season:object
+    <CATEGORY#v1>:object [missing=37.9%]
+      fixtures:array
+        []:object
+          country -> @sch_55bd470a62fe
+          date -> @sch_55bd470a62fe
+          league -> @sch_55bd470a62fe
+          match_id -> @sch_33cae01c0fe5
+          opponent:object
+            long_name -> @sch_55bd470a62fe
+            name_state -> @sch_55bd470a62fe
+            short_name -> @sch_55bd470a62fe
+            team_api_id -> @sch_33cae01c0fe5
+            team_fifa_api_id:integer [missing=0.75%]
+          result_bucket -> @sch_55bd470a62fe
+          score -> @sch_e14f45751026
+          side -> @sch_55bd470a62fe
+          stage -> @sch_33cae01c0fe5
+      summary:object
+        draws -> @sch_33cae01c0fe5
+        goals_against -> @sch_33cae01c0fe5
+        goals_for -> @sch_33cae01c0fe5
+        played -> @sch_33cae01c0fe5
+        wins -> @sch_33cae01c0fe5
+  players:array
+    []:object
+      first_seen_match_id -> @sch_33cae01c0fe5
+      player -> @sch_90460fe4cc6f
+      rating_by_season:object
+        <YYYY#v1>:object [missing=25.11%]
+          latest_date -> @sch_55bd470a62fe
+          overall_rating -> @sch_33cae01c0fe5
+          potential -> @sch_33cae01c0fe5
+          sprint_speed -> @sch_33cae01c0fe5
+          state -> @sch_55bd470a62fe
+  schema_state:object
+    attributes -> @sch_55bd470a62fe
+    external_injury_feed -> @sch_55bd470a62fe
+    matches -> @sch_55bd470a62fe
+    players -> @sch_55bd470a62fe
+  team:object
+    long_name -> @sch_55bd470a62fe
+    name_state -> @sch_55bd470a62fe
+    short_name -> @sch_55bd470a62fe
+    team_api_id -> @sch_33cae01c0fe5
+    team_fifa_api_id:integer [missing=3.68%]
+definitions subtrees
+  @sch_55bd470a62fe:string
+  @sch_33cae01c0fe5:integer
+  @sch_ef21bc83e8fb:object
+    id -> @sch_33cae01c0fe5
+    name -> @sch_55bd470a62fe
+  @sch_e14f45751026:object
+    against -> @sch_33cae01c0fe5
+    for -> @sch_33cae01c0fe5
+  @sch_abe2601d9d2e:object
+    match_id -> @sch_33cae01c0fe5
+    score -> @sch_e14f45751026
+    side -> @sch_55bd470a62fe
+  @sch_026c35f051cd:array
+    [] -> @sch_abe2601d9d2e
+  @sch_eee3b4ced54d:object
+    matches -> @sch_026c35f051cd
+  @sch_27b2e618ee72:object
+    long_name -> @sch_55bd470a62fe
+    name_state -> @sch_55bd470a62fe
+    short_name -> @sch_55bd470a62fe
+    team_api_id -> @sch_33cae01c0fe5
+    team_fifa_api_id:integer [missing=0.46%]
+  @sch_73f231399331:object
+    away -> @sch_33cae01c0fe5
+    home -> @sch_33cae01c0fe5
+  @sch_37f76b6d0b43:object
+    state -> @sch_55bd470a62fe
+    value -> @sch_55bd470a62fe
+  @sch_c0bdd943d9cc:object
+    state -> @sch_55bd470a62fe
+    x -> @sch_33cae01c0fe5
+    y -> @sch_33cae01c0fe5
+  @sch_010bbaf5ef70:object
+    state -> @sch_55bd470a62fe
+    value -> @sch_33cae01c0fe5
+  @sch_3f3a47c1a26f:object
+    height -> @sch_010bbaf5ef70
+    weight -> @sch_010bbaf5ef70
+  @sch_90460fe4cc6f:object
+    birthday -> @sch_37f76b6d0b43
+    body -> @sch_3f3a47c1a26f
+    name -> @sch_55bd470a62fe
+    player_api_id -> @sch_33cae01c0fe5
+    player_fifa_api_id -> @sch_33cae01c0fe5
+  @sch_e1559c8e3771:object
+    coordinates -> @sch_c0bdd943d9cc
+    player -> @sch_90460fe4cc6f
+    slot -> @sch_33cae01c0fe5
+  @sch_5d29129ea103:array
+    [] -> @sch_e1559c8e3771
+  @sch_65ae9d8487f6:object [missing=4.6%]
+    players -> @sch_5d29129ea103
+  @sch_6f60a4aeec27:object
+    state -> @sch_55bd470a62fe
+    x:null [missing=100.0%]
+    y:null [missing=100.0%]
+  @sch_529337efe6e7:object
+    coordinates -> @sch_6f60a4aeec27
+    player -> @sch_90460fe4cc6f
+    slot -> @sch_33cae01c0fe5
+  @sch_b096a4e63851:array
+    [] -> @sch_529337efe6e7
+  @sch_d05bd63fd0b3:object [missing=96.42%]
+    players -> @sch_b096a4e63851
+  @sch_3e086f6f2595:integer [missing=0.57%]

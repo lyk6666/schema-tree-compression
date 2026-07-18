@@ -1,0 +1,309 @@
+database card_games
+profile exact
+collection card_print_dossiers
+  _id -> @sch_55bd470a62fe
+  card_id:integer
+  gameplay:object
+    combat:object
+      loyalty:object
+        state -> @sch_55bd470a62fe
+        value:string [missing=98.3%]
+      power -> @sch_ea51163758a4
+      toughness -> @sch_ea51163758a4
+    mana:object
+      color_identity -> @sch_e51b33f821ec
+      colors -> @sch_e51b33f821ec
+      converted:number
+      cost:string [missing=9.3%]
+    rules_text:object
+      keywords -> @sch_e51b33f821ec
+      oracle:object
+        state -> @sch_55bd470a62fe
+        value:string [missing=1.4%]
+      original:object
+        state -> @sch_55bd470a62fe
+        value:string [missing=17.5%]
+    type_line:object
+      oracle -> @sch_55bd470a62fe
+      original:string [missing=16.4%]
+      subtypes -> @sch_e51b33f821ec
+      supertypes -> @sch_e51b33f821ec
+      types -> @sch_e51b33f821ec
+  legality:object
+    by_format:object
+      brawl -> @sch_f7c3f351c186
+      commander -> @sch_805e68d01929
+      duel -> @sch_805e68d01929
+      future -> @sch_f7c3f351c186
+      gladiator -> @sch_0d242eeeb6a0
+      historic -> @sch_0d242eeeb6a0
+      legacy -> @sch_805e68d01929
+      modern:object [missing=20.6%;components=@cmp_97dfddf5fe36]
+        status_presence_state -> @sch_55bd470a62fe
+      oldschool:object [missing=95.28%;components=@cmp_97dfddf5fe36]
+        status_presence_state -> @sch_55bd470a62fe
+      pauper:object [missing=60.93%;components=@cmp_97dfddf5fe36]
+        status_presence_state -> @sch_55bd470a62fe
+      penny:object [missing=30.2%;components=@cmp_97dfddf5fe36]
+        status_presence_state -> @sch_55bd470a62fe
+      pioneer:object [missing=53.6%;components=@cmp_97dfddf5fe36]
+        status_presence_state -> @sch_55bd470a62fe
+      premodern:object [missing=72.85%;components=@cmp_97dfddf5fe36]
+        status_presence_state -> @sch_55bd470a62fe
+      standard -> @sch_f7c3f351c186
+      vintage -> @sch_805e68d01929
+    format_count:integer
+  localization:object
+    language_count:integer
+    translations_by_language:object
+      Chinese Simplified -> @sch_039eb86cee8e
+      Chinese Traditional:array [missing=66.07%]
+        []:object [template=@tpl_2f1e82bbc8f5]
+      French -> @sch_37973eca3f12
+      German -> @sch_afea5b96b850
+      Italian -> @sch_3bf4db1c9a23
+      Japanese -> @sch_db9d1256839e
+      Korean -> @sch_537359cdd6df
+      Portuguese (Brazil) -> @sch_470a87f28d8d
+      Russian:array [missing=53.95%]
+        []:object [template=@tpl_2f1e82bbc8f5]
+      Spanish -> @sch_b59f4930a72b
+  print_features:object
+    availability -> @sch_e51b33f821ec
+    border_color -> @sch_55bd470a62fe
+    flags_by_name:object
+      keys([content_warning,has_foil,has_nonfoil,is_promo,is_reprint]):object
+        state -> @sch_55bd470a62fe
+        value:boolean
+    tags -> @sch_e51b33f821ec
+  print_identity:object
+    ascii_name:null [missing=100.0%]
+    set:object
+      code -> @sch_55bd470a62fe
+      name -> @sch_55bd470a62fe
+      release_date -> @sch_55bd470a62fe
+      type -> @sch_55bd470a62fe
+    side:object
+      state -> @sch_55bd470a62fe
+      value:string [missing=96.0%]
+    keys([artist,layout,name,number,rarity,uuid]) -> @sch_55bd470a62fe
+  rulings:object
+    by_year:object
+      2004:object [missing=95.19%]
+        events -> @sch_8a9461ebf9a0
+      2005:object [missing=98.89%]
+        events -> @sch_8a9461ebf9a0
+      2006:object [missing=99.06%]
+        events -> @sch_8a9461ebf9a0
+      2007:object [missing=98.12%]
+        events -> @sch_8a9461ebf9a0
+      2008:object [missing=96.08%]
+        events -> @sch_8a9461ebf9a0
+      2009:object [missing=96.05%]
+        events -> @sch_8a9461ebf9a0
+      2010:object [missing=97.92%]
+        events -> @sch_8a9461ebf9a0
+      2011:object [missing=97.69%]
+        events -> @sch_8a9461ebf9a0
+      2012:object [missing=99.02%]
+        events -> @sch_8a9461ebf9a0
+      2013:object [missing=94.21%]
+        events -> @sch_8a9461ebf9a0
+      2014:object [missing=97.37%]
+        events -> @sch_8a9461ebf9a0
+      2015:object [missing=97.53%]
+        events -> @sch_8a9461ebf9a0
+      2016:object [missing=95.35%]
+        events -> @sch_8a9461ebf9a0
+      2017:object [missing=94.63%]
+        events -> @sch_8a9461ebf9a0
+      2018:object [missing=94.95%]
+        events -> @sch_8a9461ebf9a0
+      2019:object [missing=96.0%]
+        events -> @sch_8a9461ebf9a0
+      2020:object [missing=93.24%]
+        events -> @sch_8a9461ebf9a0
+      2021:object [missing=98.91%]
+        events -> @sch_8a9461ebf9a0
+    ruling_count:integer
+  schema_state:object
+    keys([digital_faces,foreign_data,legalities,power,rulings]) -> @sch_55bd470a62fe
+  views:array
+    []:object
+      status_by_format:object [missing=50.0%]
+        brawl -> @sch_44b02282bc4a
+        commander -> @sch_39351af14e05
+        duel -> @sch_39351af14e05
+        future -> @sch_44b02282bc4a
+        gladiator -> @sch_490d4d0f5620
+        historic -> @sch_490d4d0f5620
+        legacy -> @sch_39351af14e05
+        modern:object [missing=20.6%]
+          status -> @sch_55bd470a62fe
+          status_presence_state -> @sch_55bd470a62fe
+        oldschool:object [missing=95.28%]
+          status -> @sch_55bd470a62fe
+          status_presence_state -> @sch_55bd470a62fe
+        pauper:object [missing=60.93%]
+          status -> @sch_55bd470a62fe
+          status_presence_state -> @sch_55bd470a62fe
+        penny:object [missing=30.2%]
+          status -> @sch_55bd470a62fe
+          status_presence_state -> @sch_55bd470a62fe
+        pioneer:object [missing=53.6%]
+          status -> @sch_55bd470a62fe
+          status_presence_state -> @sch_55bd470a62fe
+        premodern:object [missing=72.85%]
+          status -> @sch_55bd470a62fe
+          status_presence_state -> @sch_55bd470a62fe
+        standard -> @sch_44b02282bc4a
+        vintage -> @sch_39351af14e05
+      translations_by_language:object [missing=49.97%]
+        Chinese Simplified -> @sch_039eb86cee8e
+        Chinese Traditional:array [missing=66.07%]
+          []:object [template=@tpl_2f1e82bbc8f5]
+        French -> @sch_37973eca3f12
+        German -> @sch_afea5b96b850
+        Italian -> @sch_3bf4db1c9a23
+        Japanese -> @sch_db9d1256839e
+        Korean -> @sch_537359cdd6df
+        Portuguese (Brazil) -> @sch_470a87f28d8d
+        Russian:array [missing=53.95%]
+          []:object [template=@tpl_2f1e82bbc8f5]
+        Spanish -> @sch_b59f4930a72b
+      view_id -> @sch_55bd470a62fe
+collection set_release_ecosystems
+  _id -> @sch_55bd470a62fe
+  cards_by_rarity:object
+    common:object [missing=49.36%]
+      cards -> @sch_6155b59db185
+    mythic:object [missing=57.45%]
+      cards -> @sch_6155b59db185
+    rare:object [missing=14.78%]
+      cards:array
+        []:object
+          artist:string [missing=0.1%]
+          layout -> @sch_55bd470a62fe
+          name -> @sch_55bd470a62fe
+          number -> @sch_55bd470a62fe
+          uuid -> @sch_55bd470a62fe
+    uncommon:object [missing=48.36%]
+      cards -> @sch_6155b59db185
+  release:object
+    block:object
+      state -> @sch_55bd470a62fe
+      value:string [missing=50.64%]
+    date -> @sch_55bd470a62fe
+    foil_policy:object
+      foil_only:boolean
+      foreign_only:boolean
+      online_only:boolean
+    name -> @sch_55bd470a62fe
+    sizes:object
+      base:integer
+      total:integer
+    type -> @sch_55bd470a62fe
+  schema_state:object
+    booster_schema -> @sch_55bd470a62fe
+    cards -> @sch_55bd470a62fe
+    parent_code -> @sch_55bd470a62fe
+    translations -> @sch_55bd470a62fe
+  set_code -> @sch_55bd470a62fe
+  translations_by_language:object
+    French:object [missing=77.92%]
+      translation -> @sch_55bd470a62fe
+      translation_presence_state -> @sch_55bd470a62fe
+    German:object [missing=77.92%]
+      translation:string [missing=19.01%]
+      translation_presence_state -> @sch_55bd470a62fe
+    Japanese:object [missing=77.92%]
+      translation:string [missing=23.14%]
+      translation_presence_state -> @sch_55bd470a62fe
+    Spanish:object [missing=77.92%]
+      translation:string [missing=19.83%]
+      translation_presence_state -> @sch_55bd470a62fe
+    keys([Chinese Simplified,Chinese Traditional,Italian,Korean,Portuguese (Brazil),Russian]):object [missing=77.92%]
+      translation:string [missing=21.49%]
+      translation_presence_state -> @sch_55bd470a62fe
+definitions subtrees
+  @sch_55bd470a62fe:string
+  @sch_ea51163758a4:object
+    state -> @sch_55bd470a62fe
+    value:string [missing=50.3%]
+  @sch_e51b33f821ec:array
+    []:string
+  @sch_f7c3f351c186:object [missing=85.8%;components=@cmp_97dfddf5fe36]
+    status_presence_state -> @sch_55bd470a62fe
+  @sch_805e68d01929:object [missing=0.9%;components=@cmp_97dfddf5fe36]
+    status_presence_state -> @sch_55bd470a62fe
+  @sch_0d242eeeb6a0:object [missing=69.3%;components=@cmp_97dfddf5fe36]
+    status_presence_state -> @sch_55bd470a62fe
+  @sch_0f0533d79239:object [template=@tpl_2f1e82bbc8f5]
+  @sch_039eb86cee8e:array [missing=46.15%]
+    [] -> @sch_0f0533d79239
+  @sch_9738429e3146:object [template=@tpl_2f1e82bbc8f5]
+  @sch_37973eca3f12:array [missing=30.63%]
+    [] -> @sch_9738429e3146
+  @sch_917e6a6793f2:object [template=@tpl_2f1e82bbc8f5]
+  @sch_afea5b96b850:array [missing=31.23%]
+    [] -> @sch_917e6a6793f2
+  @sch_c0bc9fd455de:object [template=@tpl_2f1e82bbc8f5]
+  @sch_3bf4db1c9a23:array [missing=31.83%]
+    [] -> @sch_c0bc9fd455de
+  @sch_72a50b4954de:object [template=@tpl_2f1e82bbc8f5]
+  @sch_db9d1256839e:array [missing=28.03%]
+    [] -> @sch_72a50b4954de
+  @sch_43d00a920f08:object [template=@tpl_2f1e82bbc8f5]
+  @sch_537359cdd6df:array [missing=70.27%]
+    [] -> @sch_43d00a920f08
+  @sch_0970a668d63f:object [template=@tpl_2f1e82bbc8f5]
+  @sch_470a87f28d8d:array [missing=36.24%]
+    [] -> @sch_0970a668d63f
+  @sch_b4b7fad2b06c:object [template=@tpl_2f1e82bbc8f5]
+  @sch_b59f4930a72b:array [missing=31.23%]
+    [] -> @sch_b4b7fad2b06c
+  @sch_78db8e9ba2b4:object [components=@cmp_79f011347b76]
+    date -> @sch_55bd470a62fe
+  @sch_8a9461ebf9a0:array
+    [] -> @sch_78db8e9ba2b4
+  @sch_44b02282bc4a:object [missing=85.8%]
+    status -> @sch_55bd470a62fe
+    status_presence_state -> @sch_55bd470a62fe
+  @sch_39351af14e05:object [missing=0.9%]
+    status -> @sch_55bd470a62fe
+    status_presence_state -> @sch_55bd470a62fe
+  @sch_490d4d0f5620:object [missing=69.3%]
+    status -> @sch_55bd470a62fe
+    status_presence_state -> @sch_55bd470a62fe
+  @sch_353253f54b08:object
+    keys([artist,layout,name,number,uuid]) -> @sch_55bd470a62fe
+  @sch_6155b59db185:array
+    [] -> @sch_353253f54b08
+definitions templates
+  @tpl_2f1e82bbc8f5:unknown
+    foreign_data_id:integer
+    multiverse_id:integer
+    name:string
+    text:object
+      state:string
+      value:string
+    type:object
+      state:string
+      value:string
+definitions components
+  @cmp_97dfddf5fe36:unknown
+    events:array
+      []:object
+        format:string
+        legality_id:integer
+        status:string
+        status_presence_state:string
+    latest_status:string
+  @cmp_79f011347b76:unknown
+    ruling_id:integer
+    text:object
+      state:string
+      value:string
+  @cmp_9f6112180cc8:unknown
+    format:string
+    legality_id:integer

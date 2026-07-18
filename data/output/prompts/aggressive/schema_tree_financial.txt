@@ -1,0 +1,361 @@
+database financial
+profile aggressive
+collection account_ledgers
+  _id:string
+  _provenance:object
+    source_keys:object
+      account_id:integer
+      district_id:integer
+    source_tables:array
+      []:string
+  district_context:object
+    avg_salary:integer
+    crime:object
+      current -> @sch_a152e408c9fa
+      prior:object
+        presence_state:string
+        value:integer [missing=1.2%]
+    district_id:integer
+    entrepreneur_rate:integer
+    name:string
+    population:string
+    region:string
+    unemployment:object
+      current -> @sch_601b73f2b4e0
+      prior:object
+        presence_state:string
+        value:number [missing=1.2%]
+  identity:object
+    account_id:integer
+    account_presence_state:string
+    opened_on -> @sch_5aab1e7c0224
+    service_plan:object
+      frequency:string
+      frequency_key:string
+      presence_state:string
+    source_db:string
+  ledger:object
+    account_id:integer
+    balance_snapshot:object
+      first:integer
+      latest:integer
+      maximum:integer
+      minimum:integer
+      presence_state:string
+    district_id:integer
+    standing_order_count:integer
+    standing_orders_by_symbol:object
+      <CATEGORY#v1>:array [missing=72.34%]
+        []:object
+          account_to:integer
+          amount:number
+          bank_to:string
+          order_id:integer
+          presence_state:string
+    transaction_count:integer
+  loan:object
+    contract:object
+      amount:integer [missing=84.6%]
+      duration_months:integer [missing=84.6%]
+      loan_id:integer [missing=84.8%]
+      opened_on:string [missing=84.6%]
+      presence_state:string
+      scheduled_payment:number [missing=84.6%]
+      status:string [missing=84.8%]
+      status_bucket:string
+    observed_loan_flows:object
+      presence_state:string
+      transactions_by_month:object
+        <YYYY-MM#v1>:object [missing=95.37%]
+          credit_amount:integer
+          ending_balance:integer
+          entries -> @sch_e16f1eb2e083
+          entry_count:integer
+          entry_sample_limit:integer
+          operations_by_symbol:object
+            PREVOD_NA_UCET::UVER:object
+              amount_total:integer
+              presence_state:string
+              sample_transactions -> @sch_e16f1eb2e083
+              transaction_count:integer
+          presence_state:string
+          withdrawal_amount:integer
+        <YYYY-MM#v2>:object [missing=95.02%]
+          credit_amount:integer
+          ending_balance:integer
+          entries:array
+            []:unknown
+          entry_count:integer
+          entry_sample_limit:integer
+          operations_by_symbol:object
+            PREVOD_NA_UCET::UVER:object
+              amount_total:integer
+              presence_state:string
+              sample_transactions:array
+                []:unknown
+              transaction_count:integer
+          presence_state:string
+          withdrawal_amount:integer
+    repayment_schedule:object
+      by_due_month:object
+        <YYYY-MM#v1>:object [missing=95.35%]
+          contract_status_bucket:string
+          installment_index:integer
+          presence_state:string
+          scheduled_payment:number
+          scheduled_principal_remaining:number
+      presence_state:string
+  party_graph:object
+    dispositions -> @sch_9c7233d44b5c
+    members_by_role:object
+      DISPONENT:array [missing=80.2%]
+        [] -> @sch_fd78afad7002
+      OWNER -> @sch_9c7233d44b5c
+    presence_state:string
+  risk_tags:array
+    []:string
+  timeline:object
+    events_by_month:object
+      1998-12:array [missing=98.87%]
+        []:object
+          card_type:string
+          date:string
+          disposition_type:string
+          event_type:string
+          source:object
+            card_id:integer
+            table:string
+      standing-order-rules:array [missing=16.8%]
+        []:object
+          amount:number
+          event_type:string
+          source:object
+            order_id:integer
+            table:string
+          symbol:string
+      <YYYY-MM#v1>:array [missing=82.65%]
+        []:object
+          amount:integer [missing=97.23%;presence=80.28%]
+          amount_total:integer [missing=11.98%]
+          card_type:string [missing=94.98%;presence=70.42%]
+          date:string
+          disposition_type:string [missing=94.98%;presence=70.42%]
+          event_type:string
+          loan_status:string [missing=97.23%;presence=80.28%]
+          sample_transactions:array [missing=11.98%]
+            []:object
+              amount:integer
+              balance_after:integer
+              counterparty:object
+                account:object
+                  presence_state:string
+                  value:integer [missing=64.88%]
+                bank:object
+                  presence_state:string
+                  value:string [missing=66.77%]
+              date:string
+              flow:object
+                k_symbol:object
+                  presence_state:string
+                  value:string [missing=71.42%]
+                operation:object
+                  presence_state:string
+                  value:string [missing=2.3%]
+                type:string
+              transaction_id:integer
+          source:object
+            account_id:integer [missing=90.06%;presence=84.51%]
+            card_id:integer [missing=94.98%;presence=70.42%]
+            loan_id:integer [missing=97.23%;presence=80.28%]
+            sample_limit:integer [missing=11.98%]
+            table:string
+            transaction_count:integer [missing=11.98%]
+    opened_on:string
+collection counterparty_flow_profiles
+  _id:string
+  counterparty:object
+    bank_key:string
+    bank_presence_state:string
+  flow_presence:string
+  flows_by_symbol:object
+    LEASING:object [missing=13.33%]
+      amount_total:number
+      flow_count:integer
+      presence_state:string
+      sample_edges:array
+        []:object
+          account_id:integer
+          amount:number
+          counterparty_account -> @sch_a152e408c9fa
+          date:null [missing=100.0%]
+          operation:string
+          source_table:string
+          symbol:string
+          transaction_id:null [missing=100.0%]
+      source_tables:array
+        []:string
+    no_symbol:object
+      amount_total:number
+      flow_count:integer
+      presence_state:string
+      sample_edges:array
+        []:object
+          account_id:integer
+          amount:integer
+          counterparty_account:object
+            presence_state:string
+            value:integer [missing=6.67%]
+          date:string
+          operation:string
+          source_table:string
+          symbol:null [missing=100.0%]
+          transaction_id:integer
+      source_tables:array
+        []:string
+    <CATEGORY#v1>:object [missing=39.38%]
+      amount_total:number
+      flow_count:integer
+      presence_state:string
+      sample_edges:array
+        []:object
+          account_id:integer
+          amount:integer
+          counterparty_account:object
+            presence_state:string
+            value:integer|null [missing=37.69%]
+          date:string
+          operation:null|string [missing=12.5%]
+          source_table:string
+          symbol:string
+          transaction_id:integer
+      source_tables:array
+        []:string
+collection district_market_contexts
+  _id:string
+  accounts_by_frequency:object
+    POPLATEK_MESICNE:array
+      [] -> @sch_b9dbb3bacecf
+    POPLATEK_PO_OBRATU:array [missing=35.06%]
+      [] -> @sch_b9dbb3bacecf
+    POPLATEK_TYDNE:array [missing=2.6%]
+      [] -> @sch_b9dbb3bacecf
+  clients_by_gender:object
+    F -> @sch_d5d2b297cad8
+    M -> @sch_d5d2b297cad8
+  district:object
+    avg_salary:integer
+    crime:object
+      current -> @sch_a152e408c9fa
+      prior:object
+        presence_state:string
+        value:integer [missing=1.3%]
+    district_id:integer
+    entrepreneur_rate:integer
+    name:string
+    population:string
+    region:string
+    unemployment:object
+      current -> @sch_601b73f2b4e0
+      prior:object
+        presence_state:string
+        value:number [missing=1.3%]
+  market_presence:object
+    accounts:string
+    clients:string
+    loans:string
+  salary_band:string
+collection party_relationship_graphs
+  _id:string
+  account:object
+    account_id:integer
+    district:object
+      avg_salary:integer
+      crime:object
+        current -> @sch_a152e408c9fa
+        prior:object
+          presence_state:string
+          value:integer [missing=0.4%]
+      district_id:integer
+      entrepreneur_rate:integer
+      name:string
+      population:string
+      region:string
+      unemployment:object
+        current -> @sch_601b73f2b4e0
+        prior:object
+          presence_state:string
+          value:number [missing=0.4%]
+    frequency:string
+    opened_on:string
+  loan_link:object
+    loan_id:integer [missing=83.1%]
+    presence_state:string
+    status_bucket:string
+  party_states:object
+    cards:string
+    clients:string
+  relationships:object
+    dispositions -> @sch_9c7233d44b5c
+    members_by_role:object
+      DISPONENT:array [missing=79.64%]
+        [] -> @sch_fd78afad7002
+      OWNER -> @sch_9c7233d44b5c
+    presence_state:string
+definitions subtrees
+  @sch_a152e408c9fa:object
+    presence_state:string
+    value:integer
+  @sch_601b73f2b4e0:object
+    presence_state:string
+    value:number
+  @sch_5aab1e7c0224:object
+    presence_state:string
+    value:string
+  @sch_fc530f8ad05c:object
+    account -> @sch_a152e408c9fa
+    bank -> @sch_5aab1e7c0224
+  @sch_614b959ac856:object
+    k_symbol -> @sch_5aab1e7c0224
+    operation -> @sch_5aab1e7c0224
+    type:string
+  @sch_19deaeaa410c:object
+    amount:integer
+    balance_after:integer
+    counterparty -> @sch_fc530f8ad05c
+    date:string
+    flow -> @sch_614b959ac856
+    transaction_id:integer
+  @sch_e16f1eb2e083:array
+    [] -> @sch_19deaeaa410c
+  @sch_1fcd3302ac01:object
+    card_id:integer
+    card_type:string
+    issued -> @sch_5aab1e7c0224
+  @sch_0e9747102473:array
+    [] -> @sch_1fcd3302ac01
+  @sch_ddf931d28305:object
+    birth_date -> @sch_5aab1e7c0224
+    client_id:integer
+    district_id:integer
+    gender -> @sch_5aab1e7c0224
+  @sch_bd613ac7798e:object
+    card_presence_state:string
+    cards -> @sch_0e9747102473
+    client -> @sch_ddf931d28305
+    disp_id:integer
+    role:string
+  @sch_9c7233d44b5c:array
+    [] -> @sch_bd613ac7798e
+  @sch_fd78afad7002:object
+    card_presence_state:string
+    cards:array
+      []:unknown
+    client -> @sch_ddf931d28305
+    disp_id:integer
+    role:string
+  @sch_b9dbb3bacecf:object
+    account_id:integer
+    loan_presence_state:string
+    opened_on:string
+  @sch_d5d2b297cad8:array
+    [] -> @sch_ddf931d28305

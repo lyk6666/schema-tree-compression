@@ -1,0 +1,291 @@
+database superhero
+profile covering
+collection ability_catalog
+  _id -> @sch_55bd470a62fe
+  attribute:object [missing=95.56%]
+    attribute_id -> @sch_33cae01c0fe5
+    name -> @sch_987876124ad8
+  catalog_type -> @sch_55bd470a62fe
+  heroes_by_alignment:object [missing=3.47%]
+    bad:object [missing=15.57%]
+      heroes -> @sch_f050eda04d52
+    good:object [missing=5.99%]
+      heroes -> @sch_f050eda04d52
+    neutral:object [missing=39.52%]
+      heroes -> @sch_f050eda04d52
+    unknown_alignment:object [missing=63.47%]
+      heroes -> @sch_d78feb083e18
+  power:object [missing=3.47%]
+    family -> @sch_55bd470a62fe
+    name -> @sch_987876124ad8
+    power_id -> @sch_33cae01c0fe5
+  query_views:array [missing=3.47%]
+    []:object
+      alignment_members_by_name:object
+        bad:object [missing=15.57%]
+          hero_count -> @sch_33cae01c0fe5
+          heroes -> @sch_f050eda04d52
+        good:object [missing=5.99%]
+          hero_count -> @sch_33cae01c0fe5
+          heroes -> @sch_f050eda04d52
+        neutral:object [missing=39.52%]
+          hero_count -> @sch_33cae01c0fe5
+          heroes -> @sch_f050eda04d52
+        unknown_alignment:object [missing=63.47%]
+          hero_count -> @sch_33cae01c0fe5
+          heroes -> @sch_d78feb083e18
+      view_id -> @sch_55bd470a62fe
+  schema_state:object
+    catalog_entry -> @sch_55bd470a62fe
+    hero_memberships:string [missing=3.47%]
+    hero_values:string [missing=95.56%]
+  values_by_bucket:object [missing=95.56%]
+    capable -> @sch_33906140d18a
+    elite -> @sch_33906140d18a
+    legendary -> @sch_33906140d18a
+    limited -> @sch_33906140d18a
+collection alignment_rosters
+  _id -> @sch_55bd470a62fe
+  alignment:object
+    alignment_id -> @sch_33cae01c0fe5
+    name -> @sch_987876124ad8
+  power_families_by_bucket:object
+    <CATEGORY#v1>:object
+      members:array
+        []:object
+          full_name_presence_state -> @sch_55bd470a62fe
+          hero_id -> @sch_33cae01c0fe5
+          hero_name -> @sch_55bd470a62fe
+          power_id -> @sch_33cae01c0fe5
+          power_name -> @sch_55bd470a62fe
+  publishers_by_name:object
+    <CATEGORY#v1>:object [missing=47.33%]
+      heroes:array
+        []:object
+          full_name_presence_state -> @sch_55bd470a62fe
+          hero_id -> @sch_33cae01c0fe5
+          hero_name -> @sch_55bd470a62fe
+          presence_state -> @sch_55bd470a62fe
+          publisher_id -> @sch_33cae01c0fe5
+          publisher_name -> @sch_55bd470a62fe
+  schema_state:object
+    alignment -> @sch_55bd470a62fe
+    heroes -> @sch_55bd470a62fe
+collection hero_dossiers
+  _id -> @sch_55bd470a62fe
+  ability_matrix:object
+    attribute_presence_state -> @sch_55bd470a62fe
+    attribute_score_buckets:object
+      capable:array [missing=64.75%]
+        [] -> @sch_296f43702e80
+      elite:array [missing=43.39%]
+        [] -> @sch_296f43702e80
+      legendary:array [missing=61.5%]
+        [] -> @sch_296f43702e80
+      limited:array [missing=47.39%]
+        [] -> @sch_296f43702e80
+    attributes_by_name:object
+      <CATEGORY#v1>:object [missing=16.82%]
+        attribute_id -> @sch_33cae01c0fe5
+        name -> @sch_55bd470a62fe
+        observations:array
+          []:object
+            hero_id -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            score:object
+              band -> @sch_55bd470a62fe
+              scale -> @sch_55bd470a62fe
+              value -> @sch_33cae01c0fe5
+            value -> @sch_33cae01c0fe5
+  appearance:object
+    appearance_signature -> @sch_55bd470a62fe
+    color_refs_by_role:object
+      eye -> @sch_761578077b18
+      hair -> @sch_761578077b18
+      skin -> @sch_761578077b18
+    gender:object
+      gender_id -> @sch_33cae01c0fe5
+      name -> @sch_987876124ad8
+    race:object
+      name:object
+        presence_state -> @sch_55bd470a62fe
+        value:string [missing=0.53%]
+      race_id:integer [missing=0.53%]
+  identity:object
+    hero_id -> @sch_33cae01c0fe5
+    record_presence_state -> @sch_55bd470a62fe
+    source_db -> @sch_55bd470a62fe
+    source_table -> @sch_55bd470a62fe
+  powers:object
+    power_count -> @sch_33cae01c0fe5
+    power_presence_state -> @sch_55bd470a62fe
+    powers_by_family:object
+      <CATEGORY#v1> -> @sch_08b292c7a074
+  profile:object
+    body_scale:object
+      height_cm:object
+        bucket -> @sch_55bd470a62fe
+        presence_state -> @sch_55bd470a62fe
+        value:integer [missing=7.73%]
+      weight_kg:object
+        bucket -> @sch_55bd470a62fe
+        presence_state -> @sch_55bd470a62fe
+        value:integer [missing=8.53%]
+    full_name:object
+      presence_state -> @sch_55bd470a62fe
+      value:string [missing=16.27%]
+    hero_name -> @sch_987876124ad8
+  query_views:array
+    []:object
+      attribute_bands_by_name:object [missing=49.97%]
+        <CATEGORY#v1>:object [missing=16.82%]
+          band -> @sch_55bd470a62fe
+          presence_state -> @sch_55bd470a62fe
+          value -> @sch_33cae01c0fe5
+      power_families_by_bucket:object [missing=50.0%]
+        <CATEGORY#v1> -> @sch_08b292c7a074
+      view_id -> @sch_55bd470a62fe
+  schema_state:object
+    alignment -> @sch_55bd470a62fe
+    attributes -> @sch_55bd470a62fe
+    full_name -> @sch_55bd470a62fe
+    height_cm -> @sch_55bd470a62fe
+    powers -> @sch_55bd470a62fe
+    profile -> @sch_55bd470a62fe
+    publisher -> @sch_55bd470a62fe
+    weight_kg -> @sch_55bd470a62fe
+  universe:object
+    alignment:object
+      alignment_id:integer [missing=0.8%]
+      bucket_key -> @sch_55bd470a62fe
+      name:object
+        presence_state -> @sch_55bd470a62fe
+        value:string [missing=0.8%]
+    publisher:object
+      bucket_key -> @sch_55bd470a62fe
+      name:object
+        presence_state -> @sch_55bd470a62fe
+        value:string [missing=0.4%]
+      publisher_id:integer [missing=0.4%]
+collection publisher_universes
+  _id -> @sch_55bd470a62fe
+  alignment_buckets_by_name:object
+    bad:object [missing=52.0%]
+      heroes -> @sch_4a2f1350709e
+    good:object [missing=4.0%]
+      heroes -> @sch_4a2f1350709e
+    neutral:object [missing=86.96%]
+      heroes -> @sch_4a2f1350709e
+    unknown_alignment:object [missing=73.33%]
+      heroes -> @sch_4a2f1350709e
+  power_families_by_bucket:object
+    <CATEGORY#v1>:object [missing=24.0%]
+      heroes:array
+        []:object
+          full_name_presence_state -> @sch_55bd470a62fe
+          hero_id -> @sch_33cae01c0fe5
+          hero_name -> @sch_55bd470a62fe
+          power_id -> @sch_33cae01c0fe5
+          power_name -> @sch_55bd470a62fe
+          presence_state -> @sch_55bd470a62fe
+  publisher:object
+    hero_count -> @sch_33cae01c0fe5
+    name -> @sch_987876124ad8
+    publisher_id -> @sch_33cae01c0fe5
+  query_views:array
+    []:object
+      alignment_power_matrix_by_alignment:object
+        bad:object [missing=52.0%]
+          hero_count -> @sch_33cae01c0fe5
+          power_families_by_bucket:object
+            <CATEGORY#v1>:object [missing=18.57%]
+              members -> @sch_6e7cea284a3e
+        good:object [missing=4.0%]
+          hero_count -> @sch_33cae01c0fe5
+          power_families_by_bucket:object
+            <CATEGORY#v1>:object [missing=27.98%]
+              members -> @sch_6e7cea284a3e
+        neutral:object [missing=86.96%]
+          hero_count -> @sch_33cae01c0fe5
+          power_families_by_bucket:object
+            <CATEGORY#v1>:object
+              members -> @sch_6e7cea284a3e
+        unknown_alignment:object [missing=73.33%]
+          hero_count -> @sch_33cae01c0fe5
+          power_families_by_bucket:object
+            <CATEGORY#v1>:object [missing=32.14%]
+              members -> @sch_6e7cea284a3e
+      view_id -> @sch_55bd470a62fe
+  schema_state:object
+    heroes -> @sch_55bd470a62fe
+    publisher_name -> @sch_55bd470a62fe
+    sample_hero_dossiers -> @sch_55bd470a62fe
+definitions subtrees
+  @sch_55bd470a62fe:string
+  @sch_33cae01c0fe5:integer
+  @sch_987876124ad8:object
+    presence_state -> @sch_55bd470a62fe
+    value -> @sch_55bd470a62fe
+  @sch_da0fa761d4f9:object
+    alignment -> @sch_55bd470a62fe
+    full_name_presence_state -> @sch_55bd470a62fe
+    hero_id -> @sch_33cae01c0fe5
+    hero_name -> @sch_55bd470a62fe
+    presence_state -> @sch_55bd470a62fe
+  @sch_f050eda04d52:array
+    [] -> @sch_da0fa761d4f9
+  @sch_2f677d042130:object
+    alignment:null [missing=100.0%]
+    full_name_presence_state -> @sch_55bd470a62fe
+    hero_id -> @sch_33cae01c0fe5
+    hero_name -> @sch_55bd470a62fe
+    presence_state -> @sch_55bd470a62fe
+  @sch_d78feb083e18:array
+    [] -> @sch_2f677d042130
+  @sch_4850b83fa04a:object
+    full_name_presence_state -> @sch_55bd470a62fe
+    hero_id -> @sch_33cae01c0fe5
+    hero_name -> @sch_55bd470a62fe
+    presence_state -> @sch_55bd470a62fe
+    value -> @sch_33cae01c0fe5
+  @sch_d57ffc57a6f0:array
+    [] -> @sch_4850b83fa04a
+  @sch_33906140d18a:object
+    heroes -> @sch_d57ffc57a6f0
+  @sch_296f43702e80:object
+    attribute_key -> @sch_55bd470a62fe
+    attribute_name -> @sch_55bd470a62fe
+    presence_state -> @sch_55bd470a62fe
+    value -> @sch_33cae01c0fe5
+  @sch_13e0501d22c9:object
+    colour -> @sch_55bd470a62fe
+    colour_id -> @sch_33cae01c0fe5
+    presence_state -> @sch_55bd470a62fe
+    source_table -> @sch_55bd470a62fe
+  @sch_436931d89ace:array
+    [] -> @sch_13e0501d22c9
+  @sch_761578077b18:object
+    presence_state -> @sch_55bd470a62fe
+    states -> @sch_436931d89ace
+  @sch_328130b70518:object
+    name -> @sch_55bd470a62fe
+    power_id -> @sch_33cae01c0fe5
+    presence_state -> @sch_55bd470a62fe
+  @sch_1b84e4c4d0db:array
+    [] -> @sch_328130b70518
+  @sch_08b292c7a074:object [missing=57.29%]
+    power_count -> @sch_33cae01c0fe5
+    powers -> @sch_1b84e4c4d0db
+  @sch_c449a40fe37a:object
+    full_name_presence_state -> @sch_55bd470a62fe
+    hero_id -> @sch_33cae01c0fe5
+    hero_name -> @sch_55bd470a62fe
+  @sch_4a2f1350709e:array
+    [] -> @sch_c449a40fe37a
+  @sch_cb02b08935b8:object
+    hero_id -> @sch_33cae01c0fe5
+    hero_name -> @sch_55bd470a62fe
+    power_id -> @sch_33cae01c0fe5
+    power_name -> @sch_55bd470a62fe
+  @sch_6e7cea284a3e:array
+    [] -> @sch_cb02b08935b8

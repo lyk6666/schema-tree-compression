@@ -1,0 +1,1432 @@
+{
+  "format": "schema-compression-profiles/aggressive",
+  "format_version": 1,
+  "profile": "aggressive",
+  "database_name": "financial",
+  "source_exact_sha256": "c9e1d4051958c540116b49d933352b10be69cea359d300e3e74516ac20694271",
+  "source_covering_sha256": "fff0ae113a732c5fb8030f628f4bbfe469db43e6c81e3f25e81e4c49926ba098",
+  "token_budget": 12000,
+  "root": {
+    "collections": {
+      "account_ledgers": {
+        "field_count": 10,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": true,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "type": "string"
+          },
+          "_provenance": {
+            "properties": {
+              "source_keys": {
+                "properties": {
+                  "account_id": {
+                    "type": "integer"
+                  },
+                  "district_id": {
+                    "type": "integer"
+                  }
+                },
+                "type": "object"
+              },
+              "source_tables": {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              }
+            },
+            "type": "object"
+          },
+          "district_context": {
+            "properties": {
+              "avg_salary": {
+                "type": "integer"
+              },
+              "crime": {
+                "properties": {
+                  "current": {
+                    "$schemaRef": "sch_a152e408c9fa"
+                  },
+                  "prior": {
+                    "properties": {
+                      "presence_state": {
+                        "type": "string"
+                      },
+                      "value": {
+                        "missingOrNullPercentage": 1.2,
+                        "type": "integer"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              },
+              "district_id": {
+                "type": "integer"
+              },
+              "entrepreneur_rate": {
+                "type": "integer"
+              },
+              "name": {
+                "type": "string"
+              },
+              "population": {
+                "type": "string"
+              },
+              "region": {
+                "type": "string"
+              },
+              "unemployment": {
+                "properties": {
+                  "current": {
+                    "$schemaRef": "sch_601b73f2b4e0"
+                  },
+                  "prior": {
+                    "properties": {
+                      "presence_state": {
+                        "type": "string"
+                      },
+                      "value": {
+                        "missingOrNullPercentage": 1.2,
+                        "type": "number"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          },
+          "identity": {
+            "properties": {
+              "account_id": {
+                "type": "integer"
+              },
+              "account_presence_state": {
+                "type": "string"
+              },
+              "opened_on": {
+                "$schemaRef": "sch_5aab1e7c0224"
+              },
+              "service_plan": {
+                "properties": {
+                  "frequency": {
+                    "type": "string"
+                  },
+                  "frequency_key": {
+                    "type": "string"
+                  },
+                  "presence_state": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "source_db": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "ledger": {
+            "properties": {
+              "account_id": {
+                "type": "integer"
+              },
+              "balance_snapshot": {
+                "properties": {
+                  "first": {
+                    "type": "integer"
+                  },
+                  "latest": {
+                    "type": "integer"
+                  },
+                  "maximum": {
+                    "type": "integer"
+                  },
+                  "minimum": {
+                    "type": "integer"
+                  },
+                  "presence_state": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "district_id": {
+                "type": "integer"
+              },
+              "standing_order_count": {
+                "type": "integer"
+              },
+              "standing_orders_by_symbol": {
+                "dynamic_key": true,
+                "dynamic_key_format_version": 1,
+                "dynamic_keys": [
+                  {
+                    "example_keys": [
+                      "LEASING"
+                    ],
+                    "key_pattern": "CATEGORY",
+                    "key_regex": "^.+$",
+                    "observed_key_count": 5,
+                    "value_schema": {
+                      "items": {
+                        "properties": {
+                          "account_to": {
+                            "type": "integer"
+                          },
+                          "amount": {
+                            "type": "number"
+                          },
+                          "bank_to": {
+                            "type": "string"
+                          },
+                          "order_id": {
+                            "type": "integer"
+                          },
+                          "presence_state": {
+                            "type": "string"
+                          }
+                        },
+                        "type": "object"
+                      },
+                      "missingOrNullPercentage": 72.34,
+                      "type": "array"
+                    },
+                    "variant_id": "v1"
+                  }
+                ],
+                "type": "object"
+              },
+              "transaction_count": {
+                "type": "integer"
+              }
+            },
+            "type": "object"
+          },
+          "loan": {
+            "properties": {
+              "contract": {
+                "properties": {
+                  "amount": {
+                    "missingOrNullPercentage": 84.6,
+                    "type": "integer"
+                  },
+                  "duration_months": {
+                    "missingOrNullPercentage": 84.6,
+                    "type": "integer"
+                  },
+                  "loan_id": {
+                    "missingOrNullPercentage": 84.8,
+                    "type": "integer"
+                  },
+                  "opened_on": {
+                    "missingOrNullPercentage": 84.6,
+                    "type": "string"
+                  },
+                  "presence_state": {
+                    "type": "string"
+                  },
+                  "scheduled_payment": {
+                    "missingOrNullPercentage": 84.6,
+                    "type": "number"
+                  },
+                  "status": {
+                    "missingOrNullPercentage": 84.8,
+                    "type": "string"
+                  },
+                  "status_bucket": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "observed_loan_flows": {
+                "properties": {
+                  "presence_state": {
+                    "type": "string"
+                  },
+                  "transactions_by_month": {
+                    "dynamic_key": true,
+                    "dynamic_key_format_version": 1,
+                    "dynamic_keys": [
+                      {
+                        "example_keys": [
+                          "1993-09"
+                        ],
+                        "key_pattern": "YYYY-MM",
+                        "key_regex": "^\\d{4}-(?:0[1-9]|1[0-2])$",
+                        "observed_key_count": 42,
+                        "value_schema": {
+                          "missingOrNullPercentage": 95.37,
+                          "properties": {
+                            "credit_amount": {
+                              "type": "integer"
+                            },
+                            "ending_balance": {
+                              "type": "integer"
+                            },
+                            "entries": {
+                              "$schemaRef": "sch_e16f1eb2e083"
+                            },
+                            "entry_count": {
+                              "type": "integer"
+                            },
+                            "entry_sample_limit": {
+                              "type": "integer"
+                            },
+                            "operations_by_symbol": {
+                              "properties": {
+                                "PREVOD_NA_UCET::UVER": {
+                                  "properties": {
+                                    "amount_total": {
+                                      "type": "integer"
+                                    },
+                                    "presence_state": {
+                                      "type": "string"
+                                    },
+                                    "sample_transactions": {
+                                      "$schemaRef": "sch_e16f1eb2e083"
+                                    },
+                                    "transaction_count": {
+                                      "type": "integer"
+                                    }
+                                  },
+                                  "type": "object"
+                                }
+                              },
+                              "type": "object"
+                            },
+                            "presence_state": {
+                              "type": "string"
+                            },
+                            "withdrawal_amount": {
+                              "type": "integer"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "variant_id": "v1"
+                      },
+                      {
+                        "example_keys": [
+                          "1993-08"
+                        ],
+                        "key_pattern": "YYYY-MM",
+                        "key_regex": "^\\d{4}-(?:0[1-9]|1[0-2])$",
+                        "observed_key_count": 23,
+                        "value_schema": {
+                          "missingOrNullPercentage": 95.02,
+                          "properties": {
+                            "credit_amount": {
+                              "type": "integer"
+                            },
+                            "ending_balance": {
+                              "type": "integer"
+                            },
+                            "entries": {
+                              "items": {},
+                              "type": "array"
+                            },
+                            "entry_count": {
+                              "type": "integer"
+                            },
+                            "entry_sample_limit": {
+                              "type": "integer"
+                            },
+                            "operations_by_symbol": {
+                              "properties": {
+                                "PREVOD_NA_UCET::UVER": {
+                                  "properties": {
+                                    "amount_total": {
+                                      "type": "integer"
+                                    },
+                                    "presence_state": {
+                                      "type": "string"
+                                    },
+                                    "sample_transactions": {
+                                      "items": {},
+                                      "type": "array"
+                                    },
+                                    "transaction_count": {
+                                      "type": "integer"
+                                    }
+                                  },
+                                  "type": "object"
+                                }
+                              },
+                              "type": "object"
+                            },
+                            "presence_state": {
+                              "type": "string"
+                            },
+                            "withdrawal_amount": {
+                              "type": "integer"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "variant_id": "v2"
+                      }
+                    ],
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              },
+              "repayment_schedule": {
+                "properties": {
+                  "by_due_month": {
+                    "dynamic_key": true,
+                    "dynamic_key_format_version": 1,
+                    "dynamic_keys": [
+                      {
+                        "example_keys": [
+                          "1993-07"
+                        ],
+                        "key_pattern": "YYYY-MM",
+                        "key_regex": "^\\d{4}-(?:0[1-9]|1[0-2])$",
+                        "observed_key_count": 123,
+                        "value_schema": {
+                          "missingOrNullPercentage": 95.35,
+                          "properties": {
+                            "contract_status_bucket": {
+                              "type": "string"
+                            },
+                            "installment_index": {
+                              "type": "integer"
+                            },
+                            "presence_state": {
+                              "type": "string"
+                            },
+                            "scheduled_payment": {
+                              "type": "number"
+                            },
+                            "scheduled_principal_remaining": {
+                              "type": "number"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "variant_id": "v1"
+                      }
+                    ],
+                    "type": "object"
+                  },
+                  "presence_state": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          },
+          "party_graph": {
+            "properties": {
+              "dispositions": {
+                "$schemaRef": "sch_9c7233d44b5c"
+              },
+              "members_by_role": {
+                "properties": {
+                  "DISPONENT": {
+                    "items": {
+                      "$schemaRef": "sch_fd78afad7002"
+                    },
+                    "missingOrNullPercentage": 80.2,
+                    "type": "array"
+                  },
+                  "OWNER": {
+                    "$schemaRef": "sch_9c7233d44b5c"
+                  }
+                },
+                "type": "object"
+              },
+              "presence_state": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "risk_tags": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "timeline": {
+            "properties": {
+              "events_by_month": {
+                "dynamic_key": true,
+                "dynamic_key_format_version": 1,
+                "dynamic_keys": [
+                  {
+                    "example_keys": [
+                      "1993-01"
+                    ],
+                    "key_pattern": "YYYY-MM",
+                    "key_regex": "^\\d{4}-(?:0[1-9]|1[0-2])$",
+                    "observed_key_count": 71,
+                    "value_schema": {
+                      "items": {
+                        "properties": {
+                          "amount": {
+                            "missingOrNullPercentage": 97.23,
+                            "schemaPresencePercentage": 80.28,
+                            "type": "integer"
+                          },
+                          "amount_total": {
+                            "missingOrNullPercentage": 11.98,
+                            "type": "integer"
+                          },
+                          "card_type": {
+                            "missingOrNullPercentage": 94.98,
+                            "schemaPresencePercentage": 70.42,
+                            "type": "string"
+                          },
+                          "date": {
+                            "type": "string"
+                          },
+                          "disposition_type": {
+                            "missingOrNullPercentage": 94.98,
+                            "schemaPresencePercentage": 70.42,
+                            "type": "string"
+                          },
+                          "event_type": {
+                            "type": "string"
+                          },
+                          "loan_status": {
+                            "missingOrNullPercentage": 97.23,
+                            "schemaPresencePercentage": 80.28,
+                            "type": "string"
+                          },
+                          "sample_transactions": {
+                            "items": {
+                              "properties": {
+                                "amount": {
+                                  "type": "integer"
+                                },
+                                "balance_after": {
+                                  "type": "integer"
+                                },
+                                "counterparty": {
+                                  "properties": {
+                                    "account": {
+                                      "properties": {
+                                        "presence_state": {
+                                          "type": "string"
+                                        },
+                                        "value": {
+                                          "missingOrNullPercentage": 64.88,
+                                          "type": "integer"
+                                        }
+                                      },
+                                      "type": "object"
+                                    },
+                                    "bank": {
+                                      "properties": {
+                                        "presence_state": {
+                                          "type": "string"
+                                        },
+                                        "value": {
+                                          "missingOrNullPercentage": 66.77,
+                                          "type": "string"
+                                        }
+                                      },
+                                      "type": "object"
+                                    }
+                                  },
+                                  "type": "object"
+                                },
+                                "date": {
+                                  "type": "string"
+                                },
+                                "flow": {
+                                  "properties": {
+                                    "k_symbol": {
+                                      "properties": {
+                                        "presence_state": {
+                                          "type": "string"
+                                        },
+                                        "value": {
+                                          "missingOrNullPercentage": 71.42,
+                                          "type": "string"
+                                        }
+                                      },
+                                      "type": "object"
+                                    },
+                                    "operation": {
+                                      "properties": {
+                                        "presence_state": {
+                                          "type": "string"
+                                        },
+                                        "value": {
+                                          "missingOrNullPercentage": 2.3,
+                                          "type": "string"
+                                        }
+                                      },
+                                      "type": "object"
+                                    },
+                                    "type": {
+                                      "type": "string"
+                                    }
+                                  },
+                                  "type": "object"
+                                },
+                                "transaction_id": {
+                                  "type": "integer"
+                                }
+                              },
+                              "type": "object"
+                            },
+                            "missingOrNullPercentage": 11.98,
+                            "type": "array"
+                          },
+                          "source": {
+                            "properties": {
+                              "account_id": {
+                                "missingOrNullPercentage": 90.06,
+                                "schemaPresencePercentage": 84.51,
+                                "type": "integer"
+                              },
+                              "card_id": {
+                                "missingOrNullPercentage": 94.98,
+                                "schemaPresencePercentage": 70.42,
+                                "type": "integer"
+                              },
+                              "loan_id": {
+                                "missingOrNullPercentage": 97.23,
+                                "schemaPresencePercentage": 80.28,
+                                "type": "integer"
+                              },
+                              "sample_limit": {
+                                "missingOrNullPercentage": 11.98,
+                                "type": "integer"
+                              },
+                              "table": {
+                                "type": "string"
+                              },
+                              "transaction_count": {
+                                "missingOrNullPercentage": 11.98,
+                                "type": "integer"
+                              }
+                            },
+                            "type": "object"
+                          }
+                        },
+                        "type": "object"
+                      },
+                      "missingOrNullPercentage": 82.65,
+                      "type": "array"
+                    },
+                    "variant_id": "v1"
+                  }
+                ],
+                "properties": {
+                  "1998-12": {
+                    "items": {
+                      "properties": {
+                        "card_type": {
+                          "type": "string"
+                        },
+                        "date": {
+                          "type": "string"
+                        },
+                        "disposition_type": {
+                          "type": "string"
+                        },
+                        "event_type": {
+                          "type": "string"
+                        },
+                        "source": {
+                          "properties": {
+                            "card_id": {
+                              "type": "integer"
+                            },
+                            "table": {
+                              "type": "string"
+                            }
+                          },
+                          "type": "object"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "missingOrNullPercentage": 98.87,
+                    "type": "array"
+                  },
+                  "standing-order-rules": {
+                    "items": {
+                      "properties": {
+                        "amount": {
+                          "type": "number"
+                        },
+                        "event_type": {
+                          "type": "string"
+                        },
+                        "source": {
+                          "properties": {
+                            "order_id": {
+                              "type": "integer"
+                            },
+                            "table": {
+                              "type": "string"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "symbol": {
+                          "type": "string"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "missingOrNullPercentage": 16.8,
+                    "type": "array"
+                  }
+                },
+                "type": "object"
+              },
+              "opened_on": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          }
+        },
+        "total_documents": 4500
+      },
+      "counterparty_flow_profiles": {
+        "field_count": 5,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": false,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "type": "string"
+          },
+          "counterparty": {
+            "properties": {
+              "bank_key": {
+                "type": "string"
+              },
+              "bank_presence_state": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "flow_presence": {
+            "type": "string"
+          },
+          "flows_by_symbol": {
+            "dynamic_key": true,
+            "dynamic_key_format_version": 1,
+            "dynamic_keys": [
+              {
+                "example_keys": [
+                  "_"
+                ],
+                "key_pattern": "CATEGORY",
+                "key_regex": "^.+$",
+                "observed_key_count": 8,
+                "value_schema": {
+                  "missingOrNullPercentage": 39.38,
+                  "properties": {
+                    "amount_total": {
+                      "type": "number"
+                    },
+                    "flow_count": {
+                      "type": "integer"
+                    },
+                    "presence_state": {
+                      "type": "string"
+                    },
+                    "sample_edges": {
+                      "items": {
+                        "properties": {
+                          "account_id": {
+                            "type": "integer"
+                          },
+                          "amount": {
+                            "type": "integer"
+                          },
+                          "counterparty_account": {
+                            "properties": {
+                              "presence_state": {
+                                "type": "string"
+                              },
+                              "value": {
+                                "missingOrNullPercentage": 37.69,
+                                "type": [
+                                  "integer",
+                                  "null"
+                                ]
+                              }
+                            },
+                            "type": "object"
+                          },
+                          "date": {
+                            "type": "string"
+                          },
+                          "operation": {
+                            "missingOrNullPercentage": 12.5,
+                            "type": [
+                              "null",
+                              "string"
+                            ]
+                          },
+                          "source_table": {
+                            "type": "string"
+                          },
+                          "symbol": {
+                            "type": "string"
+                          },
+                          "transaction_id": {
+                            "type": "integer"
+                          }
+                        },
+                        "type": "object"
+                      },
+                      "type": "array"
+                    },
+                    "source_tables": {
+                      "items": {
+                        "type": "string"
+                      },
+                      "type": "array"
+                    }
+                  },
+                  "type": "object"
+                },
+                "variant_id": "v1"
+              }
+            ],
+            "properties": {
+              "LEASING": {
+                "missingOrNullPercentage": 13.33,
+                "properties": {
+                  "amount_total": {
+                    "type": "number"
+                  },
+                  "flow_count": {
+                    "type": "integer"
+                  },
+                  "presence_state": {
+                    "type": "string"
+                  },
+                  "sample_edges": {
+                    "items": {
+                      "properties": {
+                        "account_id": {
+                          "type": "integer"
+                        },
+                        "amount": {
+                          "type": "number"
+                        },
+                        "counterparty_account": {
+                          "$schemaRef": "sch_a152e408c9fa"
+                        },
+                        "date": {
+                          "missingOrNullPercentage": 100.0,
+                          "type": null
+                        },
+                        "operation": {
+                          "type": "string"
+                        },
+                        "source_table": {
+                          "type": "string"
+                        },
+                        "symbol": {
+                          "type": "string"
+                        },
+                        "transaction_id": {
+                          "missingOrNullPercentage": 100.0,
+                          "type": null
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "type": "array"
+                  },
+                  "source_tables": {
+                    "items": {
+                      "type": "string"
+                    },
+                    "type": "array"
+                  }
+                },
+                "type": "object"
+              },
+              "no_symbol": {
+                "properties": {
+                  "amount_total": {
+                    "type": "number"
+                  },
+                  "flow_count": {
+                    "type": "integer"
+                  },
+                  "presence_state": {
+                    "type": "string"
+                  },
+                  "sample_edges": {
+                    "items": {
+                      "properties": {
+                        "account_id": {
+                          "type": "integer"
+                        },
+                        "amount": {
+                          "type": "integer"
+                        },
+                        "counterparty_account": {
+                          "properties": {
+                            "presence_state": {
+                              "type": "string"
+                            },
+                            "value": {
+                              "missingOrNullPercentage": 6.67,
+                              "type": "integer"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "date": {
+                          "type": "string"
+                        },
+                        "operation": {
+                          "type": "string"
+                        },
+                        "source_table": {
+                          "type": "string"
+                        },
+                        "symbol": {
+                          "missingOrNullPercentage": 100.0,
+                          "type": null
+                        },
+                        "transaction_id": {
+                          "type": "integer"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "type": "array"
+                  },
+                  "source_tables": {
+                    "items": {
+                      "type": "string"
+                    },
+                    "type": "array"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          }
+        },
+        "total_documents": 15
+      },
+      "district_market_contexts": {
+        "field_count": 6,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": false,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "type": "string"
+          },
+          "accounts_by_frequency": {
+            "properties": {
+              "POPLATEK_MESICNE": {
+                "items": {
+                  "$schemaRef": "sch_b9dbb3bacecf"
+                },
+                "type": "array"
+              },
+              "POPLATEK_PO_OBRATU": {
+                "items": {
+                  "$schemaRef": "sch_b9dbb3bacecf"
+                },
+                "missingOrNullPercentage": 35.06,
+                "type": "array"
+              },
+              "POPLATEK_TYDNE": {
+                "items": {
+                  "$schemaRef": "sch_b9dbb3bacecf"
+                },
+                "missingOrNullPercentage": 2.6,
+                "type": "array"
+              }
+            },
+            "type": "object"
+          },
+          "clients_by_gender": {
+            "properties": {
+              "F": {
+                "$schemaRef": "sch_d5d2b297cad8"
+              },
+              "M": {
+                "$schemaRef": "sch_d5d2b297cad8"
+              }
+            },
+            "type": "object"
+          },
+          "district": {
+            "properties": {
+              "avg_salary": {
+                "type": "integer"
+              },
+              "crime": {
+                "properties": {
+                  "current": {
+                    "$schemaRef": "sch_a152e408c9fa"
+                  },
+                  "prior": {
+                    "properties": {
+                      "presence_state": {
+                        "type": "string"
+                      },
+                      "value": {
+                        "missingOrNullPercentage": 1.3,
+                        "type": "integer"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              },
+              "district_id": {
+                "type": "integer"
+              },
+              "entrepreneur_rate": {
+                "type": "integer"
+              },
+              "name": {
+                "type": "string"
+              },
+              "population": {
+                "type": "string"
+              },
+              "region": {
+                "type": "string"
+              },
+              "unemployment": {
+                "properties": {
+                  "current": {
+                    "$schemaRef": "sch_601b73f2b4e0"
+                  },
+                  "prior": {
+                    "properties": {
+                      "presence_state": {
+                        "type": "string"
+                      },
+                      "value": {
+                        "missingOrNullPercentage": 1.3,
+                        "type": "number"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          },
+          "market_presence": {
+            "properties": {
+              "accounts": {
+                "type": "string"
+              },
+              "clients": {
+                "type": "string"
+              },
+              "loans": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "salary_band": {
+            "type": "string"
+          }
+        },
+        "total_documents": 77
+      },
+      "party_relationship_graphs": {
+        "field_count": 5,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": true,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "type": "string"
+          },
+          "account": {
+            "properties": {
+              "account_id": {
+                "type": "integer"
+              },
+              "district": {
+                "properties": {
+                  "avg_salary": {
+                    "type": "integer"
+                  },
+                  "crime": {
+                    "properties": {
+                      "current": {
+                        "$schemaRef": "sch_a152e408c9fa"
+                      },
+                      "prior": {
+                        "properties": {
+                          "presence_state": {
+                            "type": "string"
+                          },
+                          "value": {
+                            "missingOrNullPercentage": 0.4,
+                            "type": "integer"
+                          }
+                        },
+                        "type": "object"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "district_id": {
+                    "type": "integer"
+                  },
+                  "entrepreneur_rate": {
+                    "type": "integer"
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "population": {
+                    "type": "string"
+                  },
+                  "region": {
+                    "type": "string"
+                  },
+                  "unemployment": {
+                    "properties": {
+                      "current": {
+                        "$schemaRef": "sch_601b73f2b4e0"
+                      },
+                      "prior": {
+                        "properties": {
+                          "presence_state": {
+                            "type": "string"
+                          },
+                          "value": {
+                            "missingOrNullPercentage": 0.4,
+                            "type": "number"
+                          }
+                        },
+                        "type": "object"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              },
+              "frequency": {
+                "type": "string"
+              },
+              "opened_on": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "loan_link": {
+            "properties": {
+              "loan_id": {
+                "missingOrNullPercentage": 83.1,
+                "type": "integer"
+              },
+              "presence_state": {
+                "type": "string"
+              },
+              "status_bucket": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "party_states": {
+            "properties": {
+              "cards": {
+                "type": "string"
+              },
+              "clients": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "relationships": {
+            "properties": {
+              "dispositions": {
+                "$schemaRef": "sch_9c7233d44b5c"
+              },
+              "members_by_role": {
+                "properties": {
+                  "DISPONENT": {
+                    "items": {
+                      "$schemaRef": "sch_fd78afad7002"
+                    },
+                    "missingOrNullPercentage": 79.64,
+                    "type": "array"
+                  },
+                  "OWNER": {
+                    "$schemaRef": "sch_9c7233d44b5c"
+                  }
+                },
+                "type": "object"
+              },
+              "presence_state": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          }
+        },
+        "total_documents": 4500
+      }
+    },
+    "database_name": "financial",
+    "total_collections": 4
+  },
+  "definitions": {
+    "subtrees": {
+      "sch_a152e408c9fa": {
+        "properties": {
+          "presence_state": {
+            "type": "string"
+          },
+          "value": {
+            "type": "integer"
+          }
+        },
+        "type": "object"
+      },
+      "sch_601b73f2b4e0": {
+        "properties": {
+          "presence_state": {
+            "type": "string"
+          },
+          "value": {
+            "type": "number"
+          }
+        },
+        "type": "object"
+      },
+      "sch_5aab1e7c0224": {
+        "properties": {
+          "presence_state": {
+            "type": "string"
+          },
+          "value": {
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "sch_fc530f8ad05c": {
+        "properties": {
+          "account": {
+            "$schemaRef": "sch_a152e408c9fa"
+          },
+          "bank": {
+            "$schemaRef": "sch_5aab1e7c0224"
+          }
+        },
+        "type": "object"
+      },
+      "sch_614b959ac856": {
+        "properties": {
+          "k_symbol": {
+            "$schemaRef": "sch_5aab1e7c0224"
+          },
+          "operation": {
+            "$schemaRef": "sch_5aab1e7c0224"
+          },
+          "type": {
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "sch_19deaeaa410c": {
+        "properties": {
+          "amount": {
+            "type": "integer"
+          },
+          "balance_after": {
+            "type": "integer"
+          },
+          "counterparty": {
+            "$schemaRef": "sch_fc530f8ad05c"
+          },
+          "date": {
+            "type": "string"
+          },
+          "flow": {
+            "$schemaRef": "sch_614b959ac856"
+          },
+          "transaction_id": {
+            "type": "integer"
+          }
+        },
+        "type": "object"
+      },
+      "sch_e16f1eb2e083": {
+        "items": {
+          "$schemaRef": "sch_19deaeaa410c"
+        },
+        "type": "array"
+      },
+      "sch_1fcd3302ac01": {
+        "properties": {
+          "card_id": {
+            "type": "integer"
+          },
+          "card_type": {
+            "type": "string"
+          },
+          "issued": {
+            "$schemaRef": "sch_5aab1e7c0224"
+          }
+        },
+        "type": "object"
+      },
+      "sch_0e9747102473": {
+        "items": {
+          "$schemaRef": "sch_1fcd3302ac01"
+        },
+        "type": "array"
+      },
+      "sch_ddf931d28305": {
+        "properties": {
+          "birth_date": {
+            "$schemaRef": "sch_5aab1e7c0224"
+          },
+          "client_id": {
+            "type": "integer"
+          },
+          "district_id": {
+            "type": "integer"
+          },
+          "gender": {
+            "$schemaRef": "sch_5aab1e7c0224"
+          }
+        },
+        "type": "object"
+      },
+      "sch_bd613ac7798e": {
+        "properties": {
+          "card_presence_state": {
+            "type": "string"
+          },
+          "cards": {
+            "$schemaRef": "sch_0e9747102473"
+          },
+          "client": {
+            "$schemaRef": "sch_ddf931d28305"
+          },
+          "disp_id": {
+            "type": "integer"
+          },
+          "role": {
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "sch_9c7233d44b5c": {
+        "items": {
+          "$schemaRef": "sch_bd613ac7798e"
+        },
+        "type": "array"
+      },
+      "sch_fd78afad7002": {
+        "properties": {
+          "card_presence_state": {
+            "type": "string"
+          },
+          "cards": {
+            "items": {},
+            "type": "array"
+          },
+          "client": {
+            "$schemaRef": "sch_ddf931d28305"
+          },
+          "disp_id": {
+            "type": "integer"
+          },
+          "role": {
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "sch_b9dbb3bacecf": {
+        "properties": {
+          "account_id": {
+            "type": "integer"
+          },
+          "loan_presence_state": {
+            "type": "string"
+          },
+          "opened_on": {
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "sch_d5d2b297cad8": {
+        "items": {
+          "$schemaRef": "sch_ddf931d28305"
+        },
+        "type": "array"
+      }
+    }
+  },
+  "omissions": {
+    "count": 3,
+    "by_collection": {
+      "account_ledgers": 2,
+      "counterparty_flow_profiles": 1
+    }
+  },
+  "validation": {
+    "budget_met": true,
+    "output_estimated_tokens": 6667,
+    "token_budget": 12000
+  },
+  "metrics": {
+    "source_covering_compact_bytes": 89298,
+    "output_compact_bytes": 17345,
+    "source_covering_estimated_tokens": 27817,
+    "expanded_covering_estimated_tokens": 75017,
+    "root_estimated_tokens_after_projection": 8585,
+    "output_estimated_tokens": 6667,
+    "omitted_paths": 3,
+    "subtree_definitions": 15,
+    "dynamic_key_groups": 6,
+    "exact_key_groups": 0,
+    "schema_references": 21,
+    "component_references": 0,
+    "template_references": 0,
+    "schema_nodes": 296,
+    "explicit_properties": 247
+  }
+}

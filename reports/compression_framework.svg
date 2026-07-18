@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="900" viewBox="0 0 1800 900" role="img" aria-labelledby="title desc">
+  <title id="title">Schema tree compression framework</title>
+  <desc id="desc">Canonicalization feeds four parallel compression candidate generators. Their candidates enter conflict resolution, selected transformations are applied, and the result is validated and reported.</desc>
+
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#172033" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#526075"/>
+    </marker>
+    <style>
+      .title { font: 700 38px Arial, sans-serif; fill: #172033; }
+      .subtitle { font: 400 20px Arial, sans-serif; fill: #526075; }
+      .stage { font: 700 15px Arial, sans-serif; fill: #526075; letter-spacing: 1.5px; }
+      .number { font: 700 22px Arial, sans-serif; fill: #ffffff; }
+      .box-title { font: 700 21px Arial, sans-serif; fill: #172033; }
+      .box-body { font: 400 16px Arial, sans-serif; fill: #526075; }
+      .small { font: 600 14px Arial, sans-serif; fill: #526075; }
+      .arrow { fill: none; stroke: #526075; stroke-width: 3; marker-end: url(#arrow); }
+      .candidate-line { fill: none; stroke: #8b98aa; stroke-width: 2.5; }
+    </style>
+  </defs>
+
+  <rect width="1800" height="900" fill="#f7f9fc"/>
+  <rect x="48" y="42" width="1704" height="816" rx="8" fill="#ffffff" stroke="#d8dee8"/>
+
+  <text x="100" y="108" class="title">Offline Schema Tree Compression Framework</text>
+  <text x="100" y="144" class="subtitle">Discover alternatives in parallel, select only worthwhile transformations, then rewrite and verify.</text>
+
+  <text x="110" y="220" class="stage">PREPARE</text>
+  <text x="390" y="220" class="stage">GENERATE CANDIDATES IN PARALLEL</text>
+  <text x="1008" y="220" class="stage">SELECT</text>
+  <text x="1280" y="220" class="stage">REWRITE</text>
+  <text x="1518" y="220" class="stage">VERIFY</text>
+
+  <!-- Step 1 -->
+  <g filter="url(#shadow)">
+    <rect x="95" y="358" width="240" height="164" rx="8" fill="#eef7f1" stroke="#76aa86" stroke-width="2"/>
+    <circle cx="132" cy="397" r="22" fill="#287a4b"/>
+    <text x="132" y="405" text-anchor="middle" class="number">1</text>
+    <text x="112" y="448" class="box-title">Canonicalize</text>
+    <text x="112" y="478" class="box-body">Normalize ordering,</text>
+    <text x="112" y="502" class="box-body">types, and metadata.</text>
+  </g>
+
+  <!-- Candidate generator container -->
+  <rect x="385" y="256" width="520" height="545" rx="8" fill="#fbfcfe" stroke="#cbd4e1" stroke-width="2" stroke-dasharray="8 7"/>
+  <text x="645" y="286" text-anchor="middle" class="small">Each method proposes a transformation and estimates its net saving</text>
+
+  <!-- Step 2 -->
+  <g filter="url(#shadow)">
+    <rect x="420" y="314" width="450" height="92" rx="8" fill="#edf5ff" stroke="#6196d1" stroke-width="2"/>
+    <circle cx="458" cy="360" r="22" fill="#356fae"/>
+    <text x="458" y="368" text-anchor="middle" class="number">2</text>
+    <text x="495" y="351" class="box-title">Dynamic-key objects</text>
+    <text x="495" y="378" class="box-body">Generalize years, IDs, dates, and map keys.</text>
+  </g>
+
+  <!-- Step 3 -->
+  <g filter="url(#shadow)">
+    <rect x="420" y="431" width="450" height="92" rx="8" fill="#fff7e8" stroke="#d39b35" stroke-width="2"/>
+    <circle cx="458" cy="477" r="22" fill="#ae7418"/>
+    <text x="458" y="485" text-anchor="middle" class="number">3</text>
+    <text x="495" y="468" class="box-title">Templates and deltas</text>
+    <text x="495" y="495" class="box-body">Represent similar objects as a base plus changes.</text>
+  </g>
+
+  <!-- Step 4 -->
+  <g filter="url(#shadow)">
+    <rect x="420" y="548" width="450" height="92" rx="8" fill="#f5efff" stroke="#9270c9" stroke-width="2"/>
+    <circle cx="458" cy="594" r="22" fill="#704aa8"/>
+    <text x="458" y="602" text-anchor="middle" class="number">4</text>
+    <text x="495" y="585" class="box-title">Property components</text>
+    <text x="495" y="612" class="box-body">Extract property subsets shared by different objects.</text>
+  </g>
+
+  <!-- Step 5 -->
+  <g filter="url(#shadow)">
+    <rect x="420" y="665" width="450" height="92" rx="8" fill="#eef9f8" stroke="#4f9f98" stroke-width="2"/>
+    <circle cx="458" cy="711" r="22" fill="#2f7f78"/>
+    <text x="458" y="719" text-anchor="middle" class="number">5</text>
+    <text x="495" y="702" class="box-title">Identical subtrees</text>
+    <text x="495" y="729" class="box-body">Replace complete repeated nodes with references.</text>
+  </g>
+
+  <!-- Step 6 -->
+  <g filter="url(#shadow)">
+    <rect x="980" y="338" width="245" height="205" rx="8" fill="#fff1f1" stroke="#c96767" stroke-width="2"/>
+    <circle cx="1020" cy="379" r="22" fill="#a53f3f"/>
+    <text x="1020" y="387" text-anchor="middle" class="number">6</text>
+    <text x="1000" y="428" class="box-title">Resolve competition</text>
+    <text x="1000" y="461" class="box-body">Detect overlaps.</text>
+    <text x="1000" y="486" class="box-body">Check dependencies.</text>
+    <text x="1000" y="511" class="box-body">Select positive-gain</text>
+    <text x="1000" y="534" class="box-body">candidates.</text>
+  </g>
+
+  <!-- Step 7 -->
+  <g filter="url(#shadow)">
+    <rect x="1280" y="358" width="200" height="164" rx="8" fill="#eef3fa" stroke="#7187a7" stroke-width="2"/>
+    <circle cx="1320" cy="397" r="22" fill="#4f6688"/>
+    <text x="1320" y="405" text-anchor="middle" class="number">7</text>
+    <text x="1300" y="448" class="box-title">Apply selections</text>
+    <text x="1300" y="478" class="box-body">Rewrite the tree</text>
+    <text x="1300" y="502" class="box-body">deterministically.</text>
+  </g>
+
+  <!-- Step 8 -->
+  <g filter="url(#shadow)">
+    <rect x="1535" y="338" width="180" height="205" rx="8" fill="#edf8ee" stroke="#69a273" stroke-width="2"/>
+    <circle cx="1575" cy="379" r="22" fill="#3f834b"/>
+    <text x="1575" y="387" text-anchor="middle" class="number">8</text>
+    <text x="1555" y="428" class="box-title">Validate</text>
+    <text x="1555" y="461" class="box-body">Correctness</text>
+    <text x="1555" y="486" class="box-body">Coverage</text>
+    <text x="1555" y="511" class="box-body">Token cost</text>
+    <text x="1555" y="536" class="box-body">Report</text>
+  </g>
+
+  <!-- Main arrows -->
+  <path d="M 335 440 L 382 440" class="arrow"/>
+
+  <!-- Fan-out from canonical schema -->
+  <path d="M 382 440 L 400 440 L 400 360 L 420 360" class="candidate-line"/>
+  <path d="M 400 440 L 400 477 L 420 477" class="candidate-line"/>
+  <path d="M 400 440 L 400 594 L 420 594" class="candidate-line"/>
+  <path d="M 400 440 L 400 711 L 420 711" class="candidate-line"/>
+
+  <!-- Fan-in to candidate selection -->
+  <path d="M 870 360 L 930 360 L 930 440 L 977 440" class="candidate-line"/>
+  <path d="M 870 477 L 930 477 L 930 440" class="candidate-line"/>
+  <path d="M 870 594 L 930 594 L 930 440" class="candidate-line"/>
+  <path d="M 870 711 L 930 711 L 930 440" class="candidate-line"/>
+  <path d="M 950 440 L 977 440" class="arrow"/>
+
+  <path d="M 1225 440 L 1277 440" class="arrow"/>
+  <path d="M 1480 440 L 1532 440" class="arrow"/>
+
+  <!-- Decision note -->
+  <rect x="973" y="596" width="260" height="120" rx="8" fill="#fffaf0" stroke="#d9bd79"/>
+  <text x="993" y="628" class="small">Selection rule</text>
+  <text x="993" y="657" class="box-body">One winner per overlap,</text>
+  <text x="993" y="682" class="box-body">many winners elsewhere,</text>
+  <text x="993" y="707" class="box-body">only if net saving &gt; 0.</text>
+  <path d="M 1103 596 L 1103 552" stroke="#d9bd79" stroke-width="2" stroke-dasharray="5 5"/>
+
+  <!-- Footer -->
+  <line x1="100" y1="814" x2="1700" y2="814" stroke="#d8dee8"/>
+  <text x="100" y="842" class="small">Steps 2-5 propose options; Step 6 decides; Step 7 changes the schema; Step 8 proves the selected profile contract.</text>
+</svg>

@@ -1,0 +1,308 @@
+database student_club
+profile exact
+collection club_event_plans_v2
+  _id -> @sch_55bd470a62fe
+  _provenance:object
+    source_keys:object
+      event_id -> @sch_55bd470a62fe
+    source_tables:array
+      []:string
+  attendance:object
+    attendee_count -> @sch_33cae01c0fe5
+    attendees:array
+      []:object
+        account:object [template=@tpl_fbaa7aa64524]
+        attendance_context:object
+          role -> @sch_55bd470a62fe
+          role_presence_state -> @sch_55bd470a62fe
+          shirt_size -> @sch_55bd470a62fe
+        finance_by_category:object
+          Advertisement:object [missing=91.43%;components=@cmp_38d53b9725cf]
+            expense_count -> @sch_33cae01c0fe5
+            expense_total -> @sch_390c5df8ba28
+            presence_state -> @sch_55bd470a62fe
+          Food:object [missing=93.06%;components=@cmp_38d53b9725cf]
+            expense_count -> @sch_33cae01c0fe5
+            expense_total -> @sch_390c5df8ba28
+            presence_state -> @sch_55bd470a62fe
+          Speaker Gifts:object [missing=95.08%;components=@cmp_38d53b9725cf]
+            expense_count -> @sch_33cae01c0fe5
+            expense_total -> @sch_390c5df8ba28
+            presence_state -> @sch_55bd470a62fe
+        member_presence_state -> @sch_55bd470a62fe
+    participation_by_role:object
+      Inactive -> @sch_9acdae8963ec
+      Member -> @sch_1a65ef9e4852
+      President:object [missing=62.16%]
+        attendee_count -> @sch_33cae01c0fe5
+        members -> @sch_7ddc6a2ab619
+        presence_state -> @sch_55bd470a62fe
+      Secretary -> @sch_9acdae8963ec
+      Treasurer -> @sch_1a65ef9e4852
+      Vice President:object [missing=54.29%]
+        attendee_count -> @sch_33cae01c0fe5
+        members -> @sch_7ddc6a2ab619
+        presence_state -> @sch_55bd470a62fe
+    presence_state -> @sch_55bd470a62fe
+  budget_by_category:object
+    Advertisement:object [missing=61.54%;template=@tpl_4ea27e03d95e]
+    Club T-Shirts:object [missing=90.91%;template=@tpl_4ea27e03d95e]
+    Food:object [missing=47.62%;template=@tpl_4ea27e03d95e]
+    Parking:object [missing=78.12%;template=@tpl_4ea27e03d95e]
+    Speaker Gifts:object [missing=78.12%;template=@tpl_4ea27e03d95e]
+  event:object
+    event_id -> @sch_55bd470a62fe
+    name -> @sch_55bd470a62fe
+    notes:object
+      presence_state -> @sch_55bd470a62fe
+      value:string [missing=52.38%]
+    schedule:object
+      date_presence_state -> @sch_55bd470a62fe
+      starts_at -> @sch_55bd470a62fe
+    status -> @sch_55bd470a62fe
+    type -> @sch_55bd470a62fe
+  finance_rollup:object
+    allocated_total -> @sch_390c5df8ba28
+    category_count -> @sch_33cae01c0fe5
+    remaining_total -> @sch_390c5df8ba28
+    spent_total -> @sch_390c5df8ba28
+  schema_state:object
+    keys([attendance,budgets,external_rsvp_feed,location,notes]) -> @sch_55bd470a62fe
+  venue:object
+    location:string [missing=14.29%]
+    presence_state -> @sch_55bd470a62fe
+collection club_member_accounts_v2
+  _id -> @sch_55bd470a62fe
+  _provenance:object
+    source_keys:object
+      member_id -> @sch_55bd470a62fe
+    source_tables:array
+      []:string
+  account:object [template=@tpl_fbaa7aa64524]
+  finance:object
+    expense_by_category:object
+      Advertisement:object [missing=91.3%;components=@cmp_79b5a02e083d]
+        expense_count -> @sch_33cae01c0fe5
+        presence_state -> @sch_55bd470a62fe
+      Club T-Shirts -> @sch_a510a9e27a92
+      Food:object [missing=86.96%;components=@cmp_79b5a02e083d]
+        expense_count -> @sch_33cae01c0fe5
+        presence_state -> @sch_55bd470a62fe
+      Parking -> @sch_a510a9e27a92
+      Speaker Gifts:object [missing=93.33%;components=@cmp_79b5a02e083d]
+        expense_count -> @sch_33cae01c0fe5
+        presence_state -> @sch_55bd470a62fe
+    income_by_source:object
+      Dues:object [missing=6.06%]
+        amount_total -> @sch_390c5df8ba28
+        income_count -> @sch_33cae01c0fe5
+        payments:array
+          []:object
+            amount -> @sch_33cae01c0fe5
+            date_received -> @sch_55bd470a62fe
+            income_id -> @sch_55bd470a62fe
+            notes:object
+              presence_state -> @sch_55bd470a62fe
+              value:null [missing=100.0%]
+        presence_state -> @sch_55bd470a62fe
+    summary:object
+      expense_total -> @sch_390c5df8ba28
+      income_total -> @sch_390c5df8ba28
+  participation:object
+    attendance_presence_state -> @sch_55bd470a62fe
+    event_count -> @sch_33cae01c0fe5
+    events:array
+      []:object
+        budget_by_category:object
+          Advertisement:object [missing=53.42%;template=@tpl_e3b78b9ea595]
+          Club T-Shirts:object [missing=86.71%;template=@tpl_e3b78b9ea595]
+          Food:object [missing=52.74%;template=@tpl_e3b78b9ea595]
+          Parking:object [missing=60.27%;template=@tpl_e3b78b9ea595]
+          Speaker Gifts:object [missing=60.27%;template=@tpl_e3b78b9ea595]
+        event:object
+          date -> @sch_55bd470a62fe
+          location:object
+            presence_state -> @sch_55bd470a62fe
+            value:string [missing=0.68%]
+          name -> @sch_55bd470a62fe
+          status -> @sch_55bd470a62fe
+          type -> @sch_55bd470a62fe
+        event_id -> @sch_55bd470a62fe
+        event_presence_state -> @sch_55bd470a62fe
+  schema_state:object
+    keys([advisor_account,expenses,income,major,zip_code]) -> @sch_55bd470a62fe
+definitions subtrees
+  @sch_55bd470a62fe:string
+  @sch_33cae01c0fe5:integer
+  @sch_390c5df8ba28:number
+  @sch_bab3808c62e6:object
+    member_id -> @sch_55bd470a62fe
+    name -> @sch_55bd470a62fe
+  @sch_7ddc6a2ab619:array
+    [] -> @sch_bab3808c62e6
+  @sch_9acdae8963ec:object [missing=67.57%]
+    attendee_count -> @sch_33cae01c0fe5
+    members -> @sch_7ddc6a2ab619
+    presence_state -> @sch_55bd470a62fe
+  @sch_1a65ef9e4852:object [missing=56.76%]
+    attendee_count -> @sch_33cae01c0fe5
+    members -> @sch_7ddc6a2ab619
+    presence_state -> @sch_55bd470a62fe
+  @sch_a510a9e27a92:object [missing=91.67%;components=@cmp_79b5a02e083d]
+    expense_count -> @sch_33cae01c0fe5
+    presence_state -> @sch_55bd470a62fe
+definitions templates
+  @tpl_4ea27e03d95e:unknown
+    amount_total:number
+    budget_count:integer
+    budgets:array
+      []:object
+        amounts:object
+          allocated:integer
+          overspent:boolean
+          remaining:number
+          spent:number
+        budget_id:string
+        category:string
+        expense_events:array
+          []:object
+            approval:object
+              is_approved:boolean
+              presence_state:string
+              value:string
+            cost:number
+            description:string
+            expense_date:string
+            expense_id:string
+            paid_by:object
+              member_id:string
+              member_presence_state:string
+              name:string
+        schema_state:object
+          category:string
+          expenses:string
+        status:string
+    expense_chain:object
+      approved_cost_total:number
+      expense_count:integer
+      presence_state:string
+    presence_state:string
+    remaining_total:number
+    spent_total:number
+    status_by_state:object
+      Closed:object [missing=57.14%]
+        budget_count:integer
+        presence_state:string
+        remaining_total:number
+      Open:object [missing=40.0%]
+        budget_count:integer
+        presence_state:string
+        remaining_total:number
+      Planning:object [missing=50.0%]
+        budget_count:integer
+        presence_state:string
+        remaining_total:number
+  @tpl_699c15ba6565:unknown
+    amounts:object
+      allocated:integer
+      overspent:boolean
+      remaining:number
+      spent:number
+    budget_id:string
+    category:string
+    expense_events:array
+      []:object
+        approval:object
+          is_approved:boolean
+          presence_state:string
+          value:string
+        cost:number
+        description:string
+        expense_date:string
+        expense_id:string
+        paid_by:object
+          member_id:string
+          member_presence_state:string
+          name:string
+    schema_state:object
+      category:string
+      expenses:string
+    status:string
+  @tpl_610f34ff04b5:unknown
+    approval:object
+      is_approved:boolean
+      presence_state:string
+      value:string
+    cost:number
+    description:string
+    expense_date:string
+    expense_id:string
+    paid_by:object
+      member_id:string
+      member_presence_state:string
+      name:string
+  @tpl_fbaa7aa64524:unknown
+    academic_profile:object
+      major:object [missing=2.38%]
+        college:string
+        department:string
+        name:string
+      major_id:string [missing=2.38%]
+      presence_state:string
+    address_profile:object
+      presence_state:string
+      zip:integer
+      zip_code:object
+        keys([city,county,short_state,state,zip_type]):string
+    club_role:object
+      is_officer:boolean
+      position:string
+      presence_state:string
+    member_id:string
+    profile:object
+      phone:object
+        presence_state:string
+        value:string
+      keys([display_name,email,first_name,last_name,shirt_size]):string
+  @tpl_17473f5352b5:unknown
+    approval_state:string
+    cost:number
+    description:string
+    expense_id:string
+  @tpl_e3b78b9ea595:unknown
+    allocated_total:number
+    budget_count:integer
+    status_by_state:object
+      Closed:object
+        budget_count:integer
+        presence_state:string
+        remaining_total:number
+  @tpl_b437610f7dd7:unknown
+    Closed:object [missing=57.14%]
+      budget_count:integer
+      presence_state:string
+      remaining_total:number
+    Open:object [missing=40.0%]
+      budget_count:integer
+      presence_state:string
+      remaining_total:number
+    Planning:object [missing=50.0%]
+      budget_count:integer
+      presence_state:string
+      remaining_total:number
+  @tpl_0e604ea08c4a:unknown
+    is_approved:boolean
+    presence_state:string
+    value:string
+definitions components
+  @cmp_38d53b9725cf:unknown
+    expenses:array
+      []:object [template=@tpl_17473f5352b5]
+        approved_presence_state:string
+    income_context:object
+      income_presence_state:string
+      member_income_total:number
+  @cmp_79b5a02e083d:unknown
+    cost_total:number
+    expenses:array
+      []:object [template=@tpl_17473f5352b5]

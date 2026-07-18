@@ -1,0 +1,1101 @@
+{
+  "format": "schema-compression-profiles/aggressive",
+  "format_version": 1,
+  "profile": "aggressive",
+  "database_name": "codebase_community",
+  "source_exact_sha256": "f7207243cf343b5f45cd8dc484cf73aab187a2ce069cc94afafd0f4a24b72112",
+  "source_covering_sha256": "188900ab9a014d3f9fb53d240909733a0f2939a9c9d1064e1a7acbe6adabec63",
+  "token_budget": 12000,
+  "root": {
+    "collections": {
+      "community_threads": {
+        "field_count": 11,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": true,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "type": "objectId"
+          },
+          "answers": {
+            "properties": {
+              "items": {
+                "items": {
+                  "properties": {
+                    "accepted_state": {
+                      "type": "string"
+                    },
+                    "answer_id": {
+                      "type": "integer"
+                    },
+                    "comments_by_year": {
+                      "dynamic_key": true,
+                      "dynamic_key_format_version": 1,
+                      "dynamic_keys": [
+                        {
+                          "example_keys": [
+                            "2010"
+                          ],
+                          "key_pattern": "YYYY",
+                          "key_regex": "^(?:19|20)\\d{2}$",
+                          "observed_key_count": 5,
+                          "value_schema": {
+                            "missingOrNullPercentage": 88.42,
+                            "properties": {
+                              "count": {
+                                "type": "integer"
+                              },
+                              "max_score": {
+                                "type": "integer"
+                              },
+                              "positive_count": {
+                                "type": "integer"
+                              },
+                              "year": {
+                                "type": "string"
+                              }
+                            },
+                            "type": "object"
+                          },
+                          "variant_id": "v1"
+                        }
+                      ],
+                      "type": "object"
+                    },
+                    "created_at": {
+                      "type": "string"
+                    },
+                    "lifecycle": {
+                      "properties": {
+                        "community_owned_state": {
+                          "type": "string"
+                        },
+                        "last_activity_at": {
+                          "type": "string"
+                        },
+                        "last_edit_at": {
+                          "missingOrNullPercentage": 62.9,
+                          "type": "string"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "owner": {
+                      "properties": {
+                        "display_name": {
+                          "missingOrNullPercentage": 0.09,
+                          "type": "string"
+                        },
+                        "presence_state": {
+                          "type": "string"
+                        },
+                        "reputation_bucket": {
+                          "type": "string"
+                        },
+                        "user_id": {
+                          "missingOrNullPercentage": 1.56,
+                          "type": "integer"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "quality_bucket": {
+                      "type": "string"
+                    },
+                    "score": {
+                      "type": "integer"
+                    },
+                    "votes_by_type": {
+                      "dynamic_key": true,
+                      "dynamic_key_format_version": 1,
+                      "dynamic_keys": [
+                        {
+                          "example_keys": [
+                            "1"
+                          ],
+                          "key_pattern": "INTEGER",
+                          "key_regex": "^\\d+$",
+                          "observed_key_count": 5,
+                          "value_schema": {
+                            "missingOrNullPercentage": 95.66,
+                            "properties": {
+                              "bounty_total": {
+                                "type": "integer"
+                              },
+                              "count": {
+                                "type": "integer"
+                              },
+                              "evidence": {
+                                "$schemaRef": "sch_8f690e29ddde"
+                              },
+                              "first_vote_date": {
+                                "type": "string"
+                              },
+                              "known_voter_state": {
+                                "type": "string"
+                              },
+                              "last_vote_date": {
+                                "type": "string"
+                              },
+                              "vote_type_id": {
+                                "type": "integer"
+                              }
+                            },
+                            "type": "object"
+                          },
+                          "variant_id": "v1"
+                        }
+                      ],
+                      "type": "object"
+                    }
+                  },
+                  "type": "object"
+                },
+                "type": "array"
+              },
+              "summary": {
+                "properties": {
+                  "accepted_answer_state": {
+                    "type": "string"
+                  },
+                  "declared_count": {
+                    "type": "integer"
+                  },
+                  "materialized_count": {
+                    "type": "integer"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          },
+          "comments": {
+            "properties": {
+              "by_year": {
+                "dynamic_key": true,
+                "dynamic_key_format_version": 1,
+                "dynamic_keys": [
+                  {
+                    "example_keys": [
+                      "2010"
+                    ],
+                    "key_pattern": "YYYY",
+                    "key_regex": "^(?:19|20)\\d{2}$",
+                    "observed_key_count": 5,
+                    "value_schema": {
+                      "missingOrNullPercentage": 86.58,
+                      "properties": {
+                        "count": {
+                          "type": "integer"
+                        },
+                        "max_score": {
+                          "type": "integer"
+                        },
+                        "positive_count": {
+                          "type": "integer"
+                        },
+                        "year": {
+                          "type": "string"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "variant_id": "v1"
+                  }
+                ],
+                "type": "object"
+              },
+              "highlighted": {
+                "items": {
+                  "properties": {
+                    "author_state": {
+                      "type": "string"
+                    },
+                    "comment_id": {
+                      "type": "integer"
+                    },
+                    "created_at": {
+                      "type": "string"
+                    },
+                    "display_name": {
+                      "missingOrNullPercentage": 98.43,
+                      "type": "string"
+                    },
+                    "score": {
+                      "type": "integer"
+                    },
+                    "user_id": {
+                      "missingOrNullPercentage": 1.57,
+                      "type": "integer"
+                    }
+                  },
+                  "type": "object"
+                },
+                "type": "array"
+              },
+              "summary_state": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "identity": {
+            "properties": {
+              "accepted_answer_id": {
+                "missingOrNullPercentage": 66.0,
+                "type": "integer"
+              },
+              "question_id": {
+                "type": "integer"
+              },
+              "source_post_type_id": {
+                "type": "integer"
+              },
+              "thread_id": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "link_graph": {
+            "properties": {
+              "accepted_answer_snapshot": {
+                "properties": {
+                  "answer_id": {
+                    "missingOrNullPercentage": 66.1,
+                    "type": "integer"
+                  },
+                  "created_at": {
+                    "missingOrNullPercentage": 66.1,
+                    "type": "string"
+                  },
+                  "owner_user_id": {
+                    "missingOrNullPercentage": 66.4,
+                    "type": "integer"
+                  },
+                  "score": {
+                    "missingOrNullPercentage": 66.1,
+                    "type": "integer"
+                  },
+                  "state": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "by_type": {
+                "properties": {
+                  "1": {
+                    "items": {
+                      "properties": {
+                        "created_at": {
+                          "type": "string"
+                        },
+                        "related_post_id": {
+                          "type": "integer"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "missingOrNullPercentage": 82.8,
+                    "type": "array"
+                  },
+                  "3": {
+                    "items": {
+                      "properties": {
+                        "created_at": {
+                          "type": "string"
+                        },
+                        "related_post_id": {
+                          "type": "integer"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "missingOrNullPercentage": 97.6,
+                    "type": "array"
+                  }
+                },
+                "type": "object"
+              },
+              "state": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "observability": {
+            "properties": {
+              "accepted_answer_state": {
+                "type": "string"
+              },
+              "closed_state": {
+                "type": "string"
+              },
+              "tag_state": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "owner": {
+            "properties": {
+              "display_name": {
+                "type": "string"
+              },
+              "presence_state": {
+                "type": "string"
+              },
+              "reputation_bucket": {
+                "type": "string"
+              },
+              "user_id": {
+                "missingOrNullPercentage": 1.7,
+                "type": "integer"
+              }
+            },
+            "type": "object"
+          },
+          "question": {
+            "properties": {
+              "created_at": {
+                "type": "string"
+              },
+              "favorite_count": {
+                "type": "integer"
+              },
+              "last_activity_at": {
+                "type": "string"
+              },
+              "lifecycle": {
+                "properties": {
+                  "closed_at": {
+                    "missingOrNullPercentage": 95.9,
+                    "type": "string"
+                  },
+                  "community_owned_at": {
+                    "missingOrNullPercentage": 99.0,
+                    "type": "string"
+                  },
+                  "last_edit_at": {
+                    "missingOrNullPercentage": 35.4,
+                    "type": "string"
+                  },
+                  "last_editor": {
+                    "properties": {
+                      "display_name": {
+                        "missingOrNullPercentage": 99.1,
+                        "type": "string"
+                      },
+                      "presence_state": {
+                        "type": "string"
+                      },
+                      "user_id": {
+                        "missingOrNullPercentage": 36.2,
+                        "type": "integer"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              },
+              "post_id": {
+                "type": "integer"
+              },
+              "score": {
+                "type": "integer"
+              },
+              "status_bucket": {
+                "type": "string"
+              },
+              "title": {
+                "type": "string"
+              },
+              "view_count": {
+                "type": "integer"
+              }
+            },
+            "type": "object"
+          },
+          "revision_timeline": {
+            "properties": {
+              "by_year": {
+                "dynamic_key": true,
+                "dynamic_key_format_version": 1,
+                "dynamic_keys": [
+                  {
+                    "example_keys": [
+                      "2010"
+                    ],
+                    "key_pattern": "YYYY",
+                    "key_regex": "^(?:19|20)\\d{2}$",
+                    "observed_key_count": 5,
+                    "value_schema": {
+                      "missingOrNullPercentage": 78.57,
+                      "properties": {
+                        "editor_presence_state": {
+                          "type": "string"
+                        },
+                        "events": {
+                          "items": {
+                            "properties": {
+                              "count": {
+                                "type": "integer"
+                              },
+                              "history_type_id": {
+                                "type": "integer"
+                              },
+                              "latest_event_at": {
+                                "type": "string"
+                              }
+                            },
+                            "type": "object"
+                          },
+                          "type": "array"
+                        },
+                        "year": {
+                          "type": "string"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "variant_id": "v1"
+                  }
+                ],
+                "type": "object"
+              },
+              "state": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "taxonomy": {
+            "properties": {
+              "raw_tags": {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              "tags_by_name": {
+                "dynamic_key": true,
+                "dynamic_key_format_version": 1,
+                "dynamic_keys": [
+                  {
+                    "example_keys": [
+                      "ab-test"
+                    ],
+                    "key_pattern": "CATEGORY",
+                    "key_regex": "^.+$",
+                    "observed_key_count": 515,
+                    "value_schema": {
+                      "missingOrNullPercentage": 99.19,
+                      "properties": {
+                        "declared_count": {
+                          "type": "integer"
+                        },
+                        "tag_name": {
+                          "type": "string"
+                        },
+                        "threads": {
+                          "items": {
+                            "properties": {
+                              "accepted_answer_state": {
+                                "type": "string"
+                              },
+                              "question_id": {
+                                "type": "integer"
+                              },
+                              "status_bucket": {
+                                "type": "string"
+                              },
+                              "thread_id": {
+                                "type": "string"
+                              },
+                              "year": {
+                                "type": "string"
+                              }
+                            },
+                            "type": "object"
+                          },
+                          "type": "array"
+                        },
+                        "wiki_state": {
+                          "type": "string"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "variant_id": "v1"
+                  }
+                ],
+                "type": "object"
+              }
+            },
+            "type": "object"
+          },
+          "votes": {
+            "properties": {
+              "by_type": {
+                "dynamic_key": true,
+                "dynamic_key_format_version": 1,
+                "dynamic_keys": [
+                  {
+                    "example_keys": [
+                      "2"
+                    ],
+                    "key_pattern": "INTEGER",
+                    "key_regex": "^\\d+$",
+                    "observed_key_count": 5,
+                    "value_schema": {
+                      "missingOrNullPercentage": 96.88,
+                      "properties": {
+                        "bounty_total": {
+                          "type": "integer"
+                        },
+                        "count": {
+                          "type": "integer"
+                        },
+                        "evidence": {
+                          "$schemaRef": "sch_8f690e29ddde"
+                        },
+                        "first_vote_date": {
+                          "type": "string"
+                        },
+                        "known_voter_state": {
+                          "type": "string"
+                        },
+                        "last_vote_date": {
+                          "type": "string"
+                        },
+                        "vote_type_id": {
+                          "type": "integer"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "variant_id": "v1"
+                  }
+                ],
+                "type": "object"
+              },
+              "state": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          }
+        },
+        "total_documents": 42912
+      },
+      "tag_topic_ecosystems": {
+        "field_count": 5,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": false,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "type": "objectId"
+          },
+          "identity": {
+            "properties": {
+              "tag_id": {
+                "type": "integer"
+              },
+              "tag_name": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "threads_by_status_by_year": {
+            "properties": {
+              "accepted_closed": {
+                "dynamic_key": true,
+                "dynamic_key_format_version": 1,
+                "dynamic_keys": [
+                  {
+                    "example_keys": [
+                      "2010"
+                    ],
+                    "key_pattern": "YYYY",
+                    "key_regex": "^(?:19|20)\\d{2}$",
+                    "observed_key_count": 5,
+                    "value_schema": {
+                      "missingOrNullPercentage": 67.74,
+                      "properties": {
+                        "threads": {
+                          "$schemaRef": "sch_77dc08f5b0ec"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "variant_id": "v1"
+                  }
+                ],
+                "missingOrNullPercentage": 80.2,
+                "type": "object"
+              },
+              "accepted_open": {
+                "dynamic_key": true,
+                "dynamic_key_format_version": 1,
+                "dynamic_keys": [
+                  {
+                    "example_keys": [
+                      "2009"
+                    ],
+                    "key_pattern": "YYYY",
+                    "key_regex": "^(?:19|20)\\d{2}$",
+                    "observed_key_count": 6,
+                    "value_schema": {
+                      "missingOrNullPercentage": 43.85,
+                      "properties": {
+                        "threads": {
+                          "$schemaRef": "sch_77dc08f5b0ec"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "variant_id": "v1"
+                  }
+                ],
+                "missingOrNullPercentage": 9.8,
+                "type": "object"
+              },
+              "unanswered_closed": {
+                "dynamic_key": true,
+                "dynamic_key_format_version": 1,
+                "dynamic_keys": [
+                  {
+                    "example_keys": [
+                      "2010"
+                    ],
+                    "key_pattern": "YYYY",
+                    "key_regex": "^(?:19|20)\\d{2}$",
+                    "observed_key_count": 5,
+                    "value_schema": {
+                      "missingOrNullPercentage": 59.17,
+                      "properties": {
+                        "threads": {
+                          "$schemaRef": "sch_77dc08f5b0ec"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "variant_id": "v1"
+                  }
+                ],
+                "missingOrNullPercentage": 49.8,
+                "type": "object"
+              },
+              "unanswered_open": {
+                "dynamic_key": true,
+                "dynamic_key_format_version": 1,
+                "dynamic_keys": [
+                  {
+                    "example_keys": [
+                      "2010"
+                    ],
+                    "key_pattern": "YYYY",
+                    "key_regex": "^(?:19|20)\\d{2}$",
+                    "observed_key_count": 5,
+                    "value_schema": {
+                      "missingOrNullPercentage": 33.71,
+                      "properties": {
+                        "threads": {
+                          "$schemaRef": "sch_77dc08f5b0ec"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "variant_id": "v1"
+                  }
+                ],
+                "missingOrNullPercentage": 3.2,
+                "type": "object"
+              }
+            },
+            "type": "object"
+          },
+          "topic": {
+            "properties": {
+              "count_bucket": {
+                "type": "string"
+              },
+              "declared_count": {
+                "type": "integer"
+              },
+              "excerpt_state": {
+                "type": "string"
+              },
+              "wiki_state": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "wiki_posts": {
+            "properties": {
+              "excerpt": {
+                "properties": {
+                  "last_activity_at": {
+                    "missingOrNullPercentage": 42.2,
+                    "type": "string"
+                  },
+                  "post_id": {
+                    "missingOrNullPercentage": 42.2,
+                    "type": "integer"
+                  },
+                  "score": {
+                    "missingOrNullPercentage": 42.2,
+                    "type": "integer"
+                  },
+                  "state": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "wiki": {
+                "properties": {
+                  "last_activity_at": {
+                    "missingOrNullPercentage": 42.1,
+                    "type": "string"
+                  },
+                  "post_id": {
+                    "missingOrNullPercentage": 42.1,
+                    "type": "integer"
+                  },
+                  "score": {
+                    "missingOrNullPercentage": 42.1,
+                    "type": "integer"
+                  },
+                  "state": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          }
+        },
+        "total_documents": 1032
+      },
+      "user_reputation_profiles": {
+        "field_count": 6,
+        "has_array_of_objects": false,
+        "has_multi_array_paths": false,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "type": "objectId"
+          },
+          "activity": {
+            "properties": {
+              "by_year": {
+                "dynamic_key": true,
+                "dynamic_key_format_version": 1,
+                "dynamic_keys": [
+                  {
+                    "example_keys": [
+                      "2010"
+                    ],
+                    "key_pattern": "YYYY",
+                    "key_regex": "^(?:19|20)\\d{2}$",
+                    "observed_key_count": 5,
+                    "value_schema": {
+                      "missingOrNullPercentage": 84.77,
+                      "properties": {
+                        "answer": {
+                          "missingOrNullPercentage": 63.3,
+                          "properties": {
+                            "count": {
+                              "type": "integer"
+                            },
+                            "presence_state": {
+                              "type": "string"
+                            },
+                            "score_total": {
+                              "type": "integer"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "comment": {
+                          "missingOrNullPercentage": 35.83,
+                          "properties": {
+                            "count": {
+                              "type": "integer"
+                            },
+                            "presence_state": {
+                              "type": "string"
+                            },
+                            "score_total": {
+                              "type": "integer"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "other_post": {
+                          "missingOrNullPercentage": 90.1,
+                          "properties": {
+                            "count": {
+                              "type": "integer"
+                            },
+                            "presence_state": {
+                              "type": "string"
+                            },
+                            "score_total": {
+                              "type": "integer"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "question_accepted": {
+                          "missingOrNullPercentage": 64.41,
+                          "properties": {
+                            "count": {
+                              "type": "integer"
+                            },
+                            "presence_state": {
+                              "type": "string"
+                            },
+                            "score_total": {
+                              "type": "integer"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "question_closed": {
+                          "missingOrNullPercentage": 93.92,
+                          "properties": {
+                            "count": {
+                              "type": "integer"
+                            },
+                            "presence_state": {
+                              "type": "string"
+                            },
+                            "score_total": {
+                              "type": "integer"
+                            }
+                          },
+                          "schemaPresencePercentage": 80.0,
+                          "type": "object"
+                        },
+                        "question_open": {
+                          "missingOrNullPercentage": 45.46,
+                          "properties": {
+                            "count": {
+                              "type": "integer"
+                            },
+                            "presence_state": {
+                              "type": "string"
+                            },
+                            "score_total": {
+                              "type": "integer"
+                            }
+                          },
+                          "type": "object"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "variant_id": "v1"
+                  }
+                ],
+                "type": "object"
+              }
+            },
+            "type": "object"
+          },
+          "badge_ecosystem": {
+            "properties": {
+              "by_name": {
+                "dynamic_key": true,
+                "dynamic_key_format_version": 1,
+                "dynamic_keys": [
+                  {
+                    "example_keys": [
+                      "Altruist"
+                    ],
+                    "key_pattern": "CATEGORY",
+                    "key_regex": "^.+$",
+                    "observed_key_count": 75,
+                    "value_schema": {
+                      "missingOrNullPercentage": 96.9,
+                      "properties": {
+                        "badge_name": {
+                          "type": "string"
+                        },
+                        "count": {
+                          "type": "integer"
+                        },
+                        "first_awarded_at": {
+                          "type": "string"
+                        },
+                        "last_awarded_at": {
+                          "type": "string"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "variant_id": "v1"
+                  }
+                ],
+                "type": "object"
+              },
+              "state": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "identity": {
+            "properties": {
+              "account_id": {
+                "type": "integer"
+              },
+              "display_name": {
+                "type": "string"
+              },
+              "user_id": {
+                "type": "integer"
+              }
+            },
+            "type": "object"
+          },
+          "profile": {
+            "properties": {
+              "age": {
+                "missingOrNullPercentage": 77.9,
+                "type": "integer"
+              },
+              "age_state": {
+                "type": "string"
+              },
+              "created_at": {
+                "type": "string"
+              },
+              "last_access_at": {
+                "type": "string"
+              },
+              "location": {
+                "missingOrNullPercentage": 69.4,
+                "type": "string"
+              },
+              "location_state": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "reputation": {
+            "properties": {
+              "bucket": {
+                "type": "string"
+              },
+              "down_votes": {
+                "type": "integer"
+              },
+              "score": {
+                "type": "integer"
+              },
+              "up_votes": {
+                "type": "integer"
+              },
+              "views": {
+                "type": "integer"
+              }
+            },
+            "type": "object"
+          }
+        },
+        "total_documents": 40325
+      }
+    },
+    "database_name": "codebase_community",
+    "total_collections": 3
+  },
+  "definitions": {
+    "subtrees": {
+      "sch_8f690e29ddde": {
+        "properties": {
+          "source": {
+            "properties": {
+              "columns": {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              "table": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          }
+        },
+        "type": "object"
+      },
+      "sch_3ed85eda3ab5": {
+        "properties": {
+          "answer_count": {
+            "type": "integer"
+          },
+          "question_id": {
+            "type": "integer"
+          },
+          "score": {
+            "type": "integer"
+          },
+          "status_bucket": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "year": {
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "sch_77dc08f5b0ec": {
+        "items": {
+          "$schemaRef": "sch_3ed85eda3ab5"
+        },
+        "type": "array"
+      }
+    }
+  },
+  "omissions": {
+    "count": 0,
+    "by_collection": {}
+  },
+  "validation": {
+    "budget_met": true,
+    "output_estimated_tokens": 5176,
+    "token_budget": 12000
+  },
+  "metrics": {
+    "source_covering_compact_bytes": 20264,
+    "output_compact_bytes": 13615,
+    "source_covering_estimated_tokens": 6189,
+    "expanded_covering_estimated_tokens": 7086,
+    "root_estimated_tokens_after_projection": 5291,
+    "output_estimated_tokens": 5176,
+    "omitted_paths": 0,
+    "subtree_definitions": 3,
+    "dynamic_key_groups": 12,
+    "exact_key_groups": 0,
+    "schema_references": 6,
+    "component_references": 0,
+    "template_references": 0,
+    "schema_nodes": 225,
+    "explicit_properties": 183
+  }
+}

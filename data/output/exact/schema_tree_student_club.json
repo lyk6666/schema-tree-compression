@@ -1,0 +1,1822 @@
+{
+  "format": "schema-compression-profiles/exact",
+  "format_version": 1,
+  "profile": "exact",
+  "database_name": "student_club",
+  "source_canonical_sha256": "cc53ebfd867f7944e567fe31c3429151e855967e45513be67943e833e440a0b7",
+  "root": {
+    "collections": {
+      "club_event_plans_v2": {
+        "field_count": 8,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": true,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "_provenance": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "source_keys": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "event_id": {
+                    "$schemaRef": "sch_55bd470a62fe"
+                  }
+                },
+                "type": "object"
+              },
+              "source_tables": {
+                "items": {
+                  "type": "string"
+                },
+                "missingOrNullPercentage": 0.0,
+                "type": "array"
+              }
+            },
+            "type": "object"
+          },
+          "attendance": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "attendee_count": {
+                "$schemaRef": "sch_33cae01c0fe5"
+              },
+              "attendees": {
+                "items": {
+                  "properties": {
+                    "account": {
+                      "missingOrNullPercentage": 0.0,
+                      "type": "object",
+                      "template_ref": "tpl_fbaa7aa64524"
+                    },
+                    "attendance_context": {
+                      "missingOrNullPercentage": 0.0,
+                      "properties": {
+                        "role": {
+                          "$schemaRef": "sch_55bd470a62fe"
+                        },
+                        "role_presence_state": {
+                          "$schemaRef": "sch_55bd470a62fe"
+                        },
+                        "shirt_size": {
+                          "$schemaRef": "sch_55bd470a62fe"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "finance_by_category": {
+                      "missingOrNullPercentage": 0.0,
+                      "properties": {
+                        "Advertisement": {
+                          "missingOrNullPercentage": 91.43,
+                          "properties": {
+                            "expense_count": {
+                              "$schemaRef": "sch_33cae01c0fe5"
+                            },
+                            "expense_total": {
+                              "$schemaRef": "sch_390c5df8ba28"
+                            },
+                            "presence_state": {
+                              "$schemaRef": "sch_55bd470a62fe"
+                            }
+                          },
+                          "type": "object",
+                          "property_components": [
+                            "cmp_38d53b9725cf"
+                          ]
+                        },
+                        "Food": {
+                          "missingOrNullPercentage": 93.06,
+                          "properties": {
+                            "expense_count": {
+                              "$schemaRef": "sch_33cae01c0fe5"
+                            },
+                            "expense_total": {
+                              "$schemaRef": "sch_390c5df8ba28"
+                            },
+                            "presence_state": {
+                              "$schemaRef": "sch_55bd470a62fe"
+                            }
+                          },
+                          "type": "object",
+                          "property_components": [
+                            "cmp_38d53b9725cf"
+                          ]
+                        },
+                        "Speaker Gifts": {
+                          "missingOrNullPercentage": 95.08,
+                          "properties": {
+                            "expense_count": {
+                              "$schemaRef": "sch_33cae01c0fe5"
+                            },
+                            "expense_total": {
+                              "$schemaRef": "sch_390c5df8ba28"
+                            },
+                            "presence_state": {
+                              "$schemaRef": "sch_55bd470a62fe"
+                            }
+                          },
+                          "type": "object",
+                          "property_components": [
+                            "cmp_38d53b9725cf"
+                          ]
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "member_presence_state": {
+                      "$schemaRef": "sch_55bd470a62fe"
+                    }
+                  },
+                  "type": "object"
+                },
+                "missingOrNullPercentage": 0.0,
+                "type": "array"
+              },
+              "participation_by_role": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "Inactive": {
+                    "$schemaRef": "sch_9acdae8963ec"
+                  },
+                  "Member": {
+                    "$schemaRef": "sch_1a65ef9e4852"
+                  },
+                  "President": {
+                    "missingOrNullPercentage": 62.16,
+                    "properties": {
+                      "attendee_count": {
+                        "$schemaRef": "sch_33cae01c0fe5"
+                      },
+                      "members": {
+                        "$schemaRef": "sch_7ddc6a2ab619"
+                      },
+                      "presence_state": {
+                        "$schemaRef": "sch_55bd470a62fe"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "Secretary": {
+                    "$schemaRef": "sch_9acdae8963ec"
+                  },
+                  "Treasurer": {
+                    "$schemaRef": "sch_1a65ef9e4852"
+                  },
+                  "Vice President": {
+                    "missingOrNullPercentage": 54.29,
+                    "properties": {
+                      "attendee_count": {
+                        "$schemaRef": "sch_33cae01c0fe5"
+                      },
+                      "members": {
+                        "$schemaRef": "sch_7ddc6a2ab619"
+                      },
+                      "presence_state": {
+                        "$schemaRef": "sch_55bd470a62fe"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              },
+              "presence_state": {
+                "$schemaRef": "sch_55bd470a62fe"
+              }
+            },
+            "type": "object"
+          },
+          "budget_by_category": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "Advertisement": {
+                "missingOrNullPercentage": 61.54,
+                "type": "object",
+                "template_ref": "tpl_4ea27e03d95e",
+                "template_overrides": {
+                  "status_by_state": {
+                    "missingOrNullPercentage": 0.0,
+                    "properties": {
+                      "Closed": {
+                        "missingOrNullPercentage": 53.85,
+                        "properties": {
+                          "budget_count": {
+                            "missingOrNullPercentage": 0.0,
+                            "type": "integer"
+                          },
+                          "presence_state": {
+                            "missingOrNullPercentage": 0.0,
+                            "type": "string"
+                          },
+                          "remaining_total": {
+                            "missingOrNullPercentage": 0.0,
+                            "type": "number"
+                          }
+                        },
+                        "type": "object"
+                      },
+                      "Open": {
+                        "missingOrNullPercentage": 46.67,
+                        "properties": {
+                          "budget_count": {
+                            "missingOrNullPercentage": 0.0,
+                            "type": "integer"
+                          },
+                          "presence_state": {
+                            "missingOrNullPercentage": 0.0,
+                            "type": "string"
+                          },
+                          "remaining_total": {
+                            "missingOrNullPercentage": 0.0,
+                            "type": "number"
+                          }
+                        },
+                        "type": "object"
+                      },
+                      "Planning": {
+                        "missingOrNullPercentage": 66.67,
+                        "properties": {
+                          "budget_count": {
+                            "missingOrNullPercentage": 0.0,
+                            "type": "integer"
+                          },
+                          "presence_state": {
+                            "missingOrNullPercentage": 0.0,
+                            "type": "string"
+                          },
+                          "remaining_total": {
+                            "missingOrNullPercentage": 0.0,
+                            "type": "number"
+                          }
+                        },
+                        "type": "object"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "budgets": {
+                    "items": {
+                      "properties": {
+                        "amounts": {
+                          "missingOrNullPercentage": 0.0,
+                          "properties": {
+                            "allocated": {
+                              "missingOrNullPercentage": 0.0,
+                              "type": "integer"
+                            },
+                            "overspent": {
+                              "missingOrNullPercentage": 0.0,
+                              "type": "boolean"
+                            },
+                            "remaining": {
+                              "missingOrNullPercentage": 0.0,
+                              "type": "number"
+                            },
+                            "spent": {
+                              "missingOrNullPercentage": 0.0,
+                              "type": "number"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "budget_id": {
+                          "missingOrNullPercentage": 0.0,
+                          "type": "string"
+                        },
+                        "category": {
+                          "missingOrNullPercentage": 0.0,
+                          "type": "string"
+                        },
+                        "expense_events": {
+                          "items": {
+                            "properties": {
+                              "approval": {
+                                "missingOrNullPercentage": 0.0,
+                                "properties": {
+                                  "is_approved": {
+                                    "missingOrNullPercentage": 0.0,
+                                    "type": "boolean"
+                                  },
+                                  "presence_state": {
+                                    "missingOrNullPercentage": 0.0,
+                                    "type": "string"
+                                  },
+                                  "value": {
+                                    "missingOrNullPercentage": 14.29,
+                                    "type": "string"
+                                  }
+                                },
+                                "type": "object"
+                              },
+                              "cost": {
+                                "missingOrNullPercentage": 0.0,
+                                "type": "number"
+                              },
+                              "description": {
+                                "missingOrNullPercentage": 0.0,
+                                "type": "string"
+                              },
+                              "expense_date": {
+                                "missingOrNullPercentage": 0.0,
+                                "type": "string"
+                              },
+                              "expense_id": {
+                                "missingOrNullPercentage": 0.0,
+                                "type": "string"
+                              },
+                              "paid_by": {
+                                "missingOrNullPercentage": 0.0,
+                                "properties": {
+                                  "member_id": {
+                                    "missingOrNullPercentage": 0.0,
+                                    "type": "string"
+                                  },
+                                  "member_presence_state": {
+                                    "missingOrNullPercentage": 0.0,
+                                    "type": "string"
+                                  },
+                                  "name": {
+                                    "missingOrNullPercentage": 0.0,
+                                    "type": "string"
+                                  }
+                                },
+                                "type": "object"
+                              }
+                            },
+                            "type": "object"
+                          },
+                          "missingOrNullPercentage": 0.0,
+                          "type": "array"
+                        },
+                        "schema_state": {
+                          "missingOrNullPercentage": 0.0,
+                          "properties": {
+                            "category": {
+                              "missingOrNullPercentage": 0.0,
+                              "type": "string"
+                            },
+                            "expenses": {
+                              "missingOrNullPercentage": 0.0,
+                              "type": "string"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "status": {
+                          "missingOrNullPercentage": 0.0,
+                          "type": "string"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "missingOrNullPercentage": 0.0,
+                    "type": "array"
+                  }
+                }
+              },
+              "Club T-Shirts": {
+                "missingOrNullPercentage": 90.91,
+                "type": "object",
+                "template_ref": "tpl_4ea27e03d95e",
+                "template_overrides": {
+                  "status_by_state": {
+                    "missingOrNullPercentage": 0.0,
+                    "properties": {
+                      "Closed": {
+                        "missingOrNullPercentage": 0.0,
+                        "properties": {
+                          "budget_count": {
+                            "missingOrNullPercentage": 0.0,
+                            "type": "integer"
+                          },
+                          "presence_state": {
+                            "missingOrNullPercentage": 0.0,
+                            "type": "string"
+                          },
+                          "remaining_total": {
+                            "missingOrNullPercentage": 0.0,
+                            "type": "number"
+                          }
+                        },
+                        "type": "object"
+                      }
+                    },
+                    "type": "object"
+                  }
+                }
+              },
+              "Food": {
+                "missingOrNullPercentage": 47.62,
+                "type": "object",
+                "template_ref": "tpl_4ea27e03d95e",
+                "template_overrides": {
+                  "status_by_state": {
+                    "missingOrNullPercentage": 0.0,
+                    "properties": {
+                      "Closed": {
+                        "missingOrNullPercentage": 52.63,
+                        "properties": {
+                          "budget_count": {
+                            "missingOrNullPercentage": 0.0,
+                            "type": "integer"
+                          },
+                          "presence_state": {
+                            "missingOrNullPercentage": 0.0,
+                            "type": "string"
+                          },
+                          "remaining_total": {
+                            "missingOrNullPercentage": 0.0,
+                            "type": "number"
+                          }
+                        },
+                        "type": "object"
+                      },
+                      "Open": {
+                        "missingOrNullPercentage": 57.14,
+                        "properties": {
+                          "budget_count": {
+                            "missingOrNullPercentage": 0.0,
+                            "type": "integer"
+                          },
+                          "presence_state": {
+                            "missingOrNullPercentage": 0.0,
+                            "type": "string"
+                          },
+                          "remaining_total": {
+                            "missingOrNullPercentage": 0.0,
+                            "type": "number"
+                          }
+                        },
+                        "type": "object"
+                      },
+                      "Planning": {
+                        "missingOrNullPercentage": 81.82,
+                        "properties": {
+                          "budget_count": {
+                            "missingOrNullPercentage": 0.0,
+                            "type": "integer"
+                          },
+                          "presence_state": {
+                            "missingOrNullPercentage": 0.0,
+                            "type": "string"
+                          },
+                          "remaining_total": {
+                            "missingOrNullPercentage": 0.0,
+                            "type": "number"
+                          }
+                        },
+                        "type": "object"
+                      }
+                    },
+                    "type": "object"
+                  }
+                }
+              },
+              "Parking": {
+                "missingOrNullPercentage": 78.12,
+                "type": "object",
+                "template_ref": "tpl_4ea27e03d95e"
+              },
+              "Speaker Gifts": {
+                "missingOrNullPercentage": 78.12,
+                "type": "object",
+                "template_ref": "tpl_4ea27e03d95e"
+              }
+            },
+            "type": "object"
+          },
+          "event": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "event_id": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "name": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "notes": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "presence_state": {
+                    "$schemaRef": "sch_55bd470a62fe"
+                  },
+                  "value": {
+                    "missingOrNullPercentage": 52.38,
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "schedule": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "date_presence_state": {
+                    "$schemaRef": "sch_55bd470a62fe"
+                  },
+                  "starts_at": {
+                    "$schemaRef": "sch_55bd470a62fe"
+                  }
+                },
+                "type": "object"
+              },
+              "status": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "type": {
+                "$schemaRef": "sch_55bd470a62fe"
+              }
+            },
+            "type": "object"
+          },
+          "finance_rollup": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "allocated_total": {
+                "$schemaRef": "sch_390c5df8ba28"
+              },
+              "category_count": {
+                "$schemaRef": "sch_33cae01c0fe5"
+              },
+              "remaining_total": {
+                "$schemaRef": "sch_390c5df8ba28"
+              },
+              "spent_total": {
+                "$schemaRef": "sch_390c5df8ba28"
+              }
+            },
+            "type": "object"
+          },
+          "schema_state": {
+            "missingOrNullPercentage": 0.0,
+            "type": "object",
+            "exact_key_groups": [
+              {
+                "key_pattern": "EXACT_KEYSET",
+                "key_encoding": {
+                  "kind": "list",
+                  "values": [
+                    "attendance",
+                    "budgets",
+                    "external_rsvp_feed",
+                    "location",
+                    "notes"
+                  ]
+                },
+                "key_count": 5,
+                "value_schema": {
+                  "$schemaRef": "sch_55bd470a62fe"
+                }
+              }
+            ],
+            "exact_key_group_format": 1
+          },
+          "venue": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "location": {
+                "missingOrNullPercentage": 14.29,
+                "type": "string"
+              },
+              "presence_state": {
+                "$schemaRef": "sch_55bd470a62fe"
+              }
+            },
+            "type": "object"
+          }
+        },
+        "total_documents": 42
+      },
+      "club_member_accounts_v2": {
+        "field_count": 6,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": false,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "_provenance": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "source_keys": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "member_id": {
+                    "$schemaRef": "sch_55bd470a62fe"
+                  }
+                },
+                "type": "object"
+              },
+              "source_tables": {
+                "items": {
+                  "type": "string"
+                },
+                "missingOrNullPercentage": 0.0,
+                "type": "array"
+              }
+            },
+            "type": "object"
+          },
+          "account": {
+            "missingOrNullPercentage": 0.0,
+            "type": "object",
+            "template_ref": "tpl_fbaa7aa64524",
+            "template_overrides": {
+              "academic_profile": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "major": {
+                    "missingOrNullPercentage": 3.03,
+                    "properties": {
+                      "college": {
+                        "missingOrNullPercentage": 0.0,
+                        "type": "string"
+                      },
+                      "department": {
+                        "missingOrNullPercentage": 0.0,
+                        "type": "string"
+                      },
+                      "name": {
+                        "missingOrNullPercentage": 0.0,
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "major_id": {
+                    "missingOrNullPercentage": 3.03,
+                    "type": "string"
+                  },
+                  "presence_state": {
+                    "missingOrNullPercentage": 0.0,
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              }
+            }
+          },
+          "finance": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "expense_by_category": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "Advertisement": {
+                    "missingOrNullPercentage": 91.3,
+                    "properties": {
+                      "expense_count": {
+                        "$schemaRef": "sch_33cae01c0fe5"
+                      },
+                      "presence_state": {
+                        "$schemaRef": "sch_55bd470a62fe"
+                      }
+                    },
+                    "type": "object",
+                    "property_components": [
+                      "cmp_79b5a02e083d"
+                    ]
+                  },
+                  "Club T-Shirts": {
+                    "$schemaRef": "sch_a510a9e27a92"
+                  },
+                  "Food": {
+                    "missingOrNullPercentage": 86.96,
+                    "properties": {
+                      "expense_count": {
+                        "$schemaRef": "sch_33cae01c0fe5"
+                      },
+                      "presence_state": {
+                        "$schemaRef": "sch_55bd470a62fe"
+                      }
+                    },
+                    "type": "object",
+                    "property_components": [
+                      "cmp_79b5a02e083d"
+                    ]
+                  },
+                  "Parking": {
+                    "$schemaRef": "sch_a510a9e27a92"
+                  },
+                  "Speaker Gifts": {
+                    "missingOrNullPercentage": 93.33,
+                    "properties": {
+                      "expense_count": {
+                        "$schemaRef": "sch_33cae01c0fe5"
+                      },
+                      "presence_state": {
+                        "$schemaRef": "sch_55bd470a62fe"
+                      }
+                    },
+                    "type": "object",
+                    "property_components": [
+                      "cmp_79b5a02e083d"
+                    ]
+                  }
+                },
+                "type": "object"
+              },
+              "income_by_source": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "Dues": {
+                    "missingOrNullPercentage": 6.06,
+                    "properties": {
+                      "amount_total": {
+                        "$schemaRef": "sch_390c5df8ba28"
+                      },
+                      "income_count": {
+                        "$schemaRef": "sch_33cae01c0fe5"
+                      },
+                      "payments": {
+                        "items": {
+                          "properties": {
+                            "amount": {
+                              "$schemaRef": "sch_33cae01c0fe5"
+                            },
+                            "date_received": {
+                              "$schemaRef": "sch_55bd470a62fe"
+                            },
+                            "income_id": {
+                              "$schemaRef": "sch_55bd470a62fe"
+                            },
+                            "notes": {
+                              "missingOrNullPercentage": 0.0,
+                              "properties": {
+                                "presence_state": {
+                                  "$schemaRef": "sch_55bd470a62fe"
+                                },
+                                "value": {
+                                  "missingOrNullPercentage": 100.0,
+                                  "type": null
+                                }
+                              },
+                              "type": "object"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "missingOrNullPercentage": 0.0,
+                        "type": "array"
+                      },
+                      "presence_state": {
+                        "$schemaRef": "sch_55bd470a62fe"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              },
+              "summary": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "expense_total": {
+                    "$schemaRef": "sch_390c5df8ba28"
+                  },
+                  "income_total": {
+                    "$schemaRef": "sch_390c5df8ba28"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          },
+          "participation": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "attendance_presence_state": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "event_count": {
+                "$schemaRef": "sch_33cae01c0fe5"
+              },
+              "events": {
+                "items": {
+                  "properties": {
+                    "budget_by_category": {
+                      "missingOrNullPercentage": 0.0,
+                      "properties": {
+                        "Advertisement": {
+                          "missingOrNullPercentage": 53.42,
+                          "type": "object",
+                          "template_ref": "tpl_e3b78b9ea595",
+                          "template_overrides": {
+                            "status_by_state": {
+                              "missingOrNullPercentage": 0.0,
+                              "properties": {
+                                "Closed": {
+                                  "missingOrNullPercentage": 1.47,
+                                  "properties": {
+                                    "budget_count": {
+                                      "missingOrNullPercentage": 0.0,
+                                      "type": "integer"
+                                    },
+                                    "presence_state": {
+                                      "missingOrNullPercentage": 0.0,
+                                      "type": "string"
+                                    },
+                                    "remaining_total": {
+                                      "missingOrNullPercentage": 0.0,
+                                      "type": "number"
+                                    }
+                                  },
+                                  "type": "object"
+                                },
+                                "Open": {
+                                  "missingOrNullPercentage": 95.24,
+                                  "properties": {
+                                    "budget_count": {
+                                      "missingOrNullPercentage": 0.0,
+                                      "type": "integer"
+                                    },
+                                    "presence_state": {
+                                      "missingOrNullPercentage": 0.0,
+                                      "type": "string"
+                                    },
+                                    "remaining_total": {
+                                      "missingOrNullPercentage": 0.0,
+                                      "type": "number"
+                                    }
+                                  },
+                                  "type": "object"
+                                }
+                              },
+                              "type": "object"
+                            }
+                          }
+                        },
+                        "Club T-Shirts": {
+                          "missingOrNullPercentage": 86.71,
+                          "type": "object",
+                          "template_ref": "tpl_e3b78b9ea595"
+                        },
+                        "Food": {
+                          "missingOrNullPercentage": 52.74,
+                          "type": "object",
+                          "template_ref": "tpl_e3b78b9ea595",
+                          "template_overrides": {
+                            "status_by_state": {
+                              "missingOrNullPercentage": 0.0,
+                              "properties": {
+                                "Closed": {
+                                  "missingOrNullPercentage": 2.9,
+                                  "properties": {
+                                    "budget_count": {
+                                      "missingOrNullPercentage": 0.0,
+                                      "type": "integer"
+                                    },
+                                    "presence_state": {
+                                      "missingOrNullPercentage": 0.0,
+                                      "type": "string"
+                                    },
+                                    "remaining_total": {
+                                      "missingOrNullPercentage": 0.0,
+                                      "type": "number"
+                                    }
+                                  },
+                                  "type": "object"
+                                },
+                                "Open": {
+                                  "missingOrNullPercentage": 95.24,
+                                  "properties": {
+                                    "budget_count": {
+                                      "missingOrNullPercentage": 0.0,
+                                      "type": "integer"
+                                    },
+                                    "presence_state": {
+                                      "missingOrNullPercentage": 0.0,
+                                      "type": "string"
+                                    },
+                                    "remaining_total": {
+                                      "missingOrNullPercentage": 0.0,
+                                      "type": "number"
+                                    }
+                                  },
+                                  "type": "object"
+                                },
+                                "Planning": {
+                                  "missingOrNullPercentage": 96.88,
+                                  "properties": {
+                                    "budget_count": {
+                                      "missingOrNullPercentage": 0.0,
+                                      "type": "integer"
+                                    },
+                                    "presence_state": {
+                                      "missingOrNullPercentage": 0.0,
+                                      "type": "string"
+                                    },
+                                    "remaining_total": {
+                                      "missingOrNullPercentage": 0.0,
+                                      "type": "number"
+                                    }
+                                  },
+                                  "type": "object"
+                                }
+                              },
+                              "type": "object"
+                            }
+                          }
+                        },
+                        "Parking": {
+                          "missingOrNullPercentage": 60.27,
+                          "type": "object",
+                          "template_ref": "tpl_e3b78b9ea595"
+                        },
+                        "Speaker Gifts": {
+                          "missingOrNullPercentage": 60.27,
+                          "type": "object",
+                          "template_ref": "tpl_e3b78b9ea595"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "event": {
+                      "missingOrNullPercentage": 0.0,
+                      "properties": {
+                        "date": {
+                          "$schemaRef": "sch_55bd470a62fe"
+                        },
+                        "location": {
+                          "missingOrNullPercentage": 0.0,
+                          "properties": {
+                            "presence_state": {
+                              "$schemaRef": "sch_55bd470a62fe"
+                            },
+                            "value": {
+                              "missingOrNullPercentage": 0.68,
+                              "type": "string"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "name": {
+                          "$schemaRef": "sch_55bd470a62fe"
+                        },
+                        "status": {
+                          "$schemaRef": "sch_55bd470a62fe"
+                        },
+                        "type": {
+                          "$schemaRef": "sch_55bd470a62fe"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "event_id": {
+                      "$schemaRef": "sch_55bd470a62fe"
+                    },
+                    "event_presence_state": {
+                      "$schemaRef": "sch_55bd470a62fe"
+                    }
+                  },
+                  "type": "object"
+                },
+                "missingOrNullPercentage": 0.0,
+                "type": "array"
+              }
+            },
+            "type": "object"
+          },
+          "schema_state": {
+            "missingOrNullPercentage": 0.0,
+            "type": "object",
+            "exact_key_groups": [
+              {
+                "key_pattern": "EXACT_KEYSET",
+                "key_encoding": {
+                  "kind": "list",
+                  "values": [
+                    "advisor_account",
+                    "expenses",
+                    "income",
+                    "major",
+                    "zip_code"
+                  ]
+                },
+                "key_count": 5,
+                "value_schema": {
+                  "$schemaRef": "sch_55bd470a62fe"
+                }
+              }
+            ],
+            "exact_key_group_format": 1
+          }
+        },
+        "total_documents": 33
+      }
+    },
+    "database_name": "student_club",
+    "total_collections": 2
+  },
+  "definitions": {
+    "subtrees": {
+      "sch_55bd470a62fe": {
+        "missingOrNullPercentage": 0.0,
+        "type": "string"
+      },
+      "sch_33cae01c0fe5": {
+        "missingOrNullPercentage": 0.0,
+        "type": "integer"
+      },
+      "sch_390c5df8ba28": {
+        "missingOrNullPercentage": 0.0,
+        "type": "number"
+      },
+      "sch_bab3808c62e6": {
+        "properties": {
+          "member_id": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "name": {
+            "$schemaRef": "sch_55bd470a62fe"
+          }
+        },
+        "type": "object"
+      },
+      "sch_7ddc6a2ab619": {
+        "items": {
+          "$schemaRef": "sch_bab3808c62e6"
+        },
+        "missingOrNullPercentage": 0.0,
+        "type": "array"
+      },
+      "sch_9acdae8963ec": {
+        "missingOrNullPercentage": 67.57,
+        "properties": {
+          "attendee_count": {
+            "$schemaRef": "sch_33cae01c0fe5"
+          },
+          "members": {
+            "$schemaRef": "sch_7ddc6a2ab619"
+          },
+          "presence_state": {
+            "$schemaRef": "sch_55bd470a62fe"
+          }
+        },
+        "type": "object"
+      },
+      "sch_1a65ef9e4852": {
+        "missingOrNullPercentage": 56.76,
+        "properties": {
+          "attendee_count": {
+            "$schemaRef": "sch_33cae01c0fe5"
+          },
+          "members": {
+            "$schemaRef": "sch_7ddc6a2ab619"
+          },
+          "presence_state": {
+            "$schemaRef": "sch_55bd470a62fe"
+          }
+        },
+        "type": "object"
+      },
+      "sch_a510a9e27a92": {
+        "missingOrNullPercentage": 91.67,
+        "properties": {
+          "expense_count": {
+            "$schemaRef": "sch_33cae01c0fe5"
+          },
+          "presence_state": {
+            "$schemaRef": "sch_55bd470a62fe"
+          }
+        },
+        "type": "object",
+        "property_components": [
+          "cmp_79b5a02e083d"
+        ]
+      }
+    },
+    "templates": {
+      "tpl_4ea27e03d95e": {
+        "properties": {
+          "amount_total": {
+            "missingOrNullPercentage": 0.0,
+            "type": "number"
+          },
+          "budget_count": {
+            "missingOrNullPercentage": 0.0,
+            "type": "integer"
+          },
+          "budgets": {
+            "items": {
+              "properties": {
+                "amounts": {
+                  "missingOrNullPercentage": 0.0,
+                  "properties": {
+                    "allocated": {
+                      "missingOrNullPercentage": 0.0,
+                      "type": "integer"
+                    },
+                    "overspent": {
+                      "missingOrNullPercentage": 0.0,
+                      "type": "boolean"
+                    },
+                    "remaining": {
+                      "missingOrNullPercentage": 0.0,
+                      "type": "number"
+                    },
+                    "spent": {
+                      "missingOrNullPercentage": 0.0,
+                      "type": "number"
+                    }
+                  },
+                  "type": "object"
+                },
+                "budget_id": {
+                  "missingOrNullPercentage": 0.0,
+                  "type": "string"
+                },
+                "category": {
+                  "missingOrNullPercentage": 0.0,
+                  "type": "string"
+                },
+                "expense_events": {
+                  "items": {
+                    "properties": {
+                      "approval": {
+                        "missingOrNullPercentage": 0.0,
+                        "properties": {
+                          "is_approved": {
+                            "missingOrNullPercentage": 0.0,
+                            "type": "boolean"
+                          },
+                          "presence_state": {
+                            "missingOrNullPercentage": 0.0,
+                            "type": "string"
+                          },
+                          "value": {
+                            "missingOrNullPercentage": 0.0,
+                            "type": "string"
+                          }
+                        },
+                        "type": "object"
+                      },
+                      "cost": {
+                        "missingOrNullPercentage": 0.0,
+                        "type": "number"
+                      },
+                      "description": {
+                        "missingOrNullPercentage": 0.0,
+                        "type": "string"
+                      },
+                      "expense_date": {
+                        "missingOrNullPercentage": 0.0,
+                        "type": "string"
+                      },
+                      "expense_id": {
+                        "missingOrNullPercentage": 0.0,
+                        "type": "string"
+                      },
+                      "paid_by": {
+                        "missingOrNullPercentage": 0.0,
+                        "properties": {
+                          "member_id": {
+                            "missingOrNullPercentage": 0.0,
+                            "type": "string"
+                          },
+                          "member_presence_state": {
+                            "missingOrNullPercentage": 0.0,
+                            "type": "string"
+                          },
+                          "name": {
+                            "missingOrNullPercentage": 0.0,
+                            "type": "string"
+                          }
+                        },
+                        "type": "object"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "missingOrNullPercentage": 0.0,
+                  "type": "array"
+                },
+                "schema_state": {
+                  "missingOrNullPercentage": 0.0,
+                  "properties": {
+                    "category": {
+                      "missingOrNullPercentage": 0.0,
+                      "type": "string"
+                    },
+                    "expenses": {
+                      "missingOrNullPercentage": 0.0,
+                      "type": "string"
+                    }
+                  },
+                  "type": "object"
+                },
+                "status": {
+                  "missingOrNullPercentage": 0.0,
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "missingOrNullPercentage": 0.0,
+            "type": "array"
+          },
+          "expense_chain": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "approved_cost_total": {
+                "missingOrNullPercentage": 0.0,
+                "type": "number"
+              },
+              "expense_count": {
+                "missingOrNullPercentage": 0.0,
+                "type": "integer"
+              },
+              "presence_state": {
+                "missingOrNullPercentage": 0.0,
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "presence_state": {
+            "missingOrNullPercentage": 0.0,
+            "type": "string"
+          },
+          "remaining_total": {
+            "missingOrNullPercentage": 0.0,
+            "type": "number"
+          },
+          "spent_total": {
+            "missingOrNullPercentage": 0.0,
+            "type": "number"
+          },
+          "status_by_state": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "Closed": {
+                "missingOrNullPercentage": 57.14,
+                "properties": {
+                  "budget_count": {
+                    "missingOrNullPercentage": 0.0,
+                    "type": "integer"
+                  },
+                  "presence_state": {
+                    "missingOrNullPercentage": 0.0,
+                    "type": "string"
+                  },
+                  "remaining_total": {
+                    "missingOrNullPercentage": 0.0,
+                    "type": "number"
+                  }
+                },
+                "type": "object"
+              },
+              "Open": {
+                "missingOrNullPercentage": 40.0,
+                "properties": {
+                  "budget_count": {
+                    "missingOrNullPercentage": 0.0,
+                    "type": "integer"
+                  },
+                  "presence_state": {
+                    "missingOrNullPercentage": 0.0,
+                    "type": "string"
+                  },
+                  "remaining_total": {
+                    "missingOrNullPercentage": 0.0,
+                    "type": "number"
+                  }
+                },
+                "type": "object"
+              },
+              "Planning": {
+                "missingOrNullPercentage": 50.0,
+                "properties": {
+                  "budget_count": {
+                    "missingOrNullPercentage": 0.0,
+                    "type": "integer"
+                  },
+                  "presence_state": {
+                    "missingOrNullPercentage": 0.0,
+                    "type": "string"
+                  },
+                  "remaining_total": {
+                    "missingOrNullPercentage": 0.0,
+                    "type": "number"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          }
+        }
+      },
+      "tpl_699c15ba6565": {
+        "properties": {
+          "amounts": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "allocated": {
+                "missingOrNullPercentage": 0.0,
+                "type": "integer"
+              },
+              "overspent": {
+                "missingOrNullPercentage": 0.0,
+                "type": "boolean"
+              },
+              "remaining": {
+                "missingOrNullPercentage": 0.0,
+                "type": "number"
+              },
+              "spent": {
+                "missingOrNullPercentage": 0.0,
+                "type": "number"
+              }
+            },
+            "type": "object"
+          },
+          "budget_id": {
+            "missingOrNullPercentage": 0.0,
+            "type": "string"
+          },
+          "category": {
+            "missingOrNullPercentage": 0.0,
+            "type": "string"
+          },
+          "expense_events": {
+            "items": {
+              "properties": {
+                "approval": {
+                  "missingOrNullPercentage": 0.0,
+                  "properties": {
+                    "is_approved": {
+                      "missingOrNullPercentage": 0.0,
+                      "type": "boolean"
+                    },
+                    "presence_state": {
+                      "missingOrNullPercentage": 0.0,
+                      "type": "string"
+                    },
+                    "value": {
+                      "missingOrNullPercentage": 0.0,
+                      "type": "string"
+                    }
+                  },
+                  "type": "object"
+                },
+                "cost": {
+                  "missingOrNullPercentage": 0.0,
+                  "type": "number"
+                },
+                "description": {
+                  "missingOrNullPercentage": 0.0,
+                  "type": "string"
+                },
+                "expense_date": {
+                  "missingOrNullPercentage": 0.0,
+                  "type": "string"
+                },
+                "expense_id": {
+                  "missingOrNullPercentage": 0.0,
+                  "type": "string"
+                },
+                "paid_by": {
+                  "missingOrNullPercentage": 0.0,
+                  "properties": {
+                    "member_id": {
+                      "missingOrNullPercentage": 0.0,
+                      "type": "string"
+                    },
+                    "member_presence_state": {
+                      "missingOrNullPercentage": 0.0,
+                      "type": "string"
+                    },
+                    "name": {
+                      "missingOrNullPercentage": 0.0,
+                      "type": "string"
+                    }
+                  },
+                  "type": "object"
+                }
+              },
+              "type": "object"
+            },
+            "missingOrNullPercentage": 0.0,
+            "type": "array"
+          },
+          "schema_state": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "category": {
+                "missingOrNullPercentage": 0.0,
+                "type": "string"
+              },
+              "expenses": {
+                "missingOrNullPercentage": 0.0,
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "status": {
+            "missingOrNullPercentage": 0.0,
+            "type": "string"
+          }
+        }
+      },
+      "tpl_610f34ff04b5": {
+        "properties": {
+          "approval": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "is_approved": {
+                "missingOrNullPercentage": 0.0,
+                "type": "boolean"
+              },
+              "presence_state": {
+                "missingOrNullPercentage": 0.0,
+                "type": "string"
+              },
+              "value": {
+                "missingOrNullPercentage": 0.0,
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "cost": {
+            "missingOrNullPercentage": 0.0,
+            "type": "number"
+          },
+          "description": {
+            "missingOrNullPercentage": 0.0,
+            "type": "string"
+          },
+          "expense_date": {
+            "missingOrNullPercentage": 0.0,
+            "type": "string"
+          },
+          "expense_id": {
+            "missingOrNullPercentage": 0.0,
+            "type": "string"
+          },
+          "paid_by": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "member_id": {
+                "missingOrNullPercentage": 0.0,
+                "type": "string"
+              },
+              "member_presence_state": {
+                "missingOrNullPercentage": 0.0,
+                "type": "string"
+              },
+              "name": {
+                "missingOrNullPercentage": 0.0,
+                "type": "string"
+              }
+            },
+            "type": "object"
+          }
+        }
+      },
+      "tpl_fbaa7aa64524": {
+        "properties": {
+          "academic_profile": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "major": {
+                "missingOrNullPercentage": 2.38,
+                "properties": {
+                  "college": {
+                    "missingOrNullPercentage": 0.0,
+                    "type": "string"
+                  },
+                  "department": {
+                    "missingOrNullPercentage": 0.0,
+                    "type": "string"
+                  },
+                  "name": {
+                    "missingOrNullPercentage": 0.0,
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "major_id": {
+                "missingOrNullPercentage": 2.38,
+                "type": "string"
+              },
+              "presence_state": {
+                "missingOrNullPercentage": 0.0,
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "address_profile": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "presence_state": {
+                "missingOrNullPercentage": 0.0,
+                "type": "string"
+              },
+              "zip": {
+                "missingOrNullPercentage": 0.0,
+                "type": "integer"
+              },
+              "zip_code": {
+                "missingOrNullPercentage": 0.0,
+                "type": "object",
+                "exact_key_groups": [
+                  {
+                    "key_pattern": "EXACT_KEYSET",
+                    "key_encoding": {
+                      "kind": "list",
+                      "values": [
+                        "city",
+                        "county",
+                        "short_state",
+                        "state",
+                        "zip_type"
+                      ]
+                    },
+                    "key_count": 5,
+                    "value_schema": {
+                      "missingOrNullPercentage": 0.0,
+                      "type": "string"
+                    }
+                  }
+                ],
+                "exact_key_group_format": 1
+              }
+            },
+            "type": "object"
+          },
+          "club_role": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "is_officer": {
+                "missingOrNullPercentage": 0.0,
+                "type": "boolean"
+              },
+              "position": {
+                "missingOrNullPercentage": 0.0,
+                "type": "string"
+              },
+              "presence_state": {
+                "missingOrNullPercentage": 0.0,
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "member_id": {
+            "missingOrNullPercentage": 0.0,
+            "type": "string"
+          },
+          "profile": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "phone": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "presence_state": {
+                    "missingOrNullPercentage": 0.0,
+                    "type": "string"
+                  },
+                  "value": {
+                    "missingOrNullPercentage": 0.0,
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object",
+            "exact_key_groups": [
+              {
+                "key_pattern": "EXACT_KEYSET",
+                "key_encoding": {
+                  "kind": "list",
+                  "values": [
+                    "display_name",
+                    "email",
+                    "first_name",
+                    "last_name",
+                    "shirt_size"
+                  ]
+                },
+                "key_count": 5,
+                "value_schema": {
+                  "missingOrNullPercentage": 0.0,
+                  "type": "string"
+                }
+              }
+            ],
+            "exact_key_group_format": 1
+          }
+        }
+      },
+      "tpl_17473f5352b5": {
+        "properties": {
+          "approval_state": {
+            "missingOrNullPercentage": 0.0,
+            "type": "string"
+          },
+          "cost": {
+            "missingOrNullPercentage": 0.0,
+            "type": "number"
+          },
+          "description": {
+            "missingOrNullPercentage": 0.0,
+            "type": "string"
+          },
+          "expense_id": {
+            "missingOrNullPercentage": 0.0,
+            "type": "string"
+          }
+        }
+      },
+      "tpl_e3b78b9ea595": {
+        "properties": {
+          "allocated_total": {
+            "missingOrNullPercentage": 0.0,
+            "type": "number"
+          },
+          "budget_count": {
+            "missingOrNullPercentage": 0.0,
+            "type": "integer"
+          },
+          "status_by_state": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "Closed": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "budget_count": {
+                    "missingOrNullPercentage": 0.0,
+                    "type": "integer"
+                  },
+                  "presence_state": {
+                    "missingOrNullPercentage": 0.0,
+                    "type": "string"
+                  },
+                  "remaining_total": {
+                    "missingOrNullPercentage": 0.0,
+                    "type": "number"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          }
+        }
+      },
+      "tpl_b437610f7dd7": {
+        "properties": {
+          "Closed": {
+            "missingOrNullPercentage": 57.14,
+            "properties": {
+              "budget_count": {
+                "missingOrNullPercentage": 0.0,
+                "type": "integer"
+              },
+              "presence_state": {
+                "missingOrNullPercentage": 0.0,
+                "type": "string"
+              },
+              "remaining_total": {
+                "missingOrNullPercentage": 0.0,
+                "type": "number"
+              }
+            },
+            "type": "object"
+          },
+          "Open": {
+            "missingOrNullPercentage": 40.0,
+            "properties": {
+              "budget_count": {
+                "missingOrNullPercentage": 0.0,
+                "type": "integer"
+              },
+              "presence_state": {
+                "missingOrNullPercentage": 0.0,
+                "type": "string"
+              },
+              "remaining_total": {
+                "missingOrNullPercentage": 0.0,
+                "type": "number"
+              }
+            },
+            "type": "object"
+          },
+          "Planning": {
+            "missingOrNullPercentage": 50.0,
+            "properties": {
+              "budget_count": {
+                "missingOrNullPercentage": 0.0,
+                "type": "integer"
+              },
+              "presence_state": {
+                "missingOrNullPercentage": 0.0,
+                "type": "string"
+              },
+              "remaining_total": {
+                "missingOrNullPercentage": 0.0,
+                "type": "number"
+              }
+            },
+            "type": "object"
+          }
+        }
+      },
+      "tpl_0e604ea08c4a": {
+        "properties": {
+          "is_approved": {
+            "missingOrNullPercentage": 0.0,
+            "type": "boolean"
+          },
+          "presence_state": {
+            "missingOrNullPercentage": 0.0,
+            "type": "string"
+          },
+          "value": {
+            "missingOrNullPercentage": 0.0,
+            "type": "string"
+          }
+        }
+      }
+    },
+    "components": {
+      "cmp_38d53b9725cf": {
+        "properties": {
+          "expenses": {
+            "items": {
+              "type": "object",
+              "template_ref": "tpl_17473f5352b5",
+              "properties": {
+                "approved_presence_state": {
+                  "missingOrNullPercentage": 0.0,
+                  "type": "string"
+                }
+              },
+              "template_remove": [
+                "approval_state"
+              ]
+            },
+            "missingOrNullPercentage": 0.0,
+            "type": "array"
+          },
+          "income_context": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "income_presence_state": {
+                "missingOrNullPercentage": 0.0,
+                "type": "string"
+              },
+              "member_income_total": {
+                "missingOrNullPercentage": 0.0,
+                "type": "number"
+              }
+            },
+            "type": "object"
+          }
+        }
+      },
+      "cmp_79b5a02e083d": {
+        "properties": {
+          "cost_total": {
+            "missingOrNullPercentage": 0.0,
+            "type": "number"
+          },
+          "expenses": {
+            "items": {
+              "type": "object",
+              "template_ref": "tpl_17473f5352b5"
+            },
+            "missingOrNullPercentage": 0.0,
+            "type": "array"
+          }
+        }
+      }
+    }
+  },
+  "metrics": {
+    "source_compact_bytes": 37333,
+    "output_compact_bytes": 26052,
+    "source_estimated_tokens": 12395,
+    "output_estimated_tokens": 8463,
+    "exact_key_groups": 2,
+    "subtree_definitions": 8,
+    "template_definitions": 8,
+    "component_definitions": 2,
+    "dynamic_key_groups": 0,
+    "schema_references": 69,
+    "component_references": 6,
+    "template_references": 12,
+    "schema_nodes": 218,
+    "explicit_properties": 186
+  }
+}

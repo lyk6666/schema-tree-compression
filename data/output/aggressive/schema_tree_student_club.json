@@ -1,0 +1,1018 @@
+{
+  "format": "schema-compression-profiles/aggressive",
+  "format_version": 1,
+  "profile": "aggressive",
+  "database_name": "student_club",
+  "source_exact_sha256": "35caa6542b92e5ce47bbb69965c4e4238a0650bd4aa0a20f85c4df5d3c978176",
+  "source_covering_sha256": "abfc86c6c772114a17a51631f574459ba7d1d2d5fa98e18e375403d3f3561a2e",
+  "token_budget": 12000,
+  "root": {
+    "collections": {
+      "club_event_plans_v2": {
+        "field_count": 8,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": true,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "type": "string"
+          },
+          "_provenance": {
+            "properties": {
+              "source_keys": {
+                "properties": {
+                  "event_id": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "source_tables": {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              }
+            },
+            "type": "object"
+          },
+          "attendance": {
+            "properties": {
+              "attendee_count": {
+                "type": "integer"
+              },
+              "attendees": {
+                "items": {
+                  "properties": {
+                    "account": {
+                      "properties": {
+                        "academic_profile": {
+                          "properties": {
+                            "major": {
+                              "missingOrNullPercentage": 2.38,
+                              "properties": {
+                                "college": {
+                                  "type": "string"
+                                },
+                                "department": {
+                                  "type": "string"
+                                },
+                                "name": {
+                                  "type": "string"
+                                }
+                              },
+                              "type": "object"
+                            },
+                            "major_id": {
+                              "missingOrNullPercentage": 2.38,
+                              "type": "string"
+                            },
+                            "presence_state": {
+                              "type": "string"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "address_profile": {
+                          "$schemaRef": "sch_8dbb57ac19af"
+                        },
+                        "club_role": {
+                          "properties": {
+                            "is_officer": {
+                              "type": "boolean"
+                            },
+                            "position": {
+                              "type": "string"
+                            },
+                            "presence_state": {
+                              "type": "string"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "member_id": {
+                          "type": "string"
+                        },
+                        "profile": {
+                          "$schemaRef": "sch_b1160026d6e8"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "attendance_context": {
+                      "properties": {
+                        "role": {
+                          "type": "string"
+                        },
+                        "role_presence_state": {
+                          "type": "string"
+                        },
+                        "shirt_size": {
+                          "type": "string"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "finance_by_category": {
+                      "properties": {
+                        "Advertisement": {
+                          "missingOrNullPercentage": 91.43,
+                          "properties": {
+                            "expense_count": {
+                              "type": "integer"
+                            },
+                            "expense_total": {
+                              "type": "number"
+                            },
+                            "expenses": {
+                              "$schemaRef": "sch_bef3fefb99d5"
+                            },
+                            "income_context": {
+                              "$schemaRef": "sch_c9dfb4c49c92"
+                            },
+                            "presence_state": {
+                              "type": "string"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "Food": {
+                          "missingOrNullPercentage": 93.06,
+                          "properties": {
+                            "expense_count": {
+                              "type": "integer"
+                            },
+                            "expense_total": {
+                              "type": "number"
+                            },
+                            "expenses": {
+                              "$schemaRef": "sch_bef3fefb99d5"
+                            },
+                            "income_context": {
+                              "$schemaRef": "sch_c9dfb4c49c92"
+                            },
+                            "presence_state": {
+                              "type": "string"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "Speaker Gifts": {
+                          "missingOrNullPercentage": 95.08,
+                          "properties": {
+                            "expense_count": {
+                              "type": "integer"
+                            },
+                            "expense_total": {
+                              "type": "number"
+                            },
+                            "expenses": {
+                              "$schemaRef": "sch_bef3fefb99d5"
+                            },
+                            "income_context": {
+                              "$schemaRef": "sch_c9dfb4c49c92"
+                            },
+                            "presence_state": {
+                              "type": "string"
+                            }
+                          },
+                          "type": "object"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "member_presence_state": {
+                      "type": "string"
+                    }
+                  },
+                  "type": "object"
+                },
+                "type": "array"
+              },
+              "participation_by_role": {
+                "dynamic_key": true,
+                "dynamic_key_format_version": 1,
+                "dynamic_keys": [
+                  {
+                    "example_keys": [
+                      "Inactive"
+                    ],
+                    "key_pattern": "CATEGORY",
+                    "key_regex": "^.+$",
+                    "observed_key_count": 6,
+                    "value_schema": {
+                      "missingOrNullPercentage": 60.85,
+                      "properties": {
+                        "attendee_count": {
+                          "type": "integer"
+                        },
+                        "members": {
+                          "items": {
+                            "properties": {
+                              "member_id": {
+                                "type": "string"
+                              },
+                              "name": {
+                                "type": "string"
+                              }
+                            },
+                            "type": "object"
+                          },
+                          "type": "array"
+                        },
+                        "presence_state": {
+                          "type": "string"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "variant_id": "v1"
+                  }
+                ],
+                "type": "object"
+              },
+              "presence_state": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "budget_by_category": {
+            "dynamic_key": true,
+            "dynamic_key_format_version": 1,
+            "dynamic_keys": [
+              {
+                "example_keys": [
+                  "Advertisement"
+                ],
+                "key_pattern": "CATEGORY",
+                "key_regex": "^.+$",
+                "observed_key_count": 5,
+                "value_schema": {
+                  "missingOrNullPercentage": 71.26,
+                  "properties": {
+                    "amount_total": {
+                      "type": "number"
+                    },
+                    "budget_count": {
+                      "type": "integer"
+                    },
+                    "budgets": {
+                      "items": {
+                        "properties": {
+                          "amounts": {
+                            "properties": {
+                              "allocated": {
+                                "type": "integer"
+                              },
+                              "overspent": {
+                                "type": "boolean"
+                              },
+                              "remaining": {
+                                "type": "number"
+                              },
+                              "spent": {
+                                "type": "number"
+                              }
+                            },
+                            "type": "object"
+                          },
+                          "budget_id": {
+                            "type": "string"
+                          },
+                          "category": {
+                            "type": "string"
+                          },
+                          "expense_events": {
+                            "items": {
+                              "properties": {
+                                "approval": {
+                                  "properties": {
+                                    "is_approved": {
+                                      "type": "boolean"
+                                    },
+                                    "presence_state": {
+                                      "type": "string"
+                                    },
+                                    "value": {
+                                      "missingOrNullPercentage": 2.86,
+                                      "type": "string"
+                                    }
+                                  },
+                                  "type": "object"
+                                },
+                                "cost": {
+                                  "type": "number"
+                                },
+                                "description": {
+                                  "type": "string"
+                                },
+                                "expense_date": {
+                                  "type": "string"
+                                },
+                                "expense_id": {
+                                  "type": "string"
+                                },
+                                "paid_by": {
+                                  "properties": {
+                                    "member_id": {
+                                      "type": "string"
+                                    },
+                                    "member_presence_state": {
+                                      "type": "string"
+                                    },
+                                    "name": {
+                                      "type": "string"
+                                    }
+                                  },
+                                  "type": "object"
+                                }
+                              },
+                              "type": "object"
+                            },
+                            "type": "array"
+                          },
+                          "schema_state": {
+                            "properties": {
+                              "category": {
+                                "type": "string"
+                              },
+                              "expenses": {
+                                "type": "string"
+                              }
+                            },
+                            "type": "object"
+                          },
+                          "status": {
+                            "type": "string"
+                          }
+                        },
+                        "type": "object"
+                      },
+                      "type": "array"
+                    },
+                    "expense_chain": {
+                      "properties": {
+                        "approved_cost_total": {
+                          "type": "number"
+                        },
+                        "expense_count": {
+                          "type": "integer"
+                        },
+                        "presence_state": {
+                          "type": "string"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "presence_state": {
+                      "type": "string"
+                    },
+                    "remaining_total": {
+                      "type": "number"
+                    },
+                    "spent_total": {
+                      "type": "number"
+                    },
+                    "status_by_state": {
+                      "properties": {
+                        "Closed": {
+                          "missingOrNullPercentage": 44.15,
+                          "properties": {
+                            "budget_count": {
+                              "type": "integer"
+                            },
+                            "presence_state": {
+                              "type": "string"
+                            },
+                            "remaining_total": {
+                              "type": "number"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "Open": {
+                          "missingOrNullPercentage": 45.95,
+                          "properties": {
+                            "budget_count": {
+                              "type": "integer"
+                            },
+                            "presence_state": {
+                              "type": "string"
+                            },
+                            "remaining_total": {
+                              "type": "number"
+                            }
+                          },
+                          "schemaPresencePercentage": 80.0,
+                          "type": "object"
+                        },
+                        "Planning": {
+                          "missingOrNullPercentage": 62.12,
+                          "properties": {
+                            "budget_count": {
+                              "type": "integer"
+                            },
+                            "presence_state": {
+                              "type": "string"
+                            },
+                            "remaining_total": {
+                              "type": "number"
+                            }
+                          },
+                          "schemaPresencePercentage": 80.0,
+                          "type": "object"
+                        }
+                      },
+                      "type": "object"
+                    }
+                  },
+                  "type": "object"
+                },
+                "variant_id": "v1"
+              }
+            ],
+            "type": "object"
+          },
+          "event": {
+            "properties": {
+              "event_id": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              },
+              "notes": {
+                "properties": {
+                  "presence_state": {
+                    "type": "string"
+                  },
+                  "value": {
+                    "missingOrNullPercentage": 52.38,
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "schedule": {
+                "properties": {
+                  "date_presence_state": {
+                    "type": "string"
+                  },
+                  "starts_at": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "status": {
+                "type": "string"
+              },
+              "type": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "finance_rollup": {
+            "properties": {
+              "allocated_total": {
+                "type": "number"
+              },
+              "category_count": {
+                "type": "integer"
+              },
+              "remaining_total": {
+                "type": "number"
+              },
+              "spent_total": {
+                "type": "number"
+              }
+            },
+            "type": "object"
+          },
+          "schema_state": {
+            "properties": {
+              "attendance": {
+                "type": "string"
+              },
+              "budgets": {
+                "type": "string"
+              },
+              "external_rsvp_feed": {
+                "type": "string"
+              },
+              "location": {
+                "type": "string"
+              },
+              "notes": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "venue": {
+            "properties": {
+              "location": {
+                "missingOrNullPercentage": 14.29,
+                "type": "string"
+              },
+              "presence_state": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          }
+        },
+        "total_documents": 42
+      },
+      "club_member_accounts_v2": {
+        "field_count": 6,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": false,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "type": "string"
+          },
+          "_provenance": {
+            "properties": {
+              "source_keys": {
+                "properties": {
+                  "member_id": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "source_tables": {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              }
+            },
+            "type": "object"
+          },
+          "account": {
+            "properties": {
+              "academic_profile": {
+                "properties": {
+                  "major": {
+                    "missingOrNullPercentage": 3.03,
+                    "properties": {
+                      "college": {
+                        "type": "string"
+                      },
+                      "department": {
+                        "type": "string"
+                      },
+                      "name": {
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "major_id": {
+                    "missingOrNullPercentage": 3.03,
+                    "type": "string"
+                  },
+                  "presence_state": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "address_profile": {
+                "$schemaRef": "sch_8dbb57ac19af"
+              },
+              "club_role": {
+                "properties": {
+                  "is_officer": {
+                    "type": "boolean"
+                  },
+                  "position": {
+                    "type": "string"
+                  },
+                  "presence_state": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "member_id": {
+                "type": "string"
+              },
+              "profile": {
+                "$schemaRef": "sch_b1160026d6e8"
+              }
+            },
+            "type": "object"
+          },
+          "finance": {
+            "properties": {
+              "expense_by_category": {
+                "dynamic_key": true,
+                "dynamic_key_format_version": 1,
+                "dynamic_keys": [
+                  {
+                    "example_keys": [
+                      "Advertisement"
+                    ],
+                    "key_pattern": "CATEGORY",
+                    "key_regex": "^.+$",
+                    "observed_key_count": 5,
+                    "value_schema": {
+                      "missingOrNullPercentage": 90.99,
+                      "properties": {
+                        "cost_total": {
+                          "type": "number"
+                        },
+                        "expense_count": {
+                          "type": "integer"
+                        },
+                        "expenses": {
+                          "items": {
+                            "properties": {
+                              "approval_state": {
+                                "type": "string"
+                              },
+                              "cost": {
+                                "type": "number"
+                              },
+                              "description": {
+                                "type": "string"
+                              },
+                              "expense_id": {
+                                "type": "string"
+                              }
+                            },
+                            "type": "object"
+                          },
+                          "type": "array"
+                        },
+                        "presence_state": {
+                          "type": "string"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "variant_id": "v1"
+                  }
+                ],
+                "type": "object"
+              },
+              "income_by_source": {
+                "properties": {
+                  "Dues": {
+                    "missingOrNullPercentage": 6.06,
+                    "properties": {
+                      "amount_total": {
+                        "type": "number"
+                      },
+                      "income_count": {
+                        "type": "integer"
+                      },
+                      "payments": {
+                        "items": {
+                          "properties": {
+                            "amount": {
+                              "type": "integer"
+                            },
+                            "date_received": {
+                              "type": "string"
+                            },
+                            "income_id": {
+                              "type": "string"
+                            },
+                            "notes": {
+                              "properties": {
+                                "presence_state": {
+                                  "type": "string"
+                                },
+                                "value": {
+                                  "missingOrNullPercentage": 100.0,
+                                  "type": null
+                                }
+                              },
+                              "type": "object"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "type": "array"
+                      },
+                      "presence_state": {
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              },
+              "summary": {
+                "properties": {
+                  "expense_total": {
+                    "type": "number"
+                  },
+                  "income_total": {
+                    "type": "number"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          },
+          "participation": {
+            "properties": {
+              "attendance_presence_state": {
+                "type": "string"
+              },
+              "event_count": {
+                "type": "integer"
+              },
+              "events": {
+                "items": {
+                  "properties": {
+                    "budget_by_category": {
+                      "dynamic_key": true,
+                      "dynamic_key_format_version": 1,
+                      "dynamic_keys": [
+                        {
+                          "example_keys": [
+                            "Advertisement"
+                          ],
+                          "key_pattern": "CATEGORY",
+                          "key_regex": "^.+$",
+                          "observed_key_count": 5,
+                          "value_schema": {
+                            "missingOrNullPercentage": 62.68,
+                            "properties": {
+                              "allocated_total": {
+                                "type": "number"
+                              },
+                              "budget_count": {
+                                "type": "integer"
+                              },
+                              "status_by_state": {
+                                "properties": {
+                                  "Closed": {
+                                    "missingOrNullPercentage": 0.87,
+                                    "properties": {
+                                      "budget_count": {
+                                        "type": "integer"
+                                      },
+                                      "presence_state": {
+                                        "type": "string"
+                                      },
+                                      "remaining_total": {
+                                        "type": "number"
+                                      }
+                                    },
+                                    "type": "object"
+                                  },
+                                  "Open": {
+                                    "missingOrNullPercentage": 95.24,
+                                    "properties": {
+                                      "budget_count": {
+                                        "type": "integer"
+                                      },
+                                      "presence_state": {
+                                        "type": "string"
+                                      },
+                                      "remaining_total": {
+                                        "type": "number"
+                                      }
+                                    },
+                                    "schemaPresencePercentage": 40.0,
+                                    "type": "object"
+                                  },
+                                  "Planning": {
+                                    "missingOrNullPercentage": 96.88,
+                                    "properties": {
+                                      "budget_count": {
+                                        "type": "integer"
+                                      },
+                                      "presence_state": {
+                                        "type": "string"
+                                      },
+                                      "remaining_total": {
+                                        "type": "number"
+                                      }
+                                    },
+                                    "schemaPresencePercentage": 20.0,
+                                    "type": "object"
+                                  }
+                                },
+                                "type": "object"
+                              }
+                            },
+                            "type": "object"
+                          },
+                          "variant_id": "v1"
+                        }
+                      ],
+                      "type": "object"
+                    },
+                    "event": {
+                      "properties": {
+                        "date": {
+                          "type": "string"
+                        },
+                        "location": {
+                          "properties": {
+                            "presence_state": {
+                              "type": "string"
+                            },
+                            "value": {
+                              "missingOrNullPercentage": 0.68,
+                              "type": "string"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "name": {
+                          "type": "string"
+                        },
+                        "status": {
+                          "type": "string"
+                        },
+                        "type": {
+                          "type": "string"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "event_id": {
+                      "type": "string"
+                    },
+                    "event_presence_state": {
+                      "type": "string"
+                    }
+                  },
+                  "type": "object"
+                },
+                "type": "array"
+              }
+            },
+            "type": "object"
+          },
+          "schema_state": {
+            "properties": {
+              "advisor_account": {
+                "type": "string"
+              },
+              "expenses": {
+                "type": "string"
+              },
+              "income": {
+                "type": "string"
+              },
+              "major": {
+                "type": "string"
+              },
+              "zip_code": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          }
+        },
+        "total_documents": 33
+      }
+    },
+    "database_name": "student_club",
+    "total_collections": 2
+  },
+  "definitions": {
+    "subtrees": {
+      "sch_5d738f16d1d6": {
+        "properties": {
+          "city": {
+            "type": "string"
+          },
+          "county": {
+            "type": "string"
+          },
+          "short_state": {
+            "type": "string"
+          },
+          "state": {
+            "type": "string"
+          },
+          "zip_type": {
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "sch_8dbb57ac19af": {
+        "properties": {
+          "presence_state": {
+            "type": "string"
+          },
+          "zip": {
+            "type": "integer"
+          },
+          "zip_code": {
+            "$schemaRef": "sch_5d738f16d1d6"
+          }
+        },
+        "type": "object"
+      },
+      "sch_b1160026d6e8": {
+        "properties": {
+          "display_name": {
+            "type": "string"
+          },
+          "email": {
+            "type": "string"
+          },
+          "first_name": {
+            "type": "string"
+          },
+          "last_name": {
+            "type": "string"
+          },
+          "phone": {
+            "properties": {
+              "presence_state": {
+                "type": "string"
+              },
+              "value": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "shirt_size": {
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "sch_25b16cd90c8b": {
+        "properties": {
+          "approved_presence_state": {
+            "type": "string"
+          },
+          "cost": {
+            "type": "number"
+          },
+          "description": {
+            "type": "string"
+          },
+          "expense_id": {
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "sch_bef3fefb99d5": {
+        "items": {
+          "$schemaRef": "sch_25b16cd90c8b"
+        },
+        "type": "array"
+      },
+      "sch_c9dfb4c49c92": {
+        "properties": {
+          "income_presence_state": {
+            "type": "string"
+          },
+          "member_income_total": {
+            "type": "number"
+          }
+        },
+        "type": "object"
+      }
+    }
+  },
+  "omissions": {
+    "count": 0,
+    "by_collection": {}
+  },
+  "validation": {
+    "budget_met": true,
+    "output_estimated_tokens": 4624,
+    "token_budget": 12000
+  },
+  "metrics": {
+    "source_covering_compact_bytes": 17193,
+    "output_compact_bytes": 11928,
+    "source_covering_estimated_tokens": 5341,
+    "expanded_covering_estimated_tokens": 6448,
+    "root_estimated_tokens_after_projection": 4780,
+    "output_estimated_tokens": 4624,
+    "omitted_paths": 0,
+    "subtree_definitions": 6,
+    "dynamic_key_groups": 4,
+    "exact_key_groups": 0,
+    "schema_references": 10,
+    "component_references": 0,
+    "template_references": 0,
+    "schema_nodes": 223,
+    "explicit_properties": 194
+  }
+}

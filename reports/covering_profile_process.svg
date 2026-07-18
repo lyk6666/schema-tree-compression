@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="650" viewBox="0 0 1600 650" role="img" aria-labelledby="title desc">
+  <title id="title">Covering Profile process</title>
+  <desc id="desc">A concise flow from source schema through canonicalization, dynamic-key generalization, exception preservation, subtree deduplication, and coverage validation.</desc>
+
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#172033" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#647185"/>
+    </marker>
+    <style>
+      .title { font: 700 34px Arial, sans-serif; fill: #172033; }
+      .subtitle { font: 400 18px Arial, sans-serif; fill: #59677a; }
+      .step { font: 700 20px Arial, sans-serif; fill: #172033; }
+      .body { font: 400 15px Arial, sans-serif; fill: #59677a; }
+      .code { font: 600 15px Consolas, monospace; fill: #26344a; }
+      .footer { font: 600 16px Arial, sans-serif; fill: #365f41; }
+      .flow { fill: none; stroke: #647185; stroke-width: 3; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect width="1600" height="650" fill="#f7f9fc"/>
+  <rect x="40" y="35" width="1520" height="575" rx="8" fill="#ffffff" stroke="#d8dee8"/>
+
+  <text x="80" y="95" class="title">Covering Profile</text>
+  <text x="80" y="128" class="subtitle">Compress the schema while keeping every observed path and type represented.</text>
+
+  <!-- Source -->
+  <g filter="url(#shadow)">
+    <rect x="70" y="220" width="205" height="205" rx="8" fill="#f2f5f9" stroke="#8190a5" stroke-width="2"/>
+    <text x="92" y="282" class="step">Source schema</text>
+    <text x="92" y="347" class="code">2019: Metric</text>
+    <text x="92" y="376" class="code">2020: Metric</text>
+    <text x="92" y="405" class="code">2021: Metric+</text>
+  </g>
+
+  <!-- Canonicalize -->
+  <g filter="url(#shadow)">
+    <rect x="325" y="220" width="205" height="205" rx="8" fill="#eef7f1" stroke="#72a982" stroke-width="2"/>
+    <text x="347" y="282" class="step">Canonicalize</text>
+    <text x="347" y="350" class="body">Sort properties</text>
+    <text x="347" y="379" class="body">Normalize types</text>
+    <text x="347" y="408" class="body">Stabilize metadata</text>
+  </g>
+
+  <!-- Dynamic keys -->
+  <g filter="url(#shadow)">
+    <rect x="580" y="220" width="240" height="205" rx="8" fill="#edf5ff" stroke="#6394ca" stroke-width="2"/>
+    <text x="602" y="282" class="step">Generalize keys</text>
+    <text x="602" y="349" class="body">Detect patterns and</text>
+    <text x="602" y="376" class="body">merge compatible values.</text>
+    <rect x="602" y="391" width="196" height="32" rx="5" fill="#ffffff" stroke="#9fbddd"/>
+    <text x="700" y="413" text-anchor="middle" class="code">2019...2024 -&gt; &lt;YYYY&gt;</text>
+  </g>
+
+  <!-- Exceptions -->
+  <g filter="url(#shadow)">
+    <rect x="870" y="220" width="205" height="205" rx="8" fill="#fff4ed" stroke="#ca855d" stroke-width="2"/>
+    <text x="892" y="282" class="step">Keep exceptions</text>
+    <text x="892" y="350" class="body">Nonmatching keys</text>
+    <text x="892" y="379" class="body">remain explicit.</text>
+    <text x="892" y="413" class="code">special: Schema</text>
+  </g>
+
+  <!-- DAG -->
+  <g filter="url(#shadow)">
+    <rect x="1125" y="220" width="185" height="205" rx="8" fill="#eef9f8" stroke="#4e9d96" stroke-width="2"/>
+    <text x="1147" y="282" class="step">Deduplicate</text>
+    <text x="1147" y="350" class="body">Replace repeated</text>
+    <text x="1147" y="379" class="body">subtrees with refs.</text>
+    <text x="1147" y="413" class="code">$ref Metric</text>
+  </g>
+
+  <!-- Validate -->
+  <g filter="url(#shadow)">
+    <rect x="1360" y="220" width="170" height="205" rx="8" fill="#edf8ee" stroke="#69a273" stroke-width="2"/>
+    <text x="1382" y="282" class="step">Validate</text>
+    <text x="1382" y="350" class="body">Check paths,</text>
+    <text x="1382" y="379" class="body">types, and refs.</text>
+    <text x="1382" y="413" class="body">Emit JSON + report</text>
+  </g>
+
+  <!-- Arrows -->
+  <path d="M 275 322 L 322 322" class="flow"/>
+  <path d="M 530 322 L 577 322" class="flow"/>
+  <path d="M 820 322 L 867 322" class="flow"/>
+  <path d="M 1075 322 L 1122 322" class="flow"/>
+  <path d="M 1310 322 L 1357 322" class="flow"/>
+
+  <rect x="325" y="500" width="985" height="55" rx="8" fill="#edf8ee" stroke="#b8d5bf"/>
+  <text x="817" y="534" text-anchor="middle" class="footer">Coverage contract: every original path and observed type must still match the compressed schema.</text>
+</svg>

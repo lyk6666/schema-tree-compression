@@ -1,0 +1,747 @@
+{
+  "format": "schema-compression-profiles/aggressive",
+  "format_version": 1,
+  "profile": "aggressive",
+  "database_name": "card_games",
+  "source_exact_sha256": "b70a89a69b33b5a3351ece613b763e19ff51e48200afe7a8fa792533bcfee2f1",
+  "source_covering_sha256": "a47b1c8c56dcc1220450d22f4d0b0241d7029ab35e3fa44ffa04d85e1d373626",
+  "token_budget": 12000,
+  "root": {
+    "collections": {
+      "card_print_dossiers": {
+        "field_count": 10,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": true,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "type": "string"
+          },
+          "card_id": {
+            "type": "integer"
+          },
+          "gameplay": {
+            "properties": {
+              "combat": {
+                "properties": {
+                  "loyalty": {
+                    "properties": {
+                      "state": {
+                        "type": "string"
+                      },
+                      "value": {
+                        "missingOrNullPercentage": 98.3,
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "power": {
+                    "properties": {
+                      "state": {
+                        "type": "string"
+                      },
+                      "value": {
+                        "missingOrNullPercentage": 50.3,
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "toughness": {
+                    "properties": {
+                      "state": {
+                        "type": "string"
+                      },
+                      "value": {
+                        "missingOrNullPercentage": 50.3,
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              },
+              "mana": {
+                "properties": {
+                  "color_identity": {
+                    "items": {
+                      "type": "string"
+                    },
+                    "type": "array"
+                  },
+                  "colors": {
+                    "items": {
+                      "type": "string"
+                    },
+                    "type": "array"
+                  },
+                  "converted": {
+                    "type": "number"
+                  },
+                  "cost": {
+                    "missingOrNullPercentage": 9.3,
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "rules_text": {
+                "properties": {
+                  "keywords": {
+                    "items": {
+                      "type": "string"
+                    },
+                    "type": "array"
+                  },
+                  "oracle": {
+                    "properties": {
+                      "state": {
+                        "type": "string"
+                      },
+                      "value": {
+                        "missingOrNullPercentage": 1.4,
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "original": {
+                    "properties": {
+                      "state": {
+                        "type": "string"
+                      },
+                      "value": {
+                        "missingOrNullPercentage": 17.5,
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              },
+              "type_line": {
+                "properties": {
+                  "oracle": {
+                    "type": "string"
+                  },
+                  "original": {
+                    "missingOrNullPercentage": 16.4,
+                    "type": "string"
+                  },
+                  "subtypes": {
+                    "items": {
+                      "type": "string"
+                    },
+                    "type": "array"
+                  },
+                  "supertypes": {
+                    "items": {
+                      "type": "string"
+                    },
+                    "type": "array"
+                  },
+                  "types": {
+                    "items": {
+                      "type": "string"
+                    },
+                    "type": "array"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          },
+          "legality": {
+            "properties": {
+              "by_format": {
+                "dynamic_key": true,
+                "dynamic_key_format_version": 1,
+                "dynamic_keys": [
+                  {
+                    "example_keys": [
+                      "brawl"
+                    ],
+                    "key_pattern": "CATEGORY",
+                    "key_regex": "^.+$",
+                    "observed_key_count": 15,
+                    "value_schema": {
+                      "missingOrNullPercentage": 48.87,
+                      "properties": {
+                        "events": {
+                          "items": {
+                            "properties": {
+                              "format": {
+                                "type": "string"
+                              },
+                              "legality_id": {
+                                "type": "integer"
+                              },
+                              "status": {
+                                "type": "string"
+                              },
+                              "status_presence_state": {
+                                "type": "string"
+                              }
+                            },
+                            "type": "object"
+                          },
+                          "type": "array"
+                        },
+                        "latest_status": {
+                          "type": "string"
+                        },
+                        "status_presence_state": {
+                          "type": "string"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "variant_id": "v1"
+                  }
+                ],
+                "type": "object"
+              },
+              "format_count": {
+                "type": "integer"
+              }
+            },
+            "type": "object"
+          },
+          "localization": {
+            "properties": {
+              "language_count": {
+                "type": "integer"
+              },
+              "translations_by_language": {
+                "dynamic_key": true,
+                "dynamic_key_format_version": 1,
+                "dynamic_keys": [
+                  {
+                    "example_keys": [
+                      "Chinese Simplified"
+                    ],
+                    "key_pattern": "CATEGORY",
+                    "key_regex": "^.+$",
+                    "observed_key_count": 10,
+                    "value_schema": {
+                      "$schemaRef": "sch_8267e79d1c1a"
+                    },
+                    "variant_id": "v1"
+                  }
+                ],
+                "type": "object"
+              }
+            },
+            "type": "object"
+          },
+          "print_features": {
+            "properties": {
+              "availability": {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              "border_color": {
+                "type": "string"
+              },
+              "flags_by_name": {
+                "dynamic_key": true,
+                "dynamic_key_format_version": 1,
+                "dynamic_keys": [
+                  {
+                    "example_keys": [
+                      "content_warning"
+                    ],
+                    "key_pattern": "CATEGORY",
+                    "key_regex": "^.+$",
+                    "observed_key_count": 5,
+                    "value_schema": {
+                      "properties": {
+                        "state": {
+                          "type": "string"
+                        },
+                        "value": {
+                          "type": "boolean"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "variant_id": "v1"
+                  }
+                ],
+                "type": "object"
+              },
+              "tags": {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              }
+            },
+            "type": "object"
+          },
+          "print_identity": {
+            "properties": {
+              "artist": {
+                "type": "string"
+              },
+              "ascii_name": {
+                "missingOrNullPercentage": 100.0,
+                "type": null
+              },
+              "layout": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              },
+              "number": {
+                "type": "string"
+              },
+              "rarity": {
+                "type": "string"
+              },
+              "set": {
+                "properties": {
+                  "code": {
+                    "type": "string"
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "release_date": {
+                    "type": "string"
+                  },
+                  "type": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "side": {
+                "properties": {
+                  "state": {
+                    "type": "string"
+                  },
+                  "value": {
+                    "missingOrNullPercentage": 96.0,
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "uuid": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "rulings": {
+            "properties": {
+              "by_year": {
+                "dynamic_key": true,
+                "dynamic_key_format_version": 1,
+                "dynamic_keys": [
+                  {
+                    "example_keys": [
+                      "2004"
+                    ],
+                    "key_pattern": "YYYY",
+                    "key_regex": "^(?:19|20)\\d{2}$",
+                    "observed_key_count": 18,
+                    "value_schema": {
+                      "missingOrNullPercentage": 96.68,
+                      "properties": {
+                        "events": {
+                          "items": {
+                            "properties": {
+                              "date": {
+                                "type": "string"
+                              },
+                              "ruling_id": {
+                                "type": "integer"
+                              },
+                              "text": {
+                                "$schemaRef": "sch_94d424826fee"
+                              }
+                            },
+                            "type": "object"
+                          },
+                          "type": "array"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "variant_id": "v1"
+                  }
+                ],
+                "type": "object"
+              },
+              "ruling_count": {
+                "type": "integer"
+              }
+            },
+            "type": "object"
+          },
+          "schema_state": {
+            "properties": {
+              "digital_faces": {
+                "type": "string"
+              },
+              "foreign_data": {
+                "type": "string"
+              },
+              "legalities": {
+                "type": "string"
+              },
+              "power": {
+                "type": "string"
+              },
+              "rulings": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "views": {
+            "items": {
+              "properties": {
+                "status_by_format": {
+                  "dynamic_key": true,
+                  "dynamic_key_format_version": 1,
+                  "dynamic_keys": [
+                    {
+                      "example_keys": [
+                        "brawl"
+                      ],
+                      "key_pattern": "CATEGORY",
+                      "key_regex": "^.+$",
+                      "observed_key_count": 15,
+                      "value_schema": {
+                        "missingOrNullPercentage": 48.87,
+                        "properties": {
+                          "status": {
+                            "type": "string"
+                          },
+                          "status_presence_state": {
+                            "type": "string"
+                          }
+                        },
+                        "type": "object"
+                      },
+                      "variant_id": "v1"
+                    }
+                  ],
+                  "missingOrNullPercentage": 50.0,
+                  "type": "object"
+                },
+                "translations_by_language": {
+                  "dynamic_key": true,
+                  "dynamic_key_format_version": 1,
+                  "dynamic_keys": [
+                    {
+                      "example_keys": [
+                        "Chinese Simplified"
+                      ],
+                      "key_pattern": "CATEGORY",
+                      "key_regex": "^.+$",
+                      "observed_key_count": 10,
+                      "value_schema": {
+                        "$schemaRef": "sch_8267e79d1c1a"
+                      },
+                      "variant_id": "v1"
+                    }
+                  ],
+                  "missingOrNullPercentage": 49.97,
+                  "type": "object"
+                },
+                "view_id": {
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "type": "array"
+          }
+        },
+        "total_documents": 56822
+      },
+      "set_release_ecosystems": {
+        "field_count": 6,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": false,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "type": "string"
+          },
+          "cards_by_rarity": {
+            "properties": {
+              "common": {
+                "missingOrNullPercentage": 49.36,
+                "properties": {
+                  "cards": {
+                    "$schemaRef": "sch_931a1839a96e"
+                  }
+                },
+                "type": "object"
+              },
+              "mythic": {
+                "missingOrNullPercentage": 57.45,
+                "properties": {
+                  "cards": {
+                    "$schemaRef": "sch_931a1839a96e"
+                  }
+                },
+                "type": "object"
+              },
+              "rare": {
+                "missingOrNullPercentage": 14.78,
+                "properties": {
+                  "cards": {
+                    "items": {
+                      "properties": {
+                        "artist": {
+                          "missingOrNullPercentage": 0.1,
+                          "type": "string"
+                        },
+                        "layout": {
+                          "type": "string"
+                        },
+                        "name": {
+                          "type": "string"
+                        },
+                        "number": {
+                          "type": "string"
+                        },
+                        "uuid": {
+                          "type": "string"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "type": "array"
+                  }
+                },
+                "type": "object"
+              },
+              "uncommon": {
+                "missingOrNullPercentage": 48.36,
+                "properties": {
+                  "cards": {
+                    "$schemaRef": "sch_931a1839a96e"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          },
+          "release": {
+            "properties": {
+              "block": {
+                "properties": {
+                  "state": {
+                    "type": "string"
+                  },
+                  "value": {
+                    "missingOrNullPercentage": 50.64,
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "date": {
+                "type": "string"
+              },
+              "foil_policy": {
+                "properties": {
+                  "foil_only": {
+                    "type": "boolean"
+                  },
+                  "foreign_only": {
+                    "type": "boolean"
+                  },
+                  "online_only": {
+                    "type": "boolean"
+                  }
+                },
+                "type": "object"
+              },
+              "name": {
+                "type": "string"
+              },
+              "sizes": {
+                "properties": {
+                  "base": {
+                    "type": "integer"
+                  },
+                  "total": {
+                    "type": "integer"
+                  }
+                },
+                "type": "object"
+              },
+              "type": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "schema_state": {
+            "properties": {
+              "booster_schema": {
+                "type": "string"
+              },
+              "cards": {
+                "type": "string"
+              },
+              "parent_code": {
+                "type": "string"
+              },
+              "translations": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "set_code": {
+            "type": "string"
+          },
+          "translations_by_language": {
+            "dynamic_key": true,
+            "dynamic_key_format_version": 1,
+            "dynamic_keys": [
+              {
+                "example_keys": [
+                  "Chinese Simplified"
+                ],
+                "key_pattern": "CATEGORY",
+                "key_regex": "^.+$",
+                "observed_key_count": 10,
+                "value_schema": {
+                  "missingOrNullPercentage": 77.92,
+                  "properties": {
+                    "translation": {
+                      "missingOrNullPercentage": 19.09,
+                      "type": "string"
+                    },
+                    "translation_presence_state": {
+                      "type": "string"
+                    }
+                  },
+                  "type": "object"
+                },
+                "variant_id": "v1"
+              }
+            ],
+            "type": "object"
+          }
+        },
+        "total_documents": 551
+      }
+    },
+    "database_name": "card_games",
+    "total_collections": 2
+  },
+  "definitions": {
+    "subtrees": {
+      "sch_94d424826fee": {
+        "properties": {
+          "state": {
+            "type": "string"
+          },
+          "value": {
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "sch_5254d7e66bb2": {
+        "properties": {
+          "foreign_data_id": {
+            "type": "integer"
+          },
+          "multiverse_id": {
+            "missingOrNullPercentage": 8.71,
+            "type": "integer"
+          },
+          "name": {
+            "type": "string"
+          },
+          "text": {
+            "$schemaRef": "sch_94d424826fee"
+          },
+          "type": {
+            "$schemaRef": "sch_94d424826fee"
+          }
+        },
+        "type": "object"
+      },
+      "sch_8267e79d1c1a": {
+        "items": {
+          "$schemaRef": "sch_5254d7e66bb2"
+        },
+        "missingOrNullPercentage": 42.56,
+        "type": "array"
+      },
+      "sch_35c389e9888b": {
+        "properties": {
+          "artist": {
+            "type": "string"
+          },
+          "layout": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "number": {
+            "type": "string"
+          },
+          "uuid": {
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "sch_931a1839a96e": {
+        "items": {
+          "$schemaRef": "sch_35c389e9888b"
+        },
+        "type": "array"
+      }
+    }
+  },
+  "omissions": {
+    "count": 0,
+    "by_collection": {}
+  },
+  "validation": {
+    "budget_met": true,
+    "output_estimated_tokens": 3449,
+    "token_budget": 12000
+  },
+  "metrics": {
+    "source_covering_compact_bytes": 12796,
+    "output_compact_bytes": 8884,
+    "source_covering_estimated_tokens": 3967,
+    "expanded_covering_estimated_tokens": 4740,
+    "root_estimated_tokens_after_projection": 3572,
+    "output_estimated_tokens": 3449,
+    "omitted_paths": 0,
+    "subtree_definitions": 5,
+    "dynamic_key_groups": 7,
+    "exact_key_groups": 0,
+    "schema_references": 6,
+    "component_references": 0,
+    "template_references": 0,
+    "schema_nodes": 146,
+    "explicit_properties": 109
+  }
+}

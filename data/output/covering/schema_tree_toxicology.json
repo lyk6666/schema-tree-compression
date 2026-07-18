@@ -1,0 +1,598 @@
+{
+  "format": "schema-compression-profiles/covering",
+  "format_version": 1,
+  "profile": "covering",
+  "database_name": "toxicology",
+  "source_exact_sha256": "47fe655364769b40b93ec2b2e46cf54feacd04578d07a853f3f86345f4f78b9d",
+  "source_canonical_sha256": "ac67da5530d6e5be7f6f352097f889867ed47897bd6c9257129eb67745348c55",
+  "root": {
+    "collections": {
+      "molecular_components": {
+        "field_count": 6,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": false,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "atom": {
+            "missingOrNullPercentage": 50.3,
+            "properties": {
+              "atom_id": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "element": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "neighbors": {
+                "$schemaRef": "sch_d2b519afa64f"
+              },
+              "presence_state": {
+                "$schemaRef": "sch_55bd470a62fe"
+              }
+            },
+            "type": "object"
+          },
+          "bond": {
+            "missingOrNullPercentage": 49.35,
+            "properties": {
+              "bond_id": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "bond_type": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "bond_type_presence_state": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "endpoints": {
+                "$schemaRef": "sch_ebb75fd0f1ed"
+              }
+            },
+            "type": "object"
+          },
+          "component_type": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "molecule_id": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "source_db": {
+            "$schemaRef": "sch_55bd470a62fe"
+          }
+        },
+        "total_documents": 18267
+      },
+      "molecule_graphs": {
+        "field_count": 5,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": true,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "assay": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "label": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "interpretation": {
+                    "$schemaRef": "sch_55bd470a62fe"
+                  },
+                  "presence_state": {
+                    "$schemaRef": "sch_55bd470a62fe"
+                  },
+                  "value": {
+                    "$schemaRef": "sch_55bd470a62fe"
+                  }
+                },
+                "type": "object"
+              },
+              "supplemental_panel": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "presence_state": {
+                    "$schemaRef": "sch_55bd470a62fe"
+                  },
+                  "reason": {
+                    "$schemaRef": "sch_55bd470a62fe"
+                  }
+                },
+                "type": "object"
+              },
+              "tags": {
+                "items": {
+                  "type": "string"
+                },
+                "missingOrNullPercentage": 0.0,
+                "type": "array"
+              },
+              "views": {
+                "items": {
+                  "properties": {
+                    "assay_id": {
+                      "$schemaRef": "sch_55bd470a62fe"
+                    },
+                    "bonds_by_type": {
+                      "missingOrNullPercentage": 0.0,
+                      "properties": {
+                        "#": {
+                          "items": {
+                            "$schemaRef": "sch_3ed103d08040"
+                          },
+                          "missingOrNullPercentage": 98.76,
+                          "type": "array"
+                        },
+                        "-": {
+                          "items": {
+                            "$schemaRef": "sch_3ed103d08040"
+                          },
+                          "missingOrNullPercentage": 0.58,
+                          "type": "array"
+                        },
+                        "=": {
+                          "items": {
+                            "$schemaRef": "sch_3ed103d08040"
+                          },
+                          "missingOrNullPercentage": 15.16,
+                          "type": "array"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "label_presence_state": {
+                      "$schemaRef": "sch_55bd470a62fe"
+                    },
+                    "outcome_by_label": {
+                      "missingOrNullPercentage": 0.0,
+                      "properties": {
+                        "carcinogenic": {
+                          "missingOrNullPercentage": 55.56,
+                          "properties": {
+                            "presence_state": {
+                              "$schemaRef": "sch_55bd470a62fe"
+                            },
+                            "raw_label": {
+                              "$schemaRef": "sch_55bd470a62fe"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "non_carcinogenic": {
+                          "missingOrNullPercentage": 44.31,
+                          "properties": {
+                            "presence_state": {
+                              "$schemaRef": "sch_55bd470a62fe"
+                            },
+                            "raw_label": {
+                              "$schemaRef": "sch_55bd470a62fe"
+                            }
+                          },
+                          "type": "object"
+                        }
+                      },
+                      "type": "object"
+                    }
+                  },
+                  "type": "object"
+                },
+                "missingOrNullPercentage": 0.0,
+                "type": "array"
+              }
+            },
+            "type": "object"
+          },
+          "chemistry": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "adjacency_by_atom_id": {
+                "missingOrNullPercentage": 0.0,
+                "type": "object",
+                "dynamic_key": true,
+                "dynamic_key_format_version": 1,
+                "dynamic_keys": [
+                  {
+                    "key_pattern": "COMPOUND_ID",
+                    "key_regex": "^[A-Za-z][A-Za-z0-9]*[_-]\\d+(?:[_-]\\d+)*$",
+                    "variant_id": "v1",
+                    "example_keys": [
+                      "TR000_1",
+                      "TR207_13",
+                      "TR501_25"
+                    ],
+                    "observed_key_count": 9073,
+                    "pattern_coverage_percentage": 100.0,
+                    "structural_coverage_percentage": 99.58,
+                    "structural_similarity": 1.0,
+                    "source_key_hash": "a95091256e3db4d4b29d54e3cb8c34ac351ed2298cd4089a9fa887aad350ce44",
+                    "value_schema": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "bond_context": {
+                            "type": "object",
+                            "properties": {
+                              "connection_count": {
+                                "$schemaRef": "sch_33cae01c0fe5"
+                              },
+                              "presence_state": {
+                                "$schemaRef": "sch_55bd470a62fe"
+                              }
+                            },
+                            "missingOrNullPercentage": 0.0
+                          },
+                          "bond_id": {
+                            "$schemaRef": "sch_55bd470a62fe"
+                          },
+                          "neighbor": {
+                            "$schemaRef": "sch_c14bd781314d"
+                          },
+                          "neighbor_atom_id": {
+                            "$schemaRef": "sch_55bd470a62fe"
+                          }
+                        }
+                      },
+                      "missingOrNullPercentage": 98.09,
+                      "missingOrNullPercentageRange": [
+                        0.0,
+                        99.71
+                      ]
+                    }
+                  },
+                  {
+                    "key_pattern": "COMPOUND_ID",
+                    "key_regex": "^[A-Za-z][A-Za-z0-9]*[_-]\\d+(?:[_-]\\d+)*$",
+                    "variant_id": "v2",
+                    "example_keys": [
+                      "TR006_42",
+                      "TR285_41",
+                      "TR495_4"
+                    ],
+                    "observed_key_count": 38,
+                    "pattern_coverage_percentage": 100.0,
+                    "structural_coverage_percentage": 0.42,
+                    "structural_similarity": 1.0,
+                    "source_key_hash": "c960e3fb79d1c9465a81cf5d7cc37616893a2601fd0e72d7cab6799c4792af1d",
+                    "value_schema": {
+                      "type": "array",
+                      "items": {},
+                      "missingOrNullPercentage": 96.19,
+                      "missingOrNullPercentageRange": [
+                        0.0,
+                        99.7
+                      ]
+                    }
+                  }
+                ]
+              },
+              "component_presence": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "atoms": {
+                    "$schemaRef": "sch_55bd470a62fe"
+                  },
+                  "bonds": {
+                    "$schemaRef": "sch_55bd470a62fe"
+                  },
+                  "connected_pairs": {
+                    "$schemaRef": "sch_55bd470a62fe"
+                  },
+                  "label": {
+                    "$schemaRef": "sch_55bd470a62fe"
+                  }
+                },
+                "type": "object"
+              },
+              "composition": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "atom_total": {
+                    "$schemaRef": "sch_33cae01c0fe5"
+                  },
+                  "bond_total": {
+                    "$schemaRef": "sch_33cae01c0fe5"
+                  },
+                  "bond_type_total": {
+                    "$schemaRef": "sch_33cae01c0fe5"
+                  },
+                  "element_total": {
+                    "$schemaRef": "sch_33cae01c0fe5"
+                  }
+                },
+                "type": "object"
+              },
+              "elements_by_symbol": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "k": {
+                    "missingOrNullPercentage": 99.64,
+                    "properties": {
+                      "atom_count": {
+                        "$schemaRef": "sch_33cae01c0fe5"
+                      },
+                      "atoms": {
+                        "$schemaRef": "sch_0324ce4cdfce"
+                      },
+                      "presence_state": {
+                        "$schemaRef": "sch_55bd470a62fe"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "na": {
+                    "missingOrNullPercentage": 94.94,
+                    "properties": {
+                      "atom_count": {
+                        "$schemaRef": "sch_33cae01c0fe5"
+                      },
+                      "atoms": {
+                        "$schemaRef": "sch_0324ce4cdfce"
+                      },
+                      "presence_state": {
+                        "$schemaRef": "sch_55bd470a62fe"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "zn": {
+                    "missingOrNullPercentage": 99.61,
+                    "properties": {
+                      "atom_count": {
+                        "$schemaRef": "sch_33cae01c0fe5"
+                      },
+                      "atoms": {
+                        "$schemaRef": "sch_0324ce4cdfce"
+                      },
+                      "presence_state": {
+                        "$schemaRef": "sch_55bd470a62fe"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object",
+                "dynamic_key": true,
+                "dynamic_key_format_version": 1,
+                "dynamic_keys": [
+                  {
+                    "key_pattern": "CATEGORY",
+                    "key_regex": "^.+$",
+                    "variant_id": "v1",
+                    "example_keys": [
+                      "br",
+                      "i",
+                      "y"
+                    ],
+                    "observed_key_count": 15,
+                    "pattern_coverage_percentage": 100.0,
+                    "structural_coverage_percentage": 83.33,
+                    "structural_similarity": 1.0,
+                    "source_key_hash": "e823612a0f34d3e8527d871f1367a605798ca6d53cda117ee2df3f4185bfee37",
+                    "value_schema": {
+                      "type": "object",
+                      "properties": {
+                        "atom_count": {
+                          "$schemaRef": "sch_33cae01c0fe5"
+                        },
+                        "atoms": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "atom_id": {
+                                "$schemaRef": "sch_55bd470a62fe"
+                              },
+                              "element": {
+                                "$schemaRef": "sch_55bd470a62fe"
+                              },
+                              "element_presence_state": {
+                                "$schemaRef": "sch_55bd470a62fe"
+                              },
+                              "neighbors": {
+                                "$schemaRef": "sch_d2b519afa64f"
+                              }
+                            }
+                          },
+                          "missingOrNullPercentage": 0.0
+                        },
+                        "presence_state": {
+                          "$schemaRef": "sch_55bd470a62fe"
+                        }
+                      },
+                      "missingOrNullPercentage": 74.1,
+                      "missingOrNullPercentageRange": [
+                        0.87,
+                        99.53
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            "type": "object"
+          },
+          "identity": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "label": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "label_presence_state": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "molecule_id": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "source_db": {
+                "$schemaRef": "sch_55bd470a62fe"
+              }
+            },
+            "type": "object"
+          },
+          "provenance": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "source_columns": {
+                "items": {
+                  "type": "string"
+                },
+                "missingOrNullPercentage": 0.0,
+                "type": "array"
+              },
+              "source_tables": {
+                "items": {
+                  "type": "string"
+                },
+                "missingOrNullPercentage": 0.0,
+                "type": "array"
+              }
+            },
+            "type": "object"
+          }
+        },
+        "total_documents": 343
+      }
+    },
+    "database_name": "toxicology",
+    "total_collections": 2
+  },
+  "definitions": {
+    "subtrees": {
+      "sch_55bd470a62fe": {
+        "missingOrNullPercentage": 0.0,
+        "type": "string"
+      },
+      "sch_c14bd781314d": {
+        "missingOrNullPercentage": 0.0,
+        "properties": {
+          "atom_id": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "element": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "element_presence_state": {
+            "$schemaRef": "sch_55bd470a62fe"
+          }
+        },
+        "type": "object"
+      },
+      "sch_5d34f4ecddd1": {
+        "properties": {
+          "atom": {
+            "$schemaRef": "sch_c14bd781314d"
+          },
+          "atom_id": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "bond_id": {
+            "$schemaRef": "sch_55bd470a62fe"
+          }
+        },
+        "type": "object"
+      },
+      "sch_d2b519afa64f": {
+        "items": {
+          "$schemaRef": "sch_5d34f4ecddd1"
+        },
+        "missingOrNullPercentage": 0.0,
+        "type": "array"
+      },
+      "sch_2f02d6554444": {
+        "properties": {
+          "atom": {
+            "$schemaRef": "sch_c14bd781314d"
+          },
+          "atom_id": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "paired_atom": {
+            "$schemaRef": "sch_c14bd781314d"
+          },
+          "paired_atom_id": {
+            "$schemaRef": "sch_55bd470a62fe"
+          }
+        },
+        "type": "object"
+      },
+      "sch_ebb75fd0f1ed": {
+        "items": {
+          "$schemaRef": "sch_2f02d6554444"
+        },
+        "missingOrNullPercentage": 0.0,
+        "type": "array"
+      },
+      "sch_3ed103d08040": {
+        "properties": {
+          "bond_id": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "bond_type": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "bond_type_presence_state": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "endpoints": {
+            "$schemaRef": "sch_ebb75fd0f1ed"
+          }
+        },
+        "type": "object"
+      },
+      "sch_33cae01c0fe5": {
+        "type": "integer",
+        "missingOrNullPercentage": 0.0
+      },
+      "sch_47a5b2e88221": {
+        "properties": {
+          "atom_id": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "element": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "element_presence_state": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "neighbors": {
+            "items": {},
+            "missingOrNullPercentage": 0.0,
+            "type": "array"
+          }
+        },
+        "type": "object"
+      },
+      "sch_0324ce4cdfce": {
+        "items": {
+          "$schemaRef": "sch_47a5b2e88221"
+        },
+        "missingOrNullPercentage": 0.0,
+        "type": "array"
+      }
+    }
+  },
+  "validation": {
+    "coverage_passed": true,
+    "coverage_error_count": 0,
+    "coverage_errors": []
+  },
+  "metrics": {
+    "source_compact_bytes": 6373963,
+    "output_compact_bytes": 8895,
+    "source_estimated_tokens": 2114338,
+    "output_estimated_tokens": 2843,
+    "dynamic_key_groups": 3,
+    "generalized_key_count": 9126,
+    "subtree_definitions": 10,
+    "exact_key_groups": 0,
+    "schema_references": 59,
+    "component_references": 0,
+    "template_references": 0,
+    "schema_nodes": 96,
+    "explicit_properties": 73
+  }
+}

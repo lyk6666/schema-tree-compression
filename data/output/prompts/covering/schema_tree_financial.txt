@@ -1,0 +1,1341 @@
+database financial
+profile covering
+collection account_ledgers
+  _id -> @sch_55bd470a62fe
+  _provenance:object
+    source_keys:object
+      account_id -> @sch_33cae01c0fe5
+      district_id -> @sch_33cae01c0fe5
+    source_tables -> @sch_e51b33f821ec
+  cashflow:object
+    activity_by_month:object
+      1993-05:object [missing=89.37%]
+        credit_amount -> @sch_33cae01c0fe5
+        ending_balance -> @sch_33cae01c0fe5
+        entries:array
+          []:object
+            amount -> @sch_33cae01c0fe5
+            balance_after -> @sch_33cae01c0fe5
+            counterparty:object
+              account:object
+                presence_state -> @sch_55bd470a62fe
+                value:integer [missing=81.71%]
+              bank:object
+                presence_state -> @sch_55bd470a62fe
+                value:string [missing=82.29%]
+            date -> @sch_55bd470a62fe
+            flow:object
+              k_symbol:object
+                presence_state -> @sch_55bd470a62fe
+                value:string [missing=86.29%]
+              operation:object
+                presence_state -> @sch_55bd470a62fe
+                value:string [missing=2.86%]
+              type -> @sch_55bd470a62fe
+            transaction_id -> @sch_33cae01c0fe5
+        entry_count -> @sch_33cae01c0fe5
+        entry_sample_limit -> @sch_33cae01c0fe5
+        operations_by_symbol:object
+          PREVOD_NA_UCET::POJISTNE:object [missing=96.55%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions -> @sch_6b1580f5ed3f
+            transaction_count -> @sch_33cae01c0fe5
+          PREVOD_NA_UCET::SIPO:object [missing=89.66%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions -> @sch_6b1580f5ed3f
+            transaction_count -> @sch_33cae01c0fe5
+          PREVOD_NA_UCET::_:object [missing=93.1%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions -> @sch_6b1580f5ed3f
+            transaction_count -> @sch_33cae01c0fe5
+          PREVOD_Z_UCTU::DUCHOD:object [missing=81.52%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions -> @sch_d54721c3ef9c
+            transaction_count -> @sch_33cae01c0fe5
+          PREVOD_Z_UCTU::no_symbol:object [missing=84.62%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions -> @sch_dcd2595f2bac
+            transaction_count -> @sch_33cae01c0fe5
+          VKLAD::no_symbol:object [missing=30.48%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions -> @sch_2a69b034bb61
+            transaction_count -> @sch_33cae01c0fe5
+          VYBER::SLUZBY:object [missing=84.31%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions -> @sch_49abd73c5d1b
+            transaction_count -> @sch_33cae01c0fe5
+          VYBER::no_symbol:object [missing=55.77%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions:array
+              []:object
+                amount -> @sch_33cae01c0fe5
+                balance_after -> @sch_33cae01c0fe5
+                counterparty:object
+                  account:object
+                    presence_state -> @sch_55bd470a62fe
+                    value:integer [missing=97.62%]
+                  bank -> @sch_e8da5c49f930
+                date -> @sch_55bd470a62fe
+                flow -> @sch_f5d9cf42aca2
+                transaction_id -> @sch_33cae01c0fe5
+            transaction_count -> @sch_33cae01c0fe5
+          no_operation::UROK:object [missing=33.33%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions -> @sch_830e5a0e2a1d
+            transaction_count -> @sch_33cae01c0fe5
+        presence_state -> @sch_55bd470a62fe
+        withdrawal_amount -> @sch_33cae01c0fe5
+      <YYYY-MM#v1>:object [missing=82.55%]
+        credit_amount -> @sch_33cae01c0fe5
+        ending_balance -> @sch_33cae01c0fe5
+        entries:array
+          []:object
+            amount -> @sch_33cae01c0fe5
+            balance_after -> @sch_33cae01c0fe5
+            counterparty:object
+              account:object
+                presence_state -> @sch_55bd470a62fe
+                value:integer [missing=63.97%]
+              bank:object
+                presence_state -> @sch_55bd470a62fe
+                value:string [missing=65.83%]
+            date -> @sch_55bd470a62fe
+            flow:object
+              k_symbol:object
+                presence_state -> @sch_55bd470a62fe
+                value:string [missing=70.46%]
+              operation:object
+                presence_state -> @sch_55bd470a62fe
+                value:string [missing=2.37%]
+              type -> @sch_55bd470a62fe
+            transaction_id -> @sch_33cae01c0fe5
+        entry_count -> @sch_33cae01c0fe5
+        entry_sample_limit -> @sch_33cae01c0fe5
+        operations_by_symbol:object
+          PREVOD_NA_UCET::UVER:object [missing=86.78%;presence=14.75%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions -> @sch_6b1580f5ed3f
+            transaction_count -> @sch_33cae01c0fe5
+          VYBER::SANKC__UROK:object [missing=97.93%;presence=21.31%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions -> @sch_6b1580f5ed3f
+            transaction_count -> @sch_33cae01c0fe5
+          VYBER::SIPO:object [missing=98.47%;presence=13.11%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions -> @sch_6b1580f5ed3f
+            transaction_count -> @sch_33cae01c0fe5
+          VYBER::SLUZBY:object [missing=42.07%;presence=34.43%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions -> @sch_6b1580f5ed3f
+            transaction_count -> @sch_33cae01c0fe5
+          VYBER::_:object [missing=98.61%;presence=6.56%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions -> @sch_6b1580f5ed3f
+            transaction_count -> @sch_33cae01c0fe5
+          VYBER_KARTOU::no_symbol:object [missing=97.76%;presence=9.84%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions -> @sch_6b1580f5ed3f
+            transaction_count -> @sch_33cae01c0fe5
+          <DELIMITED_KEY#v1>:object [missing=65.98%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions:array
+              []:object
+                amount -> @sch_33cae01c0fe5
+                balance_after -> @sch_33cae01c0fe5
+                counterparty:object
+                  account:object
+                    presence_state -> @sch_55bd470a62fe
+                    value:integer|null [missing=33.82%]
+                  bank:object
+                    presence_state -> @sch_55bd470a62fe
+                    value:null|string [missing=42.2%]
+                date -> @sch_55bd470a62fe
+                flow:object
+                  k_symbol:object
+                    presence_state -> @sch_55bd470a62fe
+                    value:null|string [missing=36.48%]
+                  operation:object
+                    presence_state -> @sch_55bd470a62fe
+                    value:null|string [missing=9.59%]
+                  type -> @sch_55bd470a62fe
+                transaction_id -> @sch_33cae01c0fe5
+            transaction_count -> @sch_33cae01c0fe5
+          <DELIMITED_KEY#v2>:object [missing=86.88%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions -> @sch_6b1580f5ed3f
+            transaction_count -> @sch_33cae01c0fe5
+        presence_state -> @sch_55bd470a62fe
+        withdrawal_amount -> @sch_33cae01c0fe5
+      <YYYY-MM#v2>:object [missing=85.42%]
+        credit_amount -> @sch_33cae01c0fe5
+        ending_balance -> @sch_33cae01c0fe5
+        entries:array
+          []:object
+            amount -> @sch_33cae01c0fe5
+            balance_after -> @sch_33cae01c0fe5
+            counterparty:object
+              account:object
+                presence_state -> @sch_55bd470a62fe
+                value:integer [missing=69.19%]
+              bank:object
+                presence_state -> @sch_55bd470a62fe
+                value:string [missing=71.39%]
+            date -> @sch_55bd470a62fe
+            flow:object
+              k_symbol:object
+                presence_state -> @sch_55bd470a62fe
+                value:string [missing=76.28%]
+              operation:object
+                presence_state -> @sch_55bd470a62fe
+                value:string [missing=1.75%]
+              type -> @sch_55bd470a62fe
+            transaction_id -> @sch_33cae01c0fe5
+        entry_count -> @sch_33cae01c0fe5
+        entry_sample_limit -> @sch_33cae01c0fe5
+        operations_by_symbol:object
+          PREVOD_NA_UCET::POJISTNE:object [missing=87.5%;presence=88.89%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions -> @sch_d54721c3ef9c
+            transaction_count -> @sch_33cae01c0fe5
+          PREVOD_NA_UCET::SIPO:object [missing=56.83%;presence=88.89%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions -> @sch_d54721c3ef9c
+            transaction_count -> @sch_33cae01c0fe5
+          PREVOD_NA_UCET::UVER:object [missing=97.34%;presence=77.78%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions:array
+              []:object
+                amount:integer [presence=14.29%]
+                balance_after:integer [presence=14.29%]
+                counterparty:object [presence=14.29%]
+                  account -> @sch_1ce7ed1363cd
+                  bank -> @sch_987876124ad8
+                date:string [presence=14.29%]
+                flow:object [presence=14.29%]
+                  k_symbol -> @sch_987876124ad8
+                  operation -> @sch_987876124ad8
+                  type -> @sch_55bd470a62fe
+                transaction_id:integer [presence=14.29%]
+            transaction_count -> @sch_33cae01c0fe5
+          PREVOD_NA_UCET::_:object [missing=80.51%;presence=88.89%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions -> @sch_d54721c3ef9c
+            transaction_count -> @sch_33cae01c0fe5
+          PREVOD_NA_UCET::no_symbol:object [missing=97.28%;presence=55.56%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions:array
+              []:object
+                amount:integer [presence=80.0%]
+                balance_after:integer [presence=80.0%]
+                counterparty:object [presence=80.0%]
+                  account -> @sch_1ce7ed1363cd
+                  bank -> @sch_987876124ad8
+                date:string [presence=80.0%]
+                flow:object [presence=80.0%]
+                  k_symbol -> @sch_ad64c5049361
+                  operation -> @sch_987876124ad8
+                  type -> @sch_55bd470a62fe
+                transaction_id:integer [presence=80.0%]
+            transaction_count -> @sch_33cae01c0fe5
+          PREVOD_Z_UCTU::DUCHOD:object [missing=82.39%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions -> @sch_d54721c3ef9c
+            transaction_count -> @sch_33cae01c0fe5
+          PREVOD_Z_UCTU::no_symbol:object [missing=78.4%;presence=88.89%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions:array
+              []:object
+                amount -> @sch_33cae01c0fe5
+                balance_after -> @sch_33cae01c0fe5
+                counterparty -> @sch_d8da9c1725cc
+                date -> @sch_55bd470a62fe
+                flow -> @sch_6b55b464e274
+                transaction_id -> @sch_33cae01c0fe5
+            transaction_count -> @sch_33cae01c0fe5
+          VKLAD::no_symbol:object [missing=32.34%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions:array
+              []:object
+                amount -> @sch_33cae01c0fe5
+                balance_after -> @sch_33cae01c0fe5
+                counterparty -> @sch_c6747296fc4f
+                date -> @sch_55bd470a62fe
+                flow -> @sch_6b55b464e274
+                transaction_id -> @sch_33cae01c0fe5
+            transaction_count -> @sch_33cae01c0fe5
+          VYBER::SANKC__UROK:object [missing=98.57%;presence=22.22%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions -> @sch_6b1580f5ed3f
+            transaction_count -> @sch_33cae01c0fe5
+          VYBER::SIPO:object [missing=98.12%;presence=77.78%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions:array
+              []:object
+                amount:integer [presence=42.86%]
+                balance_after:integer [presence=42.86%]
+                counterparty:object [presence=42.86%]
+                  account -> @sch_1ce7ed1363cd
+                  bank -> @sch_ad64c5049361
+                date:string [presence=42.86%]
+                flow:object [presence=42.86%]
+                  k_symbol -> @sch_987876124ad8
+                  operation -> @sch_987876124ad8
+                  type -> @sch_55bd470a62fe
+                transaction_id:integer [presence=42.86%]
+            transaction_count -> @sch_33cae01c0fe5
+          VYBER::SLUZBY:object [missing=38.74%;presence=88.89%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions:array
+              []:object
+                amount:integer [presence=12.5%]
+                balance_after:integer [presence=12.5%]
+                counterparty:object [presence=12.5%]
+                  account -> @sch_ad64c5049361
+                  bank -> @sch_ad64c5049361
+                date:string [presence=12.5%]
+                flow:object [presence=12.5%]
+                  k_symbol -> @sch_987876124ad8
+                  operation -> @sch_987876124ad8
+                  type -> @sch_55bd470a62fe
+                transaction_id:integer [presence=12.5%]
+            transaction_count -> @sch_33cae01c0fe5
+          VYBER::_:object [missing=98.98%;presence=66.67%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions:array
+              []:object
+                amount:integer [presence=50.0%]
+                balance_after:integer [presence=50.0%]
+                counterparty:object [presence=50.0%]
+                  account -> @sch_1ce7ed1363cd
+                  bank -> @sch_ad64c5049361
+                date:string [presence=50.0%]
+                flow:object [presence=50.0%]
+                  k_symbol -> @sch_987876124ad8
+                  operation -> @sch_987876124ad8
+                  type -> @sch_55bd470a62fe
+                transaction_id:integer [presence=50.0%]
+            transaction_count -> @sch_33cae01c0fe5
+          VYBER::no_symbol:object [missing=24.54%;presence=88.89%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions:array
+              []:object
+                amount -> @sch_33cae01c0fe5
+                balance_after -> @sch_33cae01c0fe5
+                counterparty:object
+                  account:object
+                    presence_state -> @sch_55bd470a62fe
+                    value:integer [missing=94.19%]
+                  bank -> @sch_ad64c5049361
+                date -> @sch_55bd470a62fe
+                flow -> @sch_6b55b464e274
+                transaction_id -> @sch_33cae01c0fe5
+            transaction_count -> @sch_33cae01c0fe5
+          VYBER_KARTOU::no_symbol:object [missing=96.81%;presence=44.44%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions:array
+              []:object
+                amount:integer [presence=75.0%]
+                balance_after:integer [presence=75.0%]
+                counterparty:object [presence=75.0%]
+                  account -> @sch_1ce7ed1363cd
+                  bank -> @sch_ad64c5049361
+                date:string [presence=75.0%]
+                flow:object [presence=75.0%]
+                  k_symbol -> @sch_ad64c5049361
+                  operation -> @sch_987876124ad8
+                  type -> @sch_55bd470a62fe
+                transaction_id:integer [presence=75.0%]
+            transaction_count -> @sch_33cae01c0fe5
+          no_operation::UROK:object [missing=17.21%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions:array
+              []:object
+                amount:integer [presence=77.78%]
+                balance_after:integer [presence=77.78%]
+                counterparty:object [presence=77.78%]
+                  account -> @sch_ad64c5049361
+                  bank -> @sch_ad64c5049361
+                date:string [presence=77.78%]
+                flow:object [presence=77.78%]
+                  k_symbol -> @sch_987876124ad8
+                  operation -> @sch_ad64c5049361
+                  type -> @sch_55bd470a62fe
+                transaction_id:integer [presence=77.78%]
+            transaction_count -> @sch_33cae01c0fe5
+        presence_state -> @sch_55bd470a62fe
+        withdrawal_amount -> @sch_33cae01c0fe5
+    component_presence:object
+      cards -> @sch_55bd470a62fe
+      loan -> @sch_55bd470a62fe
+      standing_orders -> @sch_55bd470a62fe
+      transactions -> @sch_55bd470a62fe
+    monthly_flows:array
+      []:object
+        credit_amount -> @sch_33cae01c0fe5
+        month -> @sch_55bd470a62fe
+        operations_by_symbol:object
+          PREVOD_NA_UCET::POJISTNE:object [missing=99.37%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions -> @sch_d54721c3ef9c
+            transaction_count -> @sch_33cae01c0fe5
+          PREVOD_NA_UCET::SIPO:object [missing=96.64%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions -> @sch_d54721c3ef9c
+            transaction_count -> @sch_33cae01c0fe5
+          PREVOD_NA_UCET::UVER -> @sch_588e1b188ff9
+          PREVOD_NA_UCET::_:object [missing=98.38%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions -> @sch_d54721c3ef9c
+            transaction_count -> @sch_33cae01c0fe5
+          PREVOD_NA_UCET::no_symbol:object [missing=99.93%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions -> @sch_dcd2595f2bac
+            transaction_count -> @sch_33cae01c0fe5
+          PREVOD_Z_UCTU::DUCHOD:object [missing=85.7%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions -> @sch_d54721c3ef9c
+            transaction_count -> @sch_33cae01c0fe5
+          PREVOD_Z_UCTU::no_symbol:object [missing=85.18%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions -> @sch_dcd2595f2bac
+            transaction_count -> @sch_33cae01c0fe5
+          VKLAD::no_symbol:object [missing=28.06%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions -> @sch_2a69b034bb61
+            transaction_count -> @sch_33cae01c0fe5
+          VYBER::SANKC__UROK:object [missing=99.95%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions -> @sch_6b1580f5ed3f
+            transaction_count -> @sch_33cae01c0fe5
+          VYBER::SIPO:object [missing=99.78%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions -> @sch_0031c41933f2
+            transaction_count -> @sch_33cae01c0fe5
+          VYBER::SLUZBY:object [missing=89.55%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions -> @sch_49abd73c5d1b
+            transaction_count -> @sch_33cae01c0fe5
+          VYBER::_ -> @sch_588e1b188ff9
+          VYBER::no_symbol:object [missing=53.08%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions:array
+              []:object
+                amount -> @sch_33cae01c0fe5
+                balance_after -> @sch_33cae01c0fe5
+                counterparty:object
+                  account:object
+                    presence_state -> @sch_55bd470a62fe
+                    value:integer [missing=98.74%]
+                  bank -> @sch_e8da5c49f930
+                date -> @sch_55bd470a62fe
+                flow -> @sch_f5d9cf42aca2
+                transaction_id -> @sch_33cae01c0fe5
+            transaction_count -> @sch_33cae01c0fe5
+          no_operation::UROK:object [missing=29.32%]
+            amount_total -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            sample_transactions -> @sch_830e5a0e2a1d
+            transaction_count -> @sch_33cae01c0fe5
+        presence_state -> @sch_55bd470a62fe
+        withdrawal_amount -> @sch_33cae01c0fe5
+  district_context:object
+    avg_salary -> @sch_33cae01c0fe5
+    crime:object
+      current -> @sch_1ce7ed1363cd
+      prior:object
+        presence_state -> @sch_55bd470a62fe
+        value:integer [missing=1.2%]
+    district_id -> @sch_33cae01c0fe5
+    entrepreneur_rate -> @sch_33cae01c0fe5
+    name -> @sch_55bd470a62fe
+    population -> @sch_55bd470a62fe
+    region -> @sch_55bd470a62fe
+    unemployment:object
+      current -> @sch_7238bf19aa37
+      prior:object
+        presence_state -> @sch_55bd470a62fe
+        value:number [missing=1.2%]
+  identity:object
+    account_id -> @sch_33cae01c0fe5
+    account_presence_state -> @sch_55bd470a62fe
+    opened_on -> @sch_987876124ad8
+    service_plan:object
+      frequency -> @sch_55bd470a62fe
+      frequency_key -> @sch_55bd470a62fe
+      presence_state -> @sch_55bd470a62fe
+    source_db -> @sch_55bd470a62fe
+  ledger:object
+    account_id -> @sch_33cae01c0fe5
+    balance_snapshot:object
+      first -> @sch_33cae01c0fe5
+      latest -> @sch_33cae01c0fe5
+      maximum -> @sch_33cae01c0fe5
+      minimum -> @sch_33cae01c0fe5
+      presence_state -> @sch_55bd470a62fe
+    district_id -> @sch_33cae01c0fe5
+    standing_order_count -> @sch_33cae01c0fe5
+    standing_orders_by_symbol:object
+      <CATEGORY#v1>:array [missing=72.34%]
+        []:object
+          account_to -> @sch_33cae01c0fe5
+          amount -> @sch_390c5df8ba28
+          bank_to -> @sch_55bd470a62fe
+          order_id -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+    transaction_count -> @sch_33cae01c0fe5
+  loan:object
+    contract:object
+      amount:integer [missing=84.6%]
+      duration_months:integer [missing=84.6%]
+      loan_id:integer [missing=84.8%]
+      opened_on:string [missing=84.6%]
+      presence_state -> @sch_55bd470a62fe
+      scheduled_payment:number [missing=84.6%]
+      status:string [missing=84.8%]
+      status_bucket -> @sch_55bd470a62fe
+    observed_loan_flows:object
+      presence_state -> @sch_55bd470a62fe
+      transactions_by_month:object
+        <YYYY-MM#v1>:object [missing=95.37%]
+          credit_amount -> @sch_33cae01c0fe5
+          ending_balance -> @sch_33cae01c0fe5
+          entries -> @sch_d54721c3ef9c
+          entry_count -> @sch_33cae01c0fe5
+          entry_sample_limit -> @sch_33cae01c0fe5
+          operations_by_symbol:object
+            PREVOD_NA_UCET::UVER:object
+              amount_total -> @sch_33cae01c0fe5
+              presence_state -> @sch_55bd470a62fe
+              sample_transactions -> @sch_d54721c3ef9c
+              transaction_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          withdrawal_amount -> @sch_33cae01c0fe5
+        <YYYY-MM#v2>:object [missing=95.02%]
+          credit_amount -> @sch_33cae01c0fe5
+          ending_balance -> @sch_33cae01c0fe5
+          entries -> @sch_6b1580f5ed3f
+          entry_count -> @sch_33cae01c0fe5
+          entry_sample_limit -> @sch_33cae01c0fe5
+          operations_by_symbol:object
+            PREVOD_NA_UCET::UVER:object
+              amount_total -> @sch_33cae01c0fe5
+              presence_state -> @sch_55bd470a62fe
+              sample_transactions -> @sch_6b1580f5ed3f
+              transaction_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          withdrawal_amount -> @sch_33cae01c0fe5
+    repayment_schedule:object
+      by_due_month:object
+        <YYYY-MM#v1>:object [missing=95.35%]
+          contract_status_bucket -> @sch_55bd470a62fe
+          installment_index -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          scheduled_payment -> @sch_390c5df8ba28
+          scheduled_principal_remaining -> @sch_390c5df8ba28
+      presence_state -> @sch_55bd470a62fe
+  party_graph:object
+    dispositions -> @sch_cd391462927b
+    members_by_role:object
+      DISPONENT:array [missing=80.2%]
+        [] -> @sch_4ffe023d5e39
+      OWNER -> @sch_cd391462927b
+    presence_state -> @sch_55bd470a62fe
+  risk_tags -> @sch_e51b33f821ec
+  timeline:object
+    events_by_month:object
+      1998-12:array [missing=98.87%]
+        []:object
+          card_type -> @sch_55bd470a62fe
+          date -> @sch_55bd470a62fe
+          disposition_type -> @sch_55bd470a62fe
+          event_type -> @sch_55bd470a62fe
+          source:object
+            card_id -> @sch_33cae01c0fe5
+            table -> @sch_55bd470a62fe
+      standing-order-rules:array [missing=16.8%]
+        []:object
+          amount -> @sch_390c5df8ba28
+          event_type -> @sch_55bd470a62fe
+          source:object
+            order_id -> @sch_33cae01c0fe5
+            table -> @sch_55bd470a62fe
+          symbol -> @sch_55bd470a62fe
+      <YYYY-MM#v1>:array [missing=82.65%]
+        []:object
+          amount:integer [missing=97.23%;presence=80.28%]
+          amount_total -> @sch_d26ee5058c1b
+          card_type:string [missing=94.98%;presence=70.42%]
+          date -> @sch_55bd470a62fe
+          disposition_type:string [missing=94.98%;presence=70.42%]
+          event_type -> @sch_55bd470a62fe
+          loan_status:string [missing=97.23%;presence=80.28%]
+          sample_transactions:array [missing=11.98%]
+            []:object
+              amount -> @sch_33cae01c0fe5
+              balance_after -> @sch_33cae01c0fe5
+              counterparty:object
+                account:object
+                  presence_state -> @sch_55bd470a62fe
+                  value:integer [missing=64.88%]
+                bank:object
+                  presence_state -> @sch_55bd470a62fe
+                  value:string [missing=66.77%]
+              date -> @sch_55bd470a62fe
+              flow:object
+                k_symbol:object
+                  presence_state -> @sch_55bd470a62fe
+                  value:string [missing=71.42%]
+                operation:object
+                  presence_state -> @sch_55bd470a62fe
+                  value:string [missing=2.3%]
+                type -> @sch_55bd470a62fe
+              transaction_id -> @sch_33cae01c0fe5
+          source:object
+            account_id:integer [missing=90.06%;presence=84.51%]
+            card_id:integer [missing=94.98%;presence=70.42%]
+            loan_id:integer [missing=97.23%;presence=80.28%]
+            sample_limit -> @sch_d26ee5058c1b
+            table -> @sch_55bd470a62fe
+            transaction_count -> @sch_d26ee5058c1b
+    opened_on -> @sch_55bd470a62fe
+collection counterparty_flow_profiles
+  _id -> @sch_55bd470a62fe
+  counterparty:object
+    bank_key -> @sch_55bd470a62fe
+    bank_presence_state -> @sch_55bd470a62fe
+  flow_presence -> @sch_55bd470a62fe
+  flows_by_symbol:object
+    LEASING:object [missing=13.33%]
+      amount_total -> @sch_390c5df8ba28
+      flow_count -> @sch_33cae01c0fe5
+      presence_state -> @sch_55bd470a62fe
+      sample_edges:array
+        []:object
+          account_id -> @sch_33cae01c0fe5
+          amount -> @sch_390c5df8ba28
+          counterparty_account -> @sch_1ce7ed1363cd
+          date -> @sch_8738ab7a5560
+          operation -> @sch_55bd470a62fe
+          source_table -> @sch_55bd470a62fe
+          symbol -> @sch_55bd470a62fe
+          transaction_id -> @sch_8738ab7a5560
+      source_tables -> @sch_e51b33f821ec
+    no_symbol:object
+      amount_total -> @sch_390c5df8ba28
+      flow_count -> @sch_33cae01c0fe5
+      presence_state -> @sch_55bd470a62fe
+      sample_edges:array
+        []:object
+          account_id -> @sch_33cae01c0fe5
+          amount -> @sch_33cae01c0fe5
+          counterparty_account:object
+            presence_state -> @sch_55bd470a62fe
+            value:integer [missing=6.67%]
+          date -> @sch_55bd470a62fe
+          operation -> @sch_55bd470a62fe
+          source_table -> @sch_55bd470a62fe
+          symbol -> @sch_8738ab7a5560
+          transaction_id -> @sch_33cae01c0fe5
+      source_tables -> @sch_e51b33f821ec
+    <CATEGORY#v1>:object [missing=39.38%]
+      amount_total -> @sch_390c5df8ba28
+      flow_count -> @sch_33cae01c0fe5
+      presence_state -> @sch_55bd470a62fe
+      sample_edges:array
+        []:object
+          account_id -> @sch_33cae01c0fe5
+          amount -> @sch_33cae01c0fe5
+          counterparty_account:object
+            presence_state -> @sch_55bd470a62fe
+            value:integer|null [missing=37.69%]
+          date -> @sch_55bd470a62fe
+          operation:null|string [missing=12.5%]
+          source_table -> @sch_55bd470a62fe
+          symbol -> @sch_55bd470a62fe
+          transaction_id -> @sch_33cae01c0fe5
+      source_tables -> @sch_e51b33f821ec
+  monthly_flow_index:object
+    1993-01:object [missing=40.0%]
+      operations_by_symbol:object
+        PREVOD_Z_UCTU::DUCHOD:object [missing=25.0%]
+          amount_total -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sample_transactions -> @sch_d54721c3ef9c
+          transaction_count -> @sch_33cae01c0fe5
+        PREVOD_Z_UCTU::no_symbol:object [missing=77.78%]
+          amount_total -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sample_transactions -> @sch_dcd2595f2bac
+          transaction_count -> @sch_33cae01c0fe5
+        VKLAD::no_symbol:object [missing=85.71%]
+          amount_total -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sample_transactions -> @sch_2a69b034bb61
+          transaction_count -> @sch_33cae01c0fe5
+        VYBER::no_symbol:object [missing=85.71%]
+          amount_total -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sample_transactions -> @sch_6b1580f5ed3f
+          transaction_count -> @sch_33cae01c0fe5
+        no_operation::UROK:object [missing=85.71%]
+          amount_total -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sample_transactions -> @sch_830e5a0e2a1d
+          transaction_count -> @sch_33cae01c0fe5
+      presence_state -> @sch_55bd470a62fe
+    1993-02:object [missing=6.67%]
+      operations_by_symbol:object
+        PREVOD_NA_UCET::SIPO -> @sch_22ba026981fb
+        PREVOD_Z_UCTU::DUCHOD:object [missing=28.57%]
+          amount_total -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sample_transactions -> @sch_d54721c3ef9c
+          transaction_count -> @sch_33cae01c0fe5
+        PREVOD_Z_UCTU::no_symbol -> @sch_5d88518ca54b
+        VKLAD::no_symbol -> @sch_14052d6bf4a8
+        VYBER::SLUZBY -> @sch_c43af6deb427
+        VYBER::no_symbol -> @sch_14052d6bf4a8
+        no_operation::UROK -> @sch_14052d6bf4a8
+      presence_state -> @sch_55bd470a62fe
+    1993-03:object [missing=6.67%]
+      operations_by_symbol:object
+        PREVOD_NA_UCET::POJISTNE -> @sch_35ff758f1c89
+        PREVOD_NA_UCET::SIPO -> @sch_22ba026981fb
+        PREVOD_NA_UCET::_ -> @sch_1b18fa00cf2a
+        PREVOD_Z_UCTU::DUCHOD:object [missing=7.14%]
+          amount_total -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sample_transactions -> @sch_d54721c3ef9c
+          transaction_count -> @sch_33cae01c0fe5
+        PREVOD_Z_UCTU::no_symbol -> @sch_5d88518ca54b
+        VKLAD::no_symbol -> @sch_14052d6bf4a8
+        VYBER::SLUZBY -> @sch_c43af6deb427
+        VYBER::no_symbol -> @sch_14052d6bf4a8
+        no_operation::UROK -> @sch_14052d6bf4a8
+      presence_state -> @sch_55bd470a62fe
+    1993-04:object
+      operations_by_symbol:object
+        PREVOD_NA_UCET::POJISTNE -> @sch_35ff758f1c89
+        PREVOD_NA_UCET::SIPO -> @sch_35ff758f1c89
+        PREVOD_NA_UCET::_ -> @sch_1b18fa00cf2a
+        PREVOD_Z_UCTU::DUCHOD -> @sch_4608866b8708
+        PREVOD_Z_UCTU::no_symbol -> @sch_f0a418c72fca
+        VKLAD::no_symbol -> @sch_de9383fd605e
+        VYBER::SLUZBY -> @sch_de881c8d8062
+        VYBER::no_symbol -> @sch_41dc1b18b676
+        no_operation::UROK -> @sch_de9383fd605e
+      presence_state -> @sch_55bd470a62fe
+    1993-05:object
+      operations_by_symbol:object
+        PREVOD_NA_UCET::POJISTNE:object [missing=60.0%]
+          amount_total -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sample_transactions -> @sch_d54721c3ef9c
+          transaction_count -> @sch_33cae01c0fe5
+        PREVOD_NA_UCET::SIPO:object [missing=46.67%]
+          amount_total -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sample_transactions -> @sch_d54721c3ef9c
+          transaction_count -> @sch_33cae01c0fe5
+        PREVOD_NA_UCET::_:object [missing=57.14%]
+          amount_total -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sample_transactions -> @sch_d54721c3ef9c
+          transaction_count -> @sch_33cae01c0fe5
+        PREVOD_NA_UCET::no_symbol:object [missing=71.43%]
+          amount_total -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sample_transactions -> @sch_dcd2595f2bac
+          transaction_count -> @sch_33cae01c0fe5
+        PREVOD_Z_UCTU::DUCHOD -> @sch_4608866b8708
+        PREVOD_Z_UCTU::no_symbol -> @sch_f0a418c72fca
+        VKLAD::no_symbol -> @sch_de9383fd605e
+        VYBER::SIPO -> @sch_4bde329e0fea
+        VYBER::SLUZBY -> @sch_de9383fd605e
+        VYBER::_ -> @sch_4bde329e0fea
+        VYBER::no_symbol -> @sch_41dc1b18b676
+        no_operation::UROK -> @sch_de9383fd605e
+      presence_state -> @sch_55bd470a62fe
+    1993-06:object
+      operations_by_symbol:object
+        PREVOD_NA_UCET::POJISTNE:object [missing=42.86%]
+          amount_total -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sample_transactions -> @sch_d54721c3ef9c
+          transaction_count -> @sch_33cae01c0fe5
+        PREVOD_NA_UCET::SIPO -> @sch_4608866b8708
+        PREVOD_NA_UCET::_ -> @sch_4608866b8708
+        PREVOD_NA_UCET::no_symbol:object [missing=64.29%]
+          amount_total -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sample_transactions -> @sch_6b1580f5ed3f
+          transaction_count -> @sch_33cae01c0fe5
+        PREVOD_Z_UCTU::DUCHOD -> @sch_4608866b8708
+        PREVOD_Z_UCTU::no_symbol -> @sch_f0a418c72fca
+        VKLAD::no_symbol -> @sch_de9383fd605e
+        VYBER::SANKC__UROK -> @sch_de881c8d8062
+        VYBER::SIPO -> @sch_4bde329e0fea
+        VYBER::SLUZBY -> @sch_de9383fd605e
+        VYBER::_ -> @sch_4bde329e0fea
+        VYBER::no_symbol -> @sch_41dc1b18b676
+        no_operation::UROK -> @sch_de9383fd605e
+      presence_state -> @sch_55bd470a62fe
+    1993-07:object
+      operations_by_symbol:object
+        <DELIMITED_KEY#v1>:object [missing=51.6%]
+          amount_total -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sample_transactions:array
+            []:object
+              amount -> @sch_33cae01c0fe5
+              balance_after -> @sch_33cae01c0fe5
+              counterparty:object
+                account:object
+                  presence_state -> @sch_55bd470a62fe
+                  value:integer|null [missing=12.5%]
+                bank:object
+                  presence_state -> @sch_55bd470a62fe
+                  value:null|string [missing=37.5%]
+              date -> @sch_55bd470a62fe
+              flow -> @sch_24d24f8b0058
+              transaction_id -> @sch_33cae01c0fe5
+          transaction_count -> @sch_33cae01c0fe5
+        <DELIMITED_KEY#v2>:object [missing=66.71%]
+          amount_total -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sample_transactions -> @sch_6b1580f5ed3f
+          transaction_count -> @sch_33cae01c0fe5
+      presence_state -> @sch_55bd470a62fe
+    1993-08:object
+      operations_by_symbol:object
+        <DELIMITED_KEY#v1>:object [missing=61.91%]
+          amount_total -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sample_transactions -> @sch_6b1580f5ed3f
+          transaction_count -> @sch_33cae01c0fe5
+        <DELIMITED_KEY#v2>:object [missing=39.61%]
+          amount_total -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sample_transactions:array
+            []:object
+              amount -> @sch_33cae01c0fe5
+              balance_after -> @sch_33cae01c0fe5
+              counterparty:object
+                account -> @sch_1ce7ed1363cd
+                bank:object
+                  presence_state -> @sch_55bd470a62fe
+                  value:null|string [missing=20.0%]
+              date -> @sch_55bd470a62fe
+              flow -> @sch_24d24f8b0058
+              transaction_id -> @sch_33cae01c0fe5
+          transaction_count -> @sch_33cae01c0fe5
+      presence_state -> @sch_55bd470a62fe
+    1993-09:object
+      operations_by_symbol:object
+        PREVOD_NA_UCET::POJISTNE -> @sch_e35ae32867e5
+        PREVOD_NA_UCET::SIPO -> @sch_1e4dbe2512b7
+        PREVOD_NA_UCET::UVER:object [missing=69.23%]
+          amount_total -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sample_transactions -> @sch_d54721c3ef9c
+          transaction_count -> @sch_33cae01c0fe5
+        PREVOD_NA_UCET::_ -> @sch_4608866b8708
+        PREVOD_NA_UCET::no_symbol -> @sch_1e4dbe2512b7
+        PREVOD_Z_UCTU::DUCHOD -> @sch_1e4dbe2512b7
+        PREVOD_Z_UCTU::no_symbol -> @sch_1e4dbe2512b7
+        VKLAD::no_symbol -> @sch_de9383fd605e
+        VYBER::SANKC__UROK -> @sch_de881c8d8062
+        VYBER::SIPO -> @sch_afae6ac9d260
+        VYBER::SLUZBY -> @sch_de9383fd605e
+        VYBER::_ -> @sch_afae6ac9d260
+        VYBER::no_symbol -> @sch_adccfb25d46f
+        no_operation::UROK -> @sch_de9383fd605e
+      presence_state -> @sch_55bd470a62fe
+    1993-10:object
+      operations_by_symbol:object
+        PREVOD_NA_UCET::POJISTNE -> @sch_e35ae32867e5
+        PREVOD_NA_UCET::SIPO -> @sch_1e4dbe2512b7
+        PREVOD_NA_UCET::UVER:object [missing=46.15%]
+          amount_total -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sample_transactions -> @sch_d54721c3ef9c
+          transaction_count -> @sch_33cae01c0fe5
+        PREVOD_NA_UCET::_ -> @sch_1e4dbe2512b7
+        PREVOD_NA_UCET::no_symbol -> @sch_1e4dbe2512b7
+        PREVOD_Z_UCTU::DUCHOD -> @sch_1e4dbe2512b7
+        PREVOD_Z_UCTU::no_symbol -> @sch_1e4dbe2512b7
+        VKLAD::no_symbol -> @sch_de9383fd605e
+        VYBER::SANKC__UROK -> @sch_de881c8d8062
+        VYBER::SIPO -> @sch_afae6ac9d260
+        VYBER::SLUZBY -> @sch_de9383fd605e
+        VYBER::_ -> @sch_afae6ac9d260
+        VYBER::no_symbol -> @sch_adccfb25d46f
+        no_operation::UROK -> @sch_de9383fd605e
+      presence_state -> @sch_55bd470a62fe
+    1993-11:object
+      operations_by_symbol:object
+        PREVOD_NA_UCET::POJISTNE -> @sch_4608866b8708
+        PREVOD_NA_UCET::SIPO -> @sch_1e4dbe2512b7
+        PREVOD_NA_UCET::UVER:object [missing=40.0%]
+          amount_total -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sample_transactions -> @sch_d54721c3ef9c
+          transaction_count -> @sch_33cae01c0fe5
+        PREVOD_NA_UCET::_ -> @sch_1e4dbe2512b7
+        PREVOD_NA_UCET::no_symbol -> @sch_1e4dbe2512b7
+        PREVOD_Z_UCTU::DUCHOD -> @sch_1e4dbe2512b7
+        PREVOD_Z_UCTU::no_symbol -> @sch_1e4dbe2512b7
+        VKLAD::no_symbol -> @sch_de9383fd605e
+        VYBER::SANKC__UROK -> @sch_de881c8d8062
+        VYBER::SIPO -> @sch_afae6ac9d260
+        VYBER::SLUZBY -> @sch_de9383fd605e
+        VYBER::_ -> @sch_afae6ac9d260
+        VYBER::no_symbol -> @sch_adccfb25d46f
+        no_operation::UROK -> @sch_de9383fd605e
+      presence_state -> @sch_55bd470a62fe
+    1993-12:object
+      operations_by_symbol:object
+        PREVOD_NA_UCET::POJISTNE -> @sch_4608866b8708
+        PREVOD_NA_UCET::SIPO -> @sch_1e4dbe2512b7
+        PREVOD_NA_UCET::UVER:object [missing=26.67%]
+          amount_total -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sample_transactions -> @sch_d54721c3ef9c
+          transaction_count -> @sch_33cae01c0fe5
+        PREVOD_NA_UCET::_ -> @sch_1e4dbe2512b7
+        PREVOD_NA_UCET::no_symbol -> @sch_1e4dbe2512b7
+        PREVOD_Z_UCTU::DUCHOD -> @sch_1e4dbe2512b7
+        PREVOD_Z_UCTU::no_symbol -> @sch_1e4dbe2512b7
+        VKLAD::no_symbol -> @sch_de9383fd605e
+        VYBER::SANKC__UROK -> @sch_de881c8d8062
+        VYBER::SIPO -> @sch_afae6ac9d260
+        VYBER::SLUZBY -> @sch_de9383fd605e
+        VYBER::_ -> @sch_afae6ac9d260
+        VYBER::no_symbol -> @sch_adccfb25d46f
+        no_operation::UROK -> @sch_de9383fd605e
+      presence_state -> @sch_55bd470a62fe
+    <YYYY-MM#v1>:object
+      operations_by_symbol:object
+        <DELIMITED_KEY#v1>:object [missing=54.6%]
+          amount_total -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sample_transactions -> @sch_6b1580f5ed3f
+          transaction_count -> @sch_33cae01c0fe5
+      presence_state -> @sch_55bd470a62fe
+    <YYYY-MM#v2>:object
+      operations_by_symbol:object
+        VYBER::POJISTNE:object [missing=88.89%]
+          amount_total -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sample_transactions:array
+            []:object
+              amount -> @sch_33cae01c0fe5
+              balance_after -> @sch_33cae01c0fe5
+              counterparty:object
+                account -> @sch_1ce7ed1363cd
+                bank -> @sch_ad64c5049361
+              date -> @sch_55bd470a62fe
+              flow -> @sch_24d24f8b0058
+              transaction_id -> @sch_33cae01c0fe5
+          transaction_count -> @sch_33cae01c0fe5
+        <DELIMITED_KEY#v1>:object [missing=54.0%]
+          amount_total -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sample_transactions -> @sch_6b1580f5ed3f
+          transaction_count -> @sch_33cae01c0fe5
+      presence_state -> @sch_55bd470a62fe
+    <YYYY-MM#v3>:object
+      operations_by_symbol:object
+        PREVOD_NA_UCET::POJISTNE:object [missing=13.33%;presence=28.57%]
+          amount_total -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sample_transactions -> @sch_d54721c3ef9c
+          transaction_count -> @sch_33cae01c0fe5
+        PREVOD_NA_UCET::UVER:object [missing=12.38%]
+          amount_total -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sample_transactions:array
+            []:object
+              amount -> @sch_33cae01c0fe5
+              balance_after -> @sch_33cae01c0fe5
+              counterparty:object
+                account:object
+                  presence_state -> @sch_55bd470a62fe
+                  value:integer|null [missing=14.29%]
+                bank:object
+                  presence_state -> @sch_55bd470a62fe
+                  value:null|string [missing=14.29%]
+              date -> @sch_55bd470a62fe
+              flow -> @sch_24d24f8b0058
+              transaction_id -> @sch_33cae01c0fe5
+          transaction_count -> @sch_33cae01c0fe5
+        VYBER::SANKC__UROK:object [missing=91.67%;presence=14.29%]
+          amount_total -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sample_transactions:array
+            []:object
+              amount -> @sch_33cae01c0fe5
+              balance_after -> @sch_33cae01c0fe5
+              counterparty -> @sch_c6747296fc4f
+              date -> @sch_55bd470a62fe
+              flow -> @sch_24d24f8b0058
+              transaction_id -> @sch_33cae01c0fe5
+          transaction_count -> @sch_33cae01c0fe5
+        <DELIMITED_KEY#v1>:object [missing=57.49%]
+          amount_total -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sample_transactions -> @sch_6b1580f5ed3f
+          transaction_count -> @sch_33cae01c0fe5
+      presence_state -> @sch_55bd470a62fe
+collection district_market_contexts
+  _id -> @sch_55bd470a62fe
+  accounts_by_frequency:object
+    POPLATEK_MESICNE:array
+      [] -> @sch_6dfcd95c20ce
+    POPLATEK_PO_OBRATU:array [missing=35.06%]
+      [] -> @sch_6dfcd95c20ce
+    POPLATEK_TYDNE:array [missing=2.6%]
+      [] -> @sch_6dfcd95c20ce
+  clients_by_gender:object
+    F -> @sch_e957d4568de4
+    M -> @sch_e957d4568de4
+  district:object
+    avg_salary -> @sch_33cae01c0fe5
+    crime:object
+      current -> @sch_1ce7ed1363cd
+      prior:object
+        presence_state -> @sch_55bd470a62fe
+        value:integer [missing=1.3%]
+    district_id -> @sch_33cae01c0fe5
+    entrepreneur_rate -> @sch_33cae01c0fe5
+    name -> @sch_55bd470a62fe
+    population -> @sch_55bd470a62fe
+    region -> @sch_55bd470a62fe
+    unemployment:object
+      current -> @sch_7238bf19aa37
+      prior:object
+        presence_state -> @sch_55bd470a62fe
+        value:number [missing=1.3%]
+  market_presence:object
+    accounts -> @sch_55bd470a62fe
+    clients -> @sch_55bd470a62fe
+    loans -> @sch_55bd470a62fe
+  salary_band -> @sch_55bd470a62fe
+collection party_relationship_graphs
+  _id -> @sch_55bd470a62fe
+  account:object
+    account_id -> @sch_33cae01c0fe5
+    district:object
+      avg_salary -> @sch_33cae01c0fe5
+      crime:object
+        current -> @sch_1ce7ed1363cd
+        prior:object
+          presence_state -> @sch_55bd470a62fe
+          value:integer [missing=0.4%]
+      district_id -> @sch_33cae01c0fe5
+      entrepreneur_rate -> @sch_33cae01c0fe5
+      name -> @sch_55bd470a62fe
+      population -> @sch_55bd470a62fe
+      region -> @sch_55bd470a62fe
+      unemployment:object
+        current -> @sch_7238bf19aa37
+        prior:object
+          presence_state -> @sch_55bd470a62fe
+          value:number [missing=0.4%]
+    frequency -> @sch_55bd470a62fe
+    opened_on -> @sch_55bd470a62fe
+  loan_link:object
+    loan_id:integer [missing=83.1%]
+    presence_state -> @sch_55bd470a62fe
+    status_bucket -> @sch_55bd470a62fe
+  party_states:object
+    cards -> @sch_55bd470a62fe
+    clients -> @sch_55bd470a62fe
+  relationships:object
+    dispositions -> @sch_cd391462927b
+    members_by_role:object
+      DISPONENT:array [missing=79.64%]
+        [] -> @sch_4ffe023d5e39
+      OWNER -> @sch_cd391462927b
+    presence_state -> @sch_55bd470a62fe
+definitions subtrees
+  @sch_55bd470a62fe:string
+  @sch_33cae01c0fe5:integer
+  @sch_e51b33f821ec:array
+    []:string
+  @sch_6b1580f5ed3f:array
+    []:unknown
+  @sch_1ce7ed1363cd:object
+    presence_state -> @sch_55bd470a62fe
+    value -> @sch_33cae01c0fe5
+  @sch_987876124ad8:object
+    presence_state -> @sch_55bd470a62fe
+    value -> @sch_55bd470a62fe
+  @sch_d8da9c1725cc:object
+    account -> @sch_1ce7ed1363cd
+    bank -> @sch_987876124ad8
+  @sch_24d24f8b0058:object
+    k_symbol -> @sch_987876124ad8
+    operation -> @sch_987876124ad8
+    type -> @sch_55bd470a62fe
+  @sch_fc7a0b3b5c49:object
+    amount -> @sch_33cae01c0fe5
+    balance_after -> @sch_33cae01c0fe5
+    counterparty -> @sch_d8da9c1725cc
+    date -> @sch_55bd470a62fe
+    flow -> @sch_24d24f8b0058
+    transaction_id -> @sch_33cae01c0fe5
+  @sch_d54721c3ef9c:array
+    [] -> @sch_fc7a0b3b5c49
+  @sch_8738ab7a5560:null [missing=100.0%]
+  @sch_e8da5c49f930:object
+    presence_state -> @sch_55bd470a62fe
+    value -> @sch_8738ab7a5560
+  @sch_f5d9cf42aca2:object
+    k_symbol -> @sch_e8da5c49f930
+    operation -> @sch_987876124ad8
+    type -> @sch_55bd470a62fe
+  @sch_56a988ba97d5:object
+    amount -> @sch_33cae01c0fe5
+    balance_after -> @sch_33cae01c0fe5
+    counterparty -> @sch_d8da9c1725cc
+    date -> @sch_55bd470a62fe
+    flow -> @sch_f5d9cf42aca2
+    transaction_id -> @sch_33cae01c0fe5
+  @sch_dcd2595f2bac:array
+    [] -> @sch_56a988ba97d5
+  @sch_a21d03846d17:object
+    account -> @sch_e8da5c49f930
+    bank -> @sch_e8da5c49f930
+  @sch_8fdc340f1b81:object
+    amount -> @sch_33cae01c0fe5
+    balance_after -> @sch_33cae01c0fe5
+    counterparty -> @sch_a21d03846d17
+    date -> @sch_55bd470a62fe
+    flow -> @sch_f5d9cf42aca2
+    transaction_id -> @sch_33cae01c0fe5
+  @sch_2a69b034bb61:array
+    [] -> @sch_8fdc340f1b81
+  @sch_c9344ed15aef:object
+    amount -> @sch_33cae01c0fe5
+    balance_after -> @sch_33cae01c0fe5
+    counterparty -> @sch_a21d03846d17
+    date -> @sch_55bd470a62fe
+    flow -> @sch_24d24f8b0058
+    transaction_id -> @sch_33cae01c0fe5
+  @sch_49abd73c5d1b:array
+    [] -> @sch_c9344ed15aef
+  @sch_09e8c5f1d186:object
+    k_symbol -> @sch_987876124ad8
+    operation -> @sch_e8da5c49f930
+    type -> @sch_55bd470a62fe
+  @sch_873c31e4a0a5:object
+    amount -> @sch_33cae01c0fe5
+    balance_after -> @sch_33cae01c0fe5
+    counterparty -> @sch_a21d03846d17
+    date -> @sch_55bd470a62fe
+    flow -> @sch_09e8c5f1d186
+    transaction_id -> @sch_33cae01c0fe5
+  @sch_830e5a0e2a1d:array
+    [] -> @sch_873c31e4a0a5
+  @sch_8b4afa3e6cd6:null [missing=100.0%]
+  @sch_ad64c5049361:object
+    presence_state -> @sch_55bd470a62fe
+    value -> @sch_8b4afa3e6cd6
+  @sch_6b55b464e274:object
+    k_symbol -> @sch_ad64c5049361
+    operation -> @sch_987876124ad8
+    type -> @sch_55bd470a62fe
+  @sch_c6747296fc4f:object
+    account -> @sch_ad64c5049361
+    bank -> @sch_ad64c5049361
+  @sch_588e1b188ff9:object [missing=99.96%]
+    amount_total -> @sch_33cae01c0fe5
+    presence_state -> @sch_55bd470a62fe
+    sample_transactions -> @sch_6b1580f5ed3f
+    transaction_count -> @sch_33cae01c0fe5
+  @sch_4ed1d7eafdc0:object
+    account -> @sch_1ce7ed1363cd
+    bank -> @sch_e8da5c49f930
+  @sch_62a64e07f83e:object
+    amount -> @sch_33cae01c0fe5
+    balance_after -> @sch_33cae01c0fe5
+    counterparty -> @sch_4ed1d7eafdc0
+    date -> @sch_55bd470a62fe
+    flow -> @sch_24d24f8b0058
+    transaction_id -> @sch_33cae01c0fe5
+  @sch_0031c41933f2:array
+    [] -> @sch_62a64e07f83e
+  @sch_390c5df8ba28:number
+  @sch_7238bf19aa37:object
+    presence_state -> @sch_55bd470a62fe
+    value -> @sch_390c5df8ba28
+  @sch_babf2f1b7c38:object
+    card_id -> @sch_33cae01c0fe5
+    card_type -> @sch_55bd470a62fe
+    issued -> @sch_987876124ad8
+  @sch_25078bb8586d:array
+    [] -> @sch_babf2f1b7c38
+  @sch_6e3838e02df1:object
+    birth_date -> @sch_987876124ad8
+    client_id -> @sch_33cae01c0fe5
+    district_id -> @sch_33cae01c0fe5
+    gender -> @sch_987876124ad8
+  @sch_69959425c786:object
+    card_presence_state -> @sch_55bd470a62fe
+    cards -> @sch_25078bb8586d
+    client -> @sch_6e3838e02df1
+    disp_id -> @sch_33cae01c0fe5
+    role -> @sch_55bd470a62fe
+  @sch_cd391462927b:array
+    [] -> @sch_69959425c786
+  @sch_4ffe023d5e39:object
+    card_presence_state -> @sch_55bd470a62fe
+    cards -> @sch_6b1580f5ed3f
+    client -> @sch_6e3838e02df1
+    disp_id -> @sch_33cae01c0fe5
+    role -> @sch_55bd470a62fe
+  @sch_d26ee5058c1b:integer [missing=11.98%]
+  @sch_22ba026981fb:object [missing=92.31%]
+    amount_total -> @sch_33cae01c0fe5
+    presence_state -> @sch_55bd470a62fe
+    sample_transactions -> @sch_d54721c3ef9c
+    transaction_count -> @sch_33cae01c0fe5
+  @sch_5d88518ca54b:object [missing=14.29%]
+    amount_total -> @sch_33cae01c0fe5
+    presence_state -> @sch_55bd470a62fe
+    sample_transactions -> @sch_dcd2595f2bac
+    transaction_count -> @sch_33cae01c0fe5
+  @sch_14052d6bf4a8:object [missing=90.91%]
+    amount_total -> @sch_33cae01c0fe5
+    presence_state -> @sch_55bd470a62fe
+    sample_transactions -> @sch_6b1580f5ed3f
+    transaction_count -> @sch_33cae01c0fe5
+  @sch_c43af6deb427:object [missing=90.91%]
+    amount_total -> @sch_33cae01c0fe5
+    presence_state -> @sch_55bd470a62fe
+    sample_transactions -> @sch_49abd73c5d1b
+    transaction_count -> @sch_33cae01c0fe5
+  @sch_35ff758f1c89:object [missing=85.71%]
+    amount_total -> @sch_33cae01c0fe5
+    presence_state -> @sch_55bd470a62fe
+    sample_transactions -> @sch_d54721c3ef9c
+    transaction_count -> @sch_33cae01c0fe5
+  @sch_1b18fa00cf2a:object [missing=66.67%]
+    amount_total -> @sch_33cae01c0fe5
+    presence_state -> @sch_55bd470a62fe
+    sample_transactions -> @sch_d54721c3ef9c
+    transaction_count -> @sch_33cae01c0fe5
+  @sch_4608866b8708:object [missing=13.33%]
+    amount_total -> @sch_33cae01c0fe5
+    presence_state -> @sch_55bd470a62fe
+    sample_transactions -> @sch_d54721c3ef9c
+    transaction_count -> @sch_33cae01c0fe5
+  @sch_f0a418c72fca:object [missing=13.33%]
+    amount_total -> @sch_33cae01c0fe5
+    presence_state -> @sch_55bd470a62fe
+    sample_transactions -> @sch_dcd2595f2bac
+    transaction_count -> @sch_33cae01c0fe5
+  @sch_de9383fd605e:object [missing=91.67%]
+    amount_total -> @sch_33cae01c0fe5
+    presence_state -> @sch_55bd470a62fe
+    sample_transactions -> @sch_6b1580f5ed3f
+    transaction_count -> @sch_33cae01c0fe5
+  @sch_de881c8d8062:object [missing=91.67%]
+    amount_total -> @sch_33cae01c0fe5
+    presence_state -> @sch_55bd470a62fe
+    sample_transactions -> @sch_49abd73c5d1b
+    transaction_count -> @sch_33cae01c0fe5
+  @sch_c16c93b9e874:object
+    amount -> @sch_33cae01c0fe5
+    balance_after -> @sch_33cae01c0fe5
+    counterparty -> @sch_4ed1d7eafdc0
+    date -> @sch_55bd470a62fe
+    flow -> @sch_f5d9cf42aca2
+    transaction_id -> @sch_33cae01c0fe5
+  @sch_6a6f314d876a:array
+    [] -> @sch_c16c93b9e874
+  @sch_41dc1b18b676:object [missing=83.33%]
+    amount_total -> @sch_33cae01c0fe5
+    presence_state -> @sch_55bd470a62fe
+    sample_transactions -> @sch_6a6f314d876a
+    transaction_count -> @sch_33cae01c0fe5
+  @sch_4bde329e0fea:object [missing=88.89%]
+    amount_total -> @sch_33cae01c0fe5
+    presence_state -> @sch_55bd470a62fe
+    sample_transactions -> @sch_0031c41933f2
+    transaction_count -> @sch_33cae01c0fe5
+  @sch_e35ae32867e5:object [missing=20.0%]
+    amount_total -> @sch_33cae01c0fe5
+    presence_state -> @sch_55bd470a62fe
+    sample_transactions -> @sch_d54721c3ef9c
+    transaction_count -> @sch_33cae01c0fe5
+  @sch_1e4dbe2512b7:object [missing=13.33%]
+    amount_total -> @sch_33cae01c0fe5
+    presence_state -> @sch_55bd470a62fe
+    sample_transactions -> @sch_6b1580f5ed3f
+    transaction_count -> @sch_33cae01c0fe5
+  @sch_afae6ac9d260:object [missing=88.89%]
+    amount_total -> @sch_33cae01c0fe5
+    presence_state -> @sch_55bd470a62fe
+    sample_transactions -> @sch_6b1580f5ed3f
+    transaction_count -> @sch_33cae01c0fe5
+  @sch_adccfb25d46f:object [missing=83.33%]
+    amount_total -> @sch_33cae01c0fe5
+    presence_state -> @sch_55bd470a62fe
+    sample_transactions -> @sch_6b1580f5ed3f
+    transaction_count -> @sch_33cae01c0fe5
+  @sch_6dfcd95c20ce:object
+    account_id -> @sch_33cae01c0fe5
+    loan_presence_state -> @sch_55bd470a62fe
+    opened_on -> @sch_55bd470a62fe
+  @sch_3fef19da9051:object
+    birth_date -> @sch_987876124ad8
+    client_id -> @sch_33cae01c0fe5
+    district_id -> @sch_33cae01c0fe5
+    gender -> @sch_987876124ad8
+  @sch_e957d4568de4:array
+    [] -> @sch_3fef19da9051

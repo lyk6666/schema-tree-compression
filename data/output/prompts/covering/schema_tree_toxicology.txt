@@ -1,0 +1,134 @@
+database toxicology
+profile covering
+collection molecular_components
+  _id -> @sch_55bd470a62fe
+  atom:object [missing=50.3%]
+    atom_id -> @sch_55bd470a62fe
+    element -> @sch_55bd470a62fe
+    neighbors -> @sch_d2b519afa64f
+    presence_state -> @sch_55bd470a62fe
+  bond:object [missing=49.35%]
+    bond_id -> @sch_55bd470a62fe
+    bond_type -> @sch_55bd470a62fe
+    bond_type_presence_state -> @sch_55bd470a62fe
+    endpoints -> @sch_ebb75fd0f1ed
+  component_type -> @sch_55bd470a62fe
+  molecule_id -> @sch_55bd470a62fe
+  source_db -> @sch_55bd470a62fe
+collection molecule_graphs
+  _id -> @sch_55bd470a62fe
+  assay:object
+    label:object
+      interpretation -> @sch_55bd470a62fe
+      presence_state -> @sch_55bd470a62fe
+      value -> @sch_55bd470a62fe
+    supplemental_panel:object
+      presence_state -> @sch_55bd470a62fe
+      reason -> @sch_55bd470a62fe
+    tags:array
+      []:string
+    views:array
+      []:object
+        assay_id -> @sch_55bd470a62fe
+        bonds_by_type:object
+          #:array [missing=98.76%]
+            [] -> @sch_3ed103d08040
+          -:array [missing=0.58%]
+            [] -> @sch_3ed103d08040
+          =:array [missing=15.16%]
+            [] -> @sch_3ed103d08040
+        label_presence_state -> @sch_55bd470a62fe
+        outcome_by_label:object
+          carcinogenic:object [missing=55.56%]
+            presence_state -> @sch_55bd470a62fe
+            raw_label -> @sch_55bd470a62fe
+          non_carcinogenic:object [missing=44.31%]
+            presence_state -> @sch_55bd470a62fe
+            raw_label -> @sch_55bd470a62fe
+  chemistry:object
+    adjacency_by_atom_id:object
+      <COMPOUND_ID#v1>:array [missing=98.09%]
+        []:object
+          bond_context:object
+            connection_count -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+          bond_id -> @sch_55bd470a62fe
+          neighbor -> @sch_c14bd781314d
+          neighbor_atom_id -> @sch_55bd470a62fe
+      <COMPOUND_ID#v2>:array [missing=96.19%]
+        []:unknown
+    component_presence:object
+      atoms -> @sch_55bd470a62fe
+      bonds -> @sch_55bd470a62fe
+      connected_pairs -> @sch_55bd470a62fe
+      label -> @sch_55bd470a62fe
+    composition:object
+      atom_total -> @sch_33cae01c0fe5
+      bond_total -> @sch_33cae01c0fe5
+      bond_type_total -> @sch_33cae01c0fe5
+      element_total -> @sch_33cae01c0fe5
+    elements_by_symbol:object
+      k:object [missing=99.64%]
+        atom_count -> @sch_33cae01c0fe5
+        atoms -> @sch_0324ce4cdfce
+        presence_state -> @sch_55bd470a62fe
+      na:object [missing=94.94%]
+        atom_count -> @sch_33cae01c0fe5
+        atoms -> @sch_0324ce4cdfce
+        presence_state -> @sch_55bd470a62fe
+      zn:object [missing=99.61%]
+        atom_count -> @sch_33cae01c0fe5
+        atoms -> @sch_0324ce4cdfce
+        presence_state -> @sch_55bd470a62fe
+      <CATEGORY#v1>:object [missing=74.1%]
+        atom_count -> @sch_33cae01c0fe5
+        atoms:array
+          []:object
+            atom_id -> @sch_55bd470a62fe
+            element -> @sch_55bd470a62fe
+            element_presence_state -> @sch_55bd470a62fe
+            neighbors -> @sch_d2b519afa64f
+        presence_state -> @sch_55bd470a62fe
+  identity:object
+    label -> @sch_55bd470a62fe
+    label_presence_state -> @sch_55bd470a62fe
+    molecule_id -> @sch_55bd470a62fe
+    source_db -> @sch_55bd470a62fe
+  provenance:object
+    source_columns:array
+      []:string
+    source_tables:array
+      []:string
+definitions subtrees
+  @sch_55bd470a62fe:string
+  @sch_c14bd781314d:object
+    atom_id -> @sch_55bd470a62fe
+    element -> @sch_55bd470a62fe
+    element_presence_state -> @sch_55bd470a62fe
+  @sch_5d34f4ecddd1:object
+    atom -> @sch_c14bd781314d
+    atom_id -> @sch_55bd470a62fe
+    bond_id -> @sch_55bd470a62fe
+  @sch_d2b519afa64f:array
+    [] -> @sch_5d34f4ecddd1
+  @sch_2f02d6554444:object
+    atom -> @sch_c14bd781314d
+    atom_id -> @sch_55bd470a62fe
+    paired_atom -> @sch_c14bd781314d
+    paired_atom_id -> @sch_55bd470a62fe
+  @sch_ebb75fd0f1ed:array
+    [] -> @sch_2f02d6554444
+  @sch_3ed103d08040:object
+    bond_id -> @sch_55bd470a62fe
+    bond_type -> @sch_55bd470a62fe
+    bond_type_presence_state -> @sch_55bd470a62fe
+    endpoints -> @sch_ebb75fd0f1ed
+  @sch_33cae01c0fe5:integer
+  @sch_47a5b2e88221:object
+    atom_id -> @sch_55bd470a62fe
+    element -> @sch_55bd470a62fe
+    element_presence_state -> @sch_55bd470a62fe
+    neighbors:array
+      []:unknown
+  @sch_0324ce4cdfce:array
+    [] -> @sch_47a5b2e88221

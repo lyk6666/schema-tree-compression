@@ -1,0 +1,3540 @@
+database california_schools
+profile exact
+collection county_equity_assessment_panels
+  _id -> @sch_55bd470a62fe
+  county -> @sch_55bd470a62fe
+  districts_by_district_key:object
+    Alameda::California School for the Blind (State Special Schl) -> @sch_8f4c144d1ce8
+    Alameda::California School for the Deaf-Fremont (State Special Schl) -> @sch_8f4c144d1ce8
+    Alameda::Mountain House Elementary -> @sch_8f4c144d1ce8
+    Alameda::SBE - Livermore Valley Charter Preparatory High:object [missing=90.91%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    Alameda::Sunol Glen Unified -> @sch_8f4c144d1ce8
+    Alpine::Alpine County Office of Education -> @sch_f82c4602f050
+    Alpine::Alpine County Unified -> @sch_f82c4602f050
+    Amador::Amador County Office of Education:object [missing=96.55%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    Amador::Amador County Unified:object [missing=96.55%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    Butte::Butte County ROP -> @sch_d284a8acb642
+    Butte::Gridley Union Elementary -> @sch_d284a8acb642
+    Butte::Gridley Union High -> @sch_d284a8acb642
+    Butte::Mt_dot_ Lassen Area Council BSA -> @sch_d284a8acb642
+    Calaveras::Bret Harte Union High -> @sch_8f0c9d36a42e
+    Calaveras::Calaveras County Office of Education -> @sch_8f0c9d36a42e
+    Calaveras::Calaveras County ROP -> @sch_748d87b0f809
+    Calaveras::Calaveras Unified -> @sch_8f0c9d36a42e
+    Calaveras::Fricot Ranch School for Boys -> @sch_748d87b0f809
+    Calaveras::Mark Twain Union Elementary -> @sch_90bbfc7c7770
+    Calaveras::Vallecito Union -> @sch_90bbfc7c7770
+    Colusa::Colusa County Office of Education:object [missing=97.78%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    Colusa::Colusa Unified -> @sch_814d268909ff
+    Colusa::Maxwell Unified -> @sch_814d268909ff
+    Colusa::Pierce Joint Unified -> @sch_814d268909ff
+    Colusa::Williams Unified -> @sch_814d268909ff
+    Contra Costa::Contra Costa County ROP -> @sch_40dce079ce31
+    Contra Costa::SBE - Rocketship Futuro Academy -> @sch_40dce079ce31
+    Del Norte::Del Norte County Office of Education -> @sch_f91a7176ba45
+    Del Norte::Del Norte County ROP:object [missing=80.0%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    Del Norte::Del Norte County Unified -> @sch_f91a7176ba45
+    El Dorado::Black Oak Mine Unified -> @sch_17e0b7e62d4f
+    El Dorado::El Dorado County Office of Education -> @sch_17e0b7e62d4f
+    El Dorado::El Dorado Union High -> @sch_17e0b7e62d4f
+    El Dorado::Lake Tahoe Unified -> @sch_17e0b7e62d4f
+    Glenn::Capay Joint Union Elementary -> @sch_cb89e6e06bad
+    Glenn::Lake Elementary -> @sch_cb89e6e06bad
+    Glenn::Plaza Elementary -> @sch_cb89e6e06bad
+    Glenn::Stony Creek Joint Unified -> @sch_cb89e6e06bad
+    Imperial::Imperial Valley ROP:object [missing=97.37%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    Inyo::Bishop Joint Union High -> @sch_3ccb3c4dabfa
+    Inyo::Bishop Union Elementary -> @sch_3ccb3c4dabfa
+    Inyo::Death Valley Unified -> @sch_8693334fd4a8
+    Inyo::Inyo County ROP -> @sch_3ccb3c4dabfa
+    Inyo::Round Valley Joint Elementary -> @sch_8693334fd4a8
+    Kings::Delta View Joint Union Elementary -> @sch_7683d6708709
+    Kings::Kings County ROP -> @sch_7683d6708709
+    Kings::Kings County YMCA -> @sch_7683d6708709
+    Lake::Kelseyville Unified -> @sch_bb580d74f907
+    Lake::Konocti Conservation Camp -> @sch_1e39695f58e9
+    Lake::Konocti Unified -> @sch_bb580d74f907
+    Lake::Lake County Office of Education -> @sch_aa6c0be95174
+    Lake::Lake County ROP -> @sch_1e39695f58e9
+    Lake::Lakeport Unified -> @sch_bb580d74f907
+    Lake::Lucerne Elementary -> @sch_aa6c0be95174
+    Lake::Middletown Unified -> @sch_bb580d74f907
+    Lake::Upper Lake Unified -> @sch_1e39695f58e9
+    Lake::Upper Lake Union Elementary -> @sch_1e39695f58e9
+    Lake::Upper Lake Union High:object [missing=96.43%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    Marin::Fairfax Elementary -> @sch_d0e018b53f8c
+    Marin::Marin Community College -> @sch_d0e018b53f8c
+    Marin::Marin County ROP -> @sch_d0e018b53f8c
+    Marin::Novato Unified -> @sch_953c1d9dd095
+    Marin::San Anselmo Elementary -> @sch_d0e018b53f8c
+    Marin::San Rafael City High -> @sch_953c1d9dd095
+    Marin::Shoreline Unified -> @sch_953c1d9dd095
+    Marin::Tamalpais Union High -> @sch_953c1d9dd095
+    Mariposa::CEA Mariposa Co -> @sch_f9861742f498
+    Mariposa::Mariposa County Office of Education:object [missing=95.83%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    Mariposa::Mariposa County Unified:object [missing=95.83%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    Mariposa::Mt_dot_ Bullion Youth Conservation -> @sch_f9861742f498
+    Mendocino::Arena Union Elementary -> @sch_1baee6d65535
+    Mendocino::Manchester Union Elementary -> @sch_1baee6d65535
+    Mendocino::Mendocino County Office of Education -> @sch_1baee6d65535
+    Mendocino::Mendocino County ROC/ROP:object [missing=94.44%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    Modoc::Modoc County Office of Education:object [missing=94.74%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    Modoc::Modoc County ROP -> @sch_013a6de953ce
+    Modoc::Modoc Joint Unified -> @sch_41e394a0ffcc
+    Modoc::Modoc-Tulelake Jt_dot_ Unified -> @sch_013a6de953ce
+    Modoc::Surprise Valley Joint Unified -> @sch_41e394a0ffcc
+    Modoc::Tulelake Basin Joint Unified -> @sch_41e394a0ffcc
+    Mono::Eastern Sierra Unified -> @sch_2996f8d7d5f5
+    Mono::Mammoth Unified -> @sch_2996f8d7d5f5
+    Mono::Mono County Office of Education:object [missing=92.86%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    Napa::Calistoga Joint Unified -> @sch_f35a045cb9cd
+    Napa::Howell Mountain Elementary -> @sch_25d03ff71877
+    Napa::Napa County Office of Education -> @sch_25d03ff71877
+    Napa::Napa County ROP -> @sch_02ec1eb635ee
+    Napa::Napa Valley Community College -> @sch_02ec1eb635ee
+    Napa::Napa Valley Unified -> @sch_f35a045cb9cd
+    Napa::Pope Valley Union Elementary -> @sch_25d03ff71877
+    Napa::Saint Helena Unified -> @sch_f35a045cb9cd
+    Nevada::Nevada County Office of Education -> @sch_1ace17ffc83f
+    Nevada::Nevada Joint Union High -> @sch_1ace17ffc83f
+    Plumas::Plumas County Office of Education:object [missing=87.5%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    Plumas::Plumas County ROP:object [missing=87.5%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    Plumas::Plumas Unified:object [missing=87.5%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    Riverside::California School for the Deaf-Riverside (State Special Schl) -> @sch_d35d24b94247
+    Riverside::Desert Center Unified -> @sch_d35d24b94247
+    Riverside::Perris Elementary -> @sch_d35d24b94247
+    Riverside::Romoland Elementary -> @sch_d35d24b94247
+    San Benito::Aromas/San Juan Unified -> @sch_9d7fa1f00411
+    San Benito::New Idria Elementary -> @sch_a67e394feec0
+    San Benito::Olympia Elementary -> @sch_a67e394feec0
+    San Benito::San Benito High -> @sch_9d7fa1f00411
+    San Benito::San Juan Union Elementary -> @sch_a67e394feec0
+    San Francisco::SBE - San Francisco Flex Academy -> @sch_36cb00dd3572
+    San Francisco::San Francisco County Office of Education:object [missing=98.11%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    San Francisco::San Francisco Unified -> @sch_36cb00dd3572
+    San Luis Obispo::Cayucos Elementary -> @sch_60afad72067f
+    San Luis Obispo::Pleasant Valley Joint Union Elementary -> @sch_60afad72067f
+    San Luis Obispo::San Miguel Joint Union -> @sch_60afad72067f
+    San Mateo::SBE - Everest Public High -> @sch_6da6c1caf553
+    San Mateo::SBE - High Tech High Bayshore -> @sch_6da6c1caf553
+    San Mateo::San Mateo County ROP -> @sch_6da6c1caf553
+    Santa Cruz::CEA Santa Cruz Co -> @sch_393fd3763179
+    Santa Cruz::Santa Cruz Co Cya Dist -> @sch_393fd3763179
+    Santa Cruz::Santa Cruz County ROP -> @sch_393fd3763179
+    Santa Cruz::Scotts Valley Union Elementary -> @sch_393fd3763179
+    Sierra::Sierra County Office of Education -> @sch_9dcfa5481cbd
+    Sierra::Sierra-Plumas Joint Unified:object [missing=96.0%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    Sierra::WIlliam (R) Rouse ROP -> @sch_9dcfa5481cbd
+    Solano::SBE - Dixon Montessori Charter -> @sch_d8fe5e5a2b60
+    Solano::Solano County Office of Education:object [missing=97.22%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    Solano::Solano County ROP -> @sch_d8fe5e5a2b60
+    Sutter::Tri-County ROP:object [missing=98.18%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    Tehama::Corning Union High -> @sch_b8a0c404e34e
+    Tehama::Los Molinos Unified -> @sch_b8a0c404e34e
+    Tehama::Red Bluff Joint Union High -> @sch_b8a0c404e34e
+    Trinity::Mountain Valley Unified -> @sch_498593fddfbe
+    Trinity::Southern Trinity Joint Unified -> @sch_498593fddfbe
+    Trinity::Trinity Alps Unified -> @sch_498593fddfbe
+    Tuolumne::Big Oak Flat-Groveland Unified -> @sch_4723b9277991
+    Tuolumne::Big Oak Flat-Groveland Union Elementary -> @sch_9d737d9fda88
+    Tuolumne::Chinese Camp Elementary -> @sch_9d737d9fda88
+    Tuolumne::Jamestown Elementary -> @sch_4723b9277991
+    Tuolumne::Sierra Conservation Center -> @sch_9d737d9fda88
+    Tuolumne::Sonora Union High -> @sch_4723b9277991
+    Tuolumne::Summerville Union High -> @sch_4723b9277991
+    Yolo::SBE - California College, Career & Technical Education Center -> @sch_cdc9294a88f9
+    Yolo::Yolo County Office of Educatio -> @sch_cdc9294a88f9
+    Yolo::Yolo County Office of Education:object [missing=96.15%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    Yolo::Yolo County ROP -> @sch_cdc9294a88f9
+    Yuba::Camptonville Elementary -> @sch_52aa5bab4008
+    Yuba::Marysville Joint Unified -> @sch_52aa5bab4008
+    Yuba::Plumas Lake Elementary -> @sch_166405b96285
+    Yuba::Wheatland -> @sch_166405b96285
+    Yuba::Wheatland Union High -> @sch_52aa5bab4008
+    Yuba::Yuba County Office of Education -> @sch_166405b96285
+    prefix(El Dorado:::[Buckeye Union Elementary,Camino Union Elementary,Gold Oak Union Elementary,Gold Trail Union Elementary,Indian Diggings Elementary,Latrobe,Mother Lode Union Elementary,Pioneer Union Elementary,+4]):object [missing=97.92%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Merced:::[Atwater Elementary,Ballico-Cressey Elementary,El Nido Elementary,Le Grand Union Elementary,Livingston Union,McSwain Union Elementary,Merced City Elementary,Merced River Union Elementary,+5]):object [missing=83.33%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Trinity:::[Burnt Ranch Elementary,Coffee Creek Elementary,Douglas City Elementary,Junction City Elementary,Lewiston Elementary,Trinity Center Elementary,Trinity County Office of Education]):object [missing=75.0%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Shasta:::[Anderson Union High,Fall River Joint Unified,Gateway Unified,Redding Elementary,Shasta Union High]):object [missing=97.44%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Orange:::[Buena Park Elementary,Centralia Elementary,Cypress Elementary,Fountain Valley Elementary,Fullerton Elementary,Huntington Beach City Elementary,La Habra City Elementary,Magnolia Elementary,+4]):object [missing=88.89%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Sonoma:::[Cotati-Rohnert Park Elementary,Healdsburg Union Elementary,Healdsburg Union High,Los Guilucos School for Girls,SBE - River Montessori Elementary Charter,Sonoma County ROP,Windsor Union Elementary]):object [missing=95.45%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    prefix(Placer:::[Ackerman Charter,Alta-Dutch Flat Union Elementary,Auburn Union Elementary,Colfax Elementary,Dry Creek Joint Elementary,Eureka Union,Foresthill Union Elementary,Newcastle Elementary,+2]):object [missing=97.06%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Solano:::[Benicia Unified,Dixon Unified,Fairfield-Suisun Unified,Travis Unified,Vacaville Unified,Vallejo City Unified]):object [missing=97.22%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Merced:::[Delhi Elementary,Dos Palos Joint Union Elementa,Dos Palos Joint Union High,Hopeton Elementary,Merced County ROP,Newman-Gustine Jt_dot_ Unified,Washington Elementary]):object [missing=83.33%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    prefix(Tehama:::[Bend Elementary,Manton Joint Union Elementary,Mineral Elementary,Plum Valley Elementary,Tehama County Department of Education,Tehama County ROP]):object [missing=96.77%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    prefix(Stanislaus:::[Ceres Unified,Denair Unified,Hart-Ransom Union Elementary,Hughson Unified,Keyes Union,Modesto City High,Newman-Crows Landing Unified,Oakdale Joint Unified,+5]):object [missing=97.83%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Santa Cruz:::[Bonny Doon Union Elementary,Happy Valley Elementary,Mountain Elementary,Pacific Elementary,Santa Cruz City Elementary,Soquel Union Elementary]):object
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Los Angeles:::[Alhambra City Elementary,Alhambra City High,Antelope Valley ROP,Calif_dot_ Community College, Chan,California Advancing Pathways for Students in Los Angeles County ROC/P,CEA Los Angeles Co,Compton City Elementary,Compton Unified ROP,+37]):object [missing=66.67%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    prefix(Fresno:::[Alvina Elementary,Big Creek Elementary,Burrel Union Elementary,Clay Joint Elementary,Kingsburg Elementary Charter,Laton Joint Unified,Monroe Elementary,Orange Center,+5]):object [missing=97.67%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Madera:::[Alview-Dairyland Union Elementary,Bass Lake Joint Union Elementary,Chowchilla Elementary,Madera County Office of Education,Raymond-Knowles Union Elementary]):object [missing=97.3%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Madera:::[Chawanakee Jt_dot_ Elementary,Coarsegold Union Elementary,Dairyland Union Elementary,Minarets Jt_dot_ Union High,North Fork Union Elementary,Oakhurst Union Elementary,Sierra Jt_dot_ Union High,Spring Valley Elementary,+2]):object [missing=97.3%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    prefix(Ventura:::[Moorpark Memorial Union High,Moorpark Union Elementary,Santa Paula Elementary,Santa Paula Union High,Valley Oaks Union Elementary,Ventura County ROP,Ventura School for Girls]):object [missing=97.73%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    prefix(Sacramento:::[Arcohe Union Elementary,California Education Authority (CEA) Headquarters,Elverta Joint Elementary,Galt Joint Union Elementary,Robla Elementary,Sacramento County Office of Education]):object [missing=95.65%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Siskiyou:::[Butte Valley Unified,Dunsmuir Joint Union High,Scott Valley Unified,Siskiyou County Office of Education,Siskiyou Union High,Yreka Union High]):object [missing=50.0%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Santa Cruz:::[Live Oak Elementary,Pajaro Valley Unified,San Lorenzo Valley Unified,Santa Cruz City High,Santa Cruz County Office of Education,Scotts Valley Unified]):object
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Monterey:::[Gonzales Union Elementary,Gonzales Union High,Mission Trails ROP,Pacific Elementary,Soledad Union Elementary]):object [missing=93.75%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    prefix(Lassen:::[Big Valley Joint Unified,Fort Sage Unified,Lassen Union High,Ravendale-Termo Elementary,Westwood Unified]):object [missing=97.56%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Imperial:::[Brawley Union High,Calexico Unified,Calipatria Unified,Central Union High,Holtville Unified,Imperial Unified,San Pasqual Valley Unified]):object [missing=97.37%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(San Joaquin:::[CEA San Joaquin Co,Delta Island Union Elementary,Deuel Vocational Institution,Dewitt-Nelson Training Center,Holt Union Elementary,Karl Holton School for Boys,Lammersville Elementary,N_dot_A_dot_ Chaderjian School for Boys,+6]):object [missing=85.71%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    prefix(Butte:::[Bangor Union Elementary,Feather Falls Union Elementary,Golden Feather Union Elementary,Manzanita Elementary,Oroville City Elementary,Palermo Union Elementary,Pioneer Union Elementary,Thermalito Union Elementary]):object [missing=98.04%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Tulare:::[Alpaugh Unified,Burton Elementary,Cutler-Orosi Joint Unified,Dinuba Unified,Exeter Unified,Farmersville Unified,Lindsay Unified,Porterville Unified,+4]):object [missing=97.5%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Imperial:::[Brawley Elementary,El Centro Elementary,Heber Elementary,Imperial County Office of Education,Magnolia Union Elementary,McCabe Union Elementary,Meadows Union Elementary,Mulberry Elementary,+2]):object [missing=97.37%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Siskiyou:::[Callahan-East Fork Union Eleme,Dorris Elementary,Etna Union Elementary,Etna Union High,Fall Creek Elementary,Fort Jones Union Elementary,Hilt Elementary,Quartz Valley Elementary,+3]):object [missing=50.0%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    prefix(Merced:::[Delhi Unified,Dos Palos Oro Loma Joint Unified,Gustine Unified,Hilmar Unified,Le Grand Union High,Los Banos Unified,Merced County Office of Education,Merced Union High]):object [missing=83.33%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Amador:::[Amador County ROP,CEA Amador Co,Ione Unified,Jackson Unified,Oro Madre Unified,Pine Grove Youth Conservation,Preston School of Industry]):object [missing=96.55%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    prefix(Placer:::[Emigrant Gap Elementary,Forty-Niner ROP,Ophir Elementary,Penryn Elementary,Rocklin Elementary,SBE - Western Sierra Collegiate Academy]):object [missing=97.06%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    prefix(Orange:::[Anaheim Elementary,Central Orange County CTE Partnership (CTEp),Coastline ROP,College and Career Advantage,Feedback Foundation,North Orange County Community College,North Orange County ROP-Adult,San Joaquin Elementary,+4]):object [missing=88.89%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    prefix(San Bernardino:::[Apple Valley Elementary,Baldy View ROP,Calif Institution for Women,CEA San Bernardino Co,Colton-Redlands-Yucaipa ROP,Guasti Elementary,Hesperia Elementary,Los Flores Elementary,+9]):object [missing=96.3%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    prefix(Nevada:::[Chicago Park Elementary,Clear Creek Elementary,Grass Valley Elementary,Nevada City Elementary,Penn Valley Union Elementary,Pleasant Ridge Union Elementary,Twin Ridges Elementary,Union Hill Elementary]):object [missing=96.88%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Kern:::[China Lake Joint Elementary,El Tejon Union,Greeley Elementary,Kern Community College,Kern County ROP,Kern High ROC,North Kern Vocational Training Center,Panama Union Elementary,+5]):object [missing=97.96%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    prefix(Alameda:::[Amador Valley Joint Union High,California Community College, Chancellors,East Bay Regional Occupational Agency (ROP),Eden Area ROP,Hayward-Newhaven,Mission Valley ROC/P,Murray Elementary,Peralta Community College,+7]):object [missing=90.91%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    prefix(Sonoma:::[Alexander Valley Union Elementary,Bellevue Union Elementary,Bennett Valley Union Elementary,Cinnabar Elementary,Dunham Elementary,Forestville Union Elementary,Fort Ross Elementary,Geyserville Unified,+19]):object [missing=95.45%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Shasta:::[Bass Elementary,Buckeye Elementary,Canyon Union Elementary,Mt_dot_ Lassen Assembly of God,Shasta Lake Union Elementary,Shasta-Tehama-Trinity Joint Community College,Shasta-Trinity ROP]):object [missing=97.44%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    prefix(Nevada:::[CEA Nevada Co,Cherokee Elementary,North San Juan Elementary,Pleasant Valley Elementary,Ready Springs Union Elementary,San Juan Ridge Union Elementar,Washington Ridge Youth Conserv]):object [missing=96.88%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    prefix(Kings:::[Armona Union Elementary,Corcoran Joint Unified,Hanford Joint Union High,Lemoore Union High,Reef-Sunset Unified]):object [missing=91.67%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Santa Clara:::[Alum Rock Union Elementary,Berryessa Union Elementary,Cambrian,Campbell Union,Cupertino Union,Evergreen Elementary,Franklin-McKinley Elementary,Lakeside Joint,+11]):object [missing=95.24%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Kings:::[Central Union Elementary,Hanford Elementary,Island Union Elementary,Kings County Office of Education,Kings River-Hardwick Union Elementary,Kit Carson Union Elementary,Lakeside Union Elementary,Lemoore Union Elementary,+1]):object [missing=91.67%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Sacramento:::[Center Joint Unified,Elk Grove Unified,Folsom-Cordova Unified,Galt Joint Union High,Natomas Unified,River Delta Joint Unified,Sacramento City Unified,San Juan Unified,+1]):object [missing=95.65%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Stanislaus:::[Hughson Union Elementary,Hughson Union High,La Grange Elementary,Oakdale Joint Union High,Oakdale Union Elementary,Riverbank Elementary,SBE - Aspire Vanguard College Preparatory Academy,Turlock Joint Elementary,+3]):object [missing=97.83%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    prefix(Tulare:::[Allensworth Elementary,Alta Vista Elementary,Buena Vista Elementary,Columbine Elementary,Ducor Union Elementary,Earlimart Elementary,Hope Elementary,Hot Springs Elementary,+24]):object [missing=97.5%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Riverside:::[Calif Rehab Center (Corona-Nor,Coachella Elementary,Coachella Valley Jt_dot_ Union Hig,Elsinore Union High,Lake Elsinore Union,Mecca Elementary,Murrieta Elementary,Oasis Joint Elementary,+6]):object [missing=98.08%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    prefix(Santa Barbara:::[Carpinteria Unified,Cuyama Joint Unified,Lompoc Unified,Los Olivos Elementary,Orcutt Union Elementary,Santa Barbara Unified,Santa Maria Joint Union High,Santa Ynez Valley Union High]):object [missing=98.25%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Kern:::[Delano Joint Union High,El Tejon Unified,Kern County Office of Education,Kern High,Maricopa Unified,McFarland Unified,Mojave Unified,Muroc Joint Unified,+5]):object [missing=97.96%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Butte:::[Biggs Unified,Butte County Office of Education,Chico Unified,Durham Unified,Gridley Unified,Oroville Union High,Paradise Unified]):object [missing=98.04%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Santa Clara:::[First Covenant Church,Metro Education,Montebello Elementary,Mount Pleasant Elementary,North County Regional Occupational Center/Program (ROC/P),San Jose/Evergreen Community College,Santa Clara County ROP,SBE - Wei Yu International Charter,+1]):object [missing=95.24%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    prefix(Glenn:::[Glenn County ROP,Hamilton Union Elementary,Hamilton Union High,Orland Joint Union Elementary,Orland Joint Union High]):object [missing=90.0%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    prefix(Humboldt:::[Arcata Elementary,Big Lagoon Union Elementary,Blue Lake Union Elementary,Bridgeville Elementary,Cuddeback Union Elementary,Cutten Elementary,Fieldbrook Elementary,Fortuna Elementary,+15]):object [missing=95.0%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Fresno:::[Caruthers Unified,Central Unified,Clovis Unified,Coalinga-Huron Unified,Firebaugh-Las Deltas Unified,Fowler Unified,Fresno County Office of Education,Fresno Unified,+12]):object [missing=97.67%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Madera:::[Chawanakee Unified,Chowchilla Union High,Golden Valley Unified,Madera Unified,Yosemite Unified]):object [missing=97.3%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Shasta:::[Bella Vista Elementary,Black Butte Union Elementary,Cascade Union Elementary,Castle Rock Union Elementary,Columbia Elementary,Cottonwood Union Elementary,Enterprise Elementary,French Gulch-Whiskeytown Elementary,+13]):object [missing=97.44%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Los Angeles:::[Castaic Union,East Whittier City Elementary,Eastside Union Elementary,El Monte City,Garvey Elementary,Hermosa Beach City Elementary,Hughes-Elizabeth Lakes Union Elementary,Keppel Union Elementary,+17]):object [missing=66.67%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Sonoma:::[Cloverdale Unified,Cotati-Rohnert Park Unified,Harmony Union Elementary,Healdsburg Unified,Liberty Elementary,Oak Grove Union Elementary,Petaluma Joint Union High,Piner-Olivet Union Elementary,+6]):object [missing=95.45%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(San Diego:::[Borrego Springs Unified,Carlsbad Unified,Coronado Unified,Dehesa Elementary,Escondido Union High,Fallbrook Union High,Grossmont Union High,Jamul-Dulzura Union Elementary,+18]):object [missing=93.33%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(El Dorado:::[Central Sierra ROP,Georgetown Divide Union Elemen,Lake Tahoe Community College,Northside Union Elementary,SBC - Aspire Public Schools,SBC - Pacific Technology]):object [missing=97.92%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    prefix(Contra Costa:::[Acalanes Union High,Antioch Unified,Contra Costa County Office of Education,John Swett Unified,Liberty Union High,Martinez Unified,Mt_dot_ Diablo Unified,Pittsburg Unified,+2]):object [missing=96.97%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Mendocino:::[Anderson Valley Unified,Fort Bragg Unified,Laytonville Unified,Leggett Valley Unified,Mendocino Unified,Point Arena Joint Union High,Potter Valley Community Unified,Round Valley Unified,+2]):object [missing=94.44%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(San Joaquin:::[Escalon Unified,Lincoln Unified,Linden Unified,Lodi Unified,Manteca Unified,New Jerusalem Elementary,Ripon Unified,San Joaquin County Office of Education,+2]):object [missing=85.71%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(San Joaquin:::[Banta Elementary,Jefferson Elementary,Lammersville Joint Unified,New Hope Elementary,Oak View Union Elementary]):object [missing=85.71%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Orange:::[Anaheim Union High,Brea-Olinda Unified,Capistrano Unified,Fullerton Joint Union High,Garden Grove Unified,Huntington Beach Union High,Irvine Unified,Laguna Beach Unified,+8]):object [missing=88.89%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Lassen:::[Janesville Union Elementary,Johnstonville Elementary,Lassen County Office of Education,Richmond Elementary,Shaffer Union Elementary,Susanville Elementary]):object [missing=97.56%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Santa Clara:::[Campbell Union High,East Side Union High,Fremont Union High,Gilroy Unified,Los Gatos-Saratoga Joint Union High,Milpitas Unified,Morgan Hill Unified,Mountain View-Los Altos Union High,+4]):object [missing=95.24%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(San Luis Obispo:::[Atascadero Unified,Coast Unified,Lucia Mar Unified,Paso Robles Joint Unified,San Luis Coastal Unified,San Luis Obispo County Office of Education,Shandon Joint Unified,Templeton Unified]):object [missing=97.62%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Humboldt:::[Eureka City Schools,Ferndale Unified,Fortuna Union High,Humboldt County Office of Education,Klamath-Trinity Joint Unified,Mattole Unified,Northern Humboldt Union High,South Bay Union Elementary,+1]):object [missing=95.0%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Monterey:::[Carmel Unified,Gonzales Unified,Monterey County Office of Education,Monterey Peninsula Unified,North Monterey County Unified,Pacific Grove Unified,Salinas Union High,Soledad Unified,+1]):object [missing=93.75%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Fresno:::[American Union Elementary,Auberry Union Elementary,Biola-Pershing Union Elementar,Cantua Elementary,Caruthers Union Elementary,Caruthers Union High,Central Union High,Chawanakee Elementary,+26]):object [missing=97.67%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    prefix(Stanislaus:::[Chatom Union,Empire Union Elementary,Gratton Elementary,Hickman Community Charter,Knights Ferry Elementary,Modesto City Elementary,Paradise Elementary,Roberts Ferry Union Elementary,+5]):object [missing=97.83%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Monterey:::[Alisal Union,Big Sur Unified,Bradley Union Elementary,Chualar Union,Graves Elementary,Greenfield Union Elementary,King City Union,Lagunita Elementary,+8]):object [missing=93.75%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Tuolumne:::[Belleview Elementary,Columbia Union,Curtis Creek Elementary,Sonora Elementary,Soulsbyville Elementary,Summerville Elementary,Tuolumne County Superintendent of Schools,Twain Harte]):object [missing=97.87%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Inyo:::[Big Pine Unified,Bishop Unified,Inyo County Office of Education,Lone Pine Unified,Owens Valley Unified]):object [missing=98.21%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Sutter:::[Brittan Elementary,Browns Elementary,Franklin Elementary,Meridian Elementary,Nuestro Elementary,Pleasant Grove Joint Union,Sutter County Office of Education,Winship-Robbins]):object [missing=98.18%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(San Mateo:::[Bayshore Elementary,Belmont-Redwood Shores Elementary,Brisbane Elementary,Burlingame Elementary,Hillsborough City Elementary,Las Lomitas Elementary,Menlo Park City Elementary,Millbrae Elementary,+9]):object [missing=98.28%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Contra Costa:::[Brentwood Union Elementary,Byron Union Elementary,Canyon Elementary,Knightsen Elementary,Lafayette Elementary,Moraga Elementary,Oakley Union Elementary,Orinda Union Elementary,+2]):object [missing=96.97%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Ventura:::[Conejo Valley Unified,Fillmore Unified,Mesa Union Elementary,Moorpark Unified,Mupu Elementary,Oak Park Unified,Ojai Unified,Oxnard Union High,+4]):object [missing=97.73%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Tehama:::[Antelope Elementary,Corning Union Elementary,Elkins Elementary,Evergreen Union,Flournoy Union Elementary,Gerber Union Elementary,Kirkwood Elementary,Lassen View Union Elementary,+3]):object [missing=96.77%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Kern:::[Arvin Union,Bakersfield City,Beardsley Elementary,Belridge Elementary,Blake Elementary,Buttonwillow Union Elementary,Caliente Union Elementary,Delano Union Elementary,+28]):object [missing=97.96%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Yolo:::[Davis Joint Unified,Esparto Unified,Washington Unified,Winters Joint Unified,Woodland Joint Unified]):object [missing=96.15%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(San Benito:::[Bitterwater-Tully Elementary,Cienega Union Elementary,Hollister,Jefferson Elementary,North County Joint Union Elementary,Panoche Elementary,San Benito County Office of Education,Southside Elementary,+2]):object [missing=98.15%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Ventura:::[Briggs Elementary,Hueneme Elementary,Ocean View,Oxnard,Pleasant Valley,Rio Elementary,Santa Clara Elementary,Somis Union]):object [missing=97.73%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(San Mateo:::[Cabrillo Unified,Jefferson Elementary,Jefferson Union High,La Honda-Pescadero Unified,San Mateo Union High,Sequoia Union High,South San Francisco Unified]):object [missing=98.28%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Los Angeles:::[ABC Unified,Acton-Agua Dulce Unified,Alhambra Unified,Antelope Valley Union High,Arcadia Unified,Azusa Unified,Baldwin Park Unified,Bassett Unified,+53]):object [missing=66.67%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(San Francisco:::[City College of San Francisco,Community Center School (Youth,San Francisco County ROP,SBE - Edison Charter Academy,SBE - Mission Preparatory,SBE - OnePurpose,SBE - The New School of San Francisco]):object [missing=98.11%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    prefix(Riverside:::[Alvord Unified,Banning Unified,Beaumont Unified,Coachella Valley Unified,Corona-Norco Unified,Desert Sands Unified,Hemet Unified,Jurupa Unified,+13]):object [missing=98.08%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(San Bernardino:::[Alta Loma Elementary,Central Elementary,Cucamonga Elementary,Etiwanda Elementary,Mountain View Elementary,Mt_dot_ Baldy Joint Elementary,Ontario-Montclair,San Bernardino County Office of Education,+1]):object [missing=96.3%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Sacramento:::[Center Joint Elementary,Del Paso Heights Elementary,Grant Joint Union High,Los Rios Community College,Marconi Technical Center (ROP/C),Natomas Union Elementary,North Sacramento Elementary,Northern Reception Center Clin,+3]):object [missing=95.65%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    prefix(San Bernardino:::[Adelanto Elementary,Apple Valley Unified,Baker Valley Unified,Barstow Unified,Bear Valley Unified,Chaffey Joint Union High,Chino Valley Unified,Colton Joint Unified,+17]):object [missing=96.3%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Santa Barbara:::[Casmalia Elementary,Cuyama Joint Union Elementary,Los Alamos Elementary,Mission Council BSA,Santa Barbara County ROP,Santa Barbara Elementary,Santa Barbara Secondary,Santa Maria Elementary,+1]):object [missing=98.25%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    prefix(Lassen:::[Herlong Elementary,Lake Elementary,Lassen ROP,Long Valley Elementary,SBE - Long Valley Charter]):object [missing=97.56%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    prefix(Humboldt:::[Bluff Prairie Elementary,Eureka City Elementary,Eureka City High,Ferndale Elementary,Ferndale Union High,Fortuna Union Elementary,Grizzly Bluff Elementary,Humboldt County ROP,+2]):object [missing=95.0%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    prefix(Marin:::[Bolinas-Stinson Union,Dixie Elementary,Kentfield Elementary,Laguna Joint Elementary,Lagunitas Elementary,Larkspur-Corte Madera,Lincoln Elementary,Marin County Office of Education,+8]):object [missing=92.31%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Glenn:::[Glenn County Office of Education,Hamilton Unified,Orland Joint Unified,Princeton Joint Unified,Willows Unified]):object [missing=90.0%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Tulare:::[Citrus South Tule Elementary,Dinuba Elementary,Dinuba Joint Union High,Exeter Union Elementary,Exeter Union High,Farmersville Elementary,Porterville Elementary,Porterville Union High,+4]):object [missing=97.5%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    prefix(Placer:::[Loomis Union Elementary,Placer County Office of Education,Placer Union High,Rocklin Unified,Roseville Joint Union High,Tahoe-Truckee Unified,Western Placer Unified]):object [missing=97.06%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(San Diego:::[Bonsall Union Elementary,Encinitas Day Care,Pauma Elementary,Rich-Mar Union Elementary,San Diego Community College,San Diego County ROP,SBE - Audeo Charter II,Valley Center Union Elementary,+1]):object [missing=93.33%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    prefix(San Diego:::[Alpine Union Elementary,Bonsall Unified,Cajon Valley Union,Cardiff Elementary,Chula Vista Elementary,Del Mar Union Elementary,Encinitas Union Elementary,Escondido Union,+11]):object [missing=93.33%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Santa Barbara:::[Ballard Elementary,Blochman Union Elementary,Buellton Union Elementary,Cold Spring Elementary,College Elementary,Goleta Union Elementary,Guadalupe Union Elementary,Hope Elementary,+5]):object [missing=98.25%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Trinity:::[Cox Bar Elementary,Hayfork Valley Union Elementary,Hoaglin-Zenia Union Elementary,Hyampom Elementary,Mad River Joint Elementary,Trinity Union High,Weaverville Elementary]):object [missing=75.0%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    prefix(Mono:::[Antelope Union Elementary,Benton Elementary,Bridgeport Elementary,Lee Vining Union Elementary,Mammoth Elementary,Mono County High,Mono County ROC/P]):object [missing=92.86%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+    prefix(Sutter:::[East Nicolaus Joint Union High,Live Oak Unified,Marcum-Illinois Union Elementary,Sutter Union High,Yuba City Unified]):object [missing=98.18%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Siskiyou:::[Big Springs Union Elementary,Bogus Elementary,Butteville Union Elementary,Delphic Elementary,Dunsmuir Elementary,Forks of Salmon Elementary,Gazelle Union Elementary,Grenada Elementary,+12]):object [missing=50.0%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(Alameda:::[Alameda County Office of Education,Alameda Unified,Albany City Unified,Berkeley Unified,Castro Valley Unified,Dublin Unified,Emery Unified,Fremont Unified,+9]):object [missing=90.91%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_b236376206f3
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_570446bf4da1
+      school_count -> @sch_33cae01c0fe5
+    prefix(San Luis Obispo:::[Cambria Union Elementary,CEA San Luis Obispo Co,Coast Union High,Fairview Elementary,Paso Robles Joint Union High,Paso Robles Union Elementary,Phillips Elementary,Santa Lucia ROP]):object [missing=97.62%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary -> @sch_8008627609ce
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year -> @sch_8d0f8264fa60
+      school_count -> @sch_33cae01c0fe5
+  panel_views:array
+    []:object
+      metrics_by_grade_span:object
+        1:object [missing=82.98%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        1-1:object [missing=95.35%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_9b942a448e1e
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        1-10 -> @sch_57d8a7d98868
+        1-12:object [missing=42.31%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_3f342c38c8b8
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=3.33%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        1-2:object [missing=95.24%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        1-3:object [missing=84.78%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_4c8ffe2edddb
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        1-4 -> @sch_f538c6c15345
+        1-5:object [missing=81.03%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=81.82%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_50272582e23f
+          school_count -> @sch_33cae01c0fe5
+        1-6:object [missing=64.91%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_0d90518133c5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        1-7:object [missing=91.07%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        1-8:object [missing=54.55%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=72.0%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        1-9:object [missing=98.11%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        1-Adult -> @sch_9b22a24f0d19
+        10:object [missing=68.42%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        10-11:object [missing=62.07%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_9c0a7d098780
+          school_count -> @sch_33cae01c0fe5
+        10-12:object [missing=1.72%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=56.14%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_a97b407ed34c
+          school_count -> @sch_33cae01c0fe5
+        11 -> @sch_cf016559e8c1
+        11-12 -> @sch_d990b8eda6b1
+        11-Adult:object [missing=88.89%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        12:object [missing=36.21%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=2.7%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        12-12:object [missing=97.3%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_9b942a448e1e
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        12-Adult:object [missing=86.49%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_3f342c38c8b8
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        2:object [missing=85.71%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        2-10:object [missing=91.18%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        2-12:object [missing=73.58%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_c3f0dc758d98
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        2-3:object [missing=85.71%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=42.86%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        2-4:object [missing=81.82%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        2-5:object [missing=84.31%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_70bf559efd89
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        2-6:object [missing=65.38%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_074778fa6363
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        2-7 -> @sch_417b1f15b932
+        2-8:object [missing=77.19%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=61.54%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_d3f5aaa11259
+          school_count -> @sch_33cae01c0fe5
+        3:object [missing=84.62%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        3-12 -> @sch_cf016559e8c1
+        3-13:object [missing=95.65%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_9b942a448e1e
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        3-4:object [missing=85.71%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=71.43%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=14.29%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        3-5:object [missing=58.93%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=34.78%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        3-6:object [missing=63.46%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=63.16%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        3-7 -> @sch_a39658753897
+        3-8:object [missing=81.03%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=63.64%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        4 -> @sch_f538c6c15345
+        4-10:object [missing=95.35%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        4-11 -> @sch_417b1f15b932
+        4-12:object [missing=69.09%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=70.59%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        4-5:object [missing=62.07%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=54.55%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_9c0a7d098780
+          school_count -> @sch_33cae01c0fe5
+        4-6:object [missing=61.4%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=36.36%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        4-7:object [missing=94.59%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        4-8:object [missing=50.0%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=17.24%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        5:object [missing=80.39%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        5-10 -> @sch_3375b07daa61
+        5-11 -> @sch_a39658753897
+        5-12:object [missing=68.97%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_27fff44e87f1
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        5-6:object [missing=65.38%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_4de9a7a152df
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        5-7:object [missing=84.21%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        5-8:object [missing=32.76%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=17.95%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        5-9:object [missing=96.15%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        6 -> @sch_57d8a7d98868
+        6-10:object [missing=84.62%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_70bf559efd89
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        6-11:object [missing=81.13%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=80.0%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        6-12:object [missing=37.93%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=16.67%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        6-6 -> @sch_9b22a24f0d19
+        6-7:object [missing=76.47%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=91.67%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        6-8:object [missing=6.9%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=3.7%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        6-9:object [missing=75.86%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_4c8ffe2edddb
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        7:object [missing=76.79%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        7-10:object [missing=68.42%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_4de9a7a152df
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        7-11 -> @sch_cf016559e8c1
+        7-12:object [missing=5.17%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=5.45%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_980211492d84
+          school_count -> @sch_33cae01c0fe5
+        7-8:object [missing=13.79%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=26.0%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        7-9:object [missing=61.11%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_41b17e123e2b
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        7-Adult -> @sch_81191ee24304
+        8:object [missing=46.55%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        8-10:object [missing=80.7%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        8-11:object [missing=78.95%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        8-12 -> @sch_d990b8eda6b1
+        8-8:object [missing=96.15%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_9b942a448e1e
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        8-9:object [missing=79.55%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        9:object [missing=75.44%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        9-10:object [missing=46.55%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=90.32%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        9-11:object [missing=48.28%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_e2a4a96ef86b
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        9-12:object
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=1.72%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_268724fe33e8
+          school_count -> @sch_33cae01c0fe5
+        9-Adult:object [missing=81.48%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_3f342c38c8b8
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        9-Post Secondary:object [missing=98.04%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        Adult:object [missing=10.34%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        Adult-Adult:object [missing=91.67%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_9b942a448e1e
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        K:object [missing=46.43%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        K-1:object [missing=58.62%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_70bf559efd89
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        K-10:object [missing=93.02%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        K-11:object [missing=79.07%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_074778fa6363
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        K-12:object
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=8.62%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_268724fe33e8
+          school_count -> @sch_33cae01c0fe5
+        K-2:object [missing=46.43%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_bfcc7a9747c7
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        K-3:object [missing=36.21%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=24.32%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        K-4:object [missing=36.21%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=35.14%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        K-5:object [missing=10.34%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=5.77%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        K-6:object [missing=5.17%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=1.82%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        K-7:object [missing=27.59%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=64.29%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        K-8:object [missing=5.17%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_9b942a448e1e
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_980211492d84
+          school_count -> @sch_33cae01c0fe5
+        K-9:object [missing=87.93%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_4c8ffe2edddb
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        K-Adult:object [missing=75.0%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_9b942a448e1e
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        K-K:object [missing=86.05%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_9b942a448e1e
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        P:object [missing=34.48%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        P-1:object [missing=92.31%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_9b942a448e1e
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        P-12:object [missing=79.25%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_9b942a448e1e
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        P-2 -> @sch_81191ee24304
+        P-3:object [missing=97.06%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_9b942a448e1e
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        P-5:object [missing=84.48%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=11.11%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        P-6:object [missing=80.77%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_9b942a448e1e
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        P-7:object [missing=93.33%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_9b942a448e1e
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        P-8:object [missing=77.59%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_9b942a448e1e
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        P-Adult:object [missing=84.48%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_9b942a448e1e
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        P-K:object [missing=86.11%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_d11ef4bfbf1b
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        P-P:object [missing=81.82%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_9b942a448e1e
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        P-Post Secondary -> @sch_3375b07daa61
+        Ungraded:object [missing=1.72%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_a97b407ed34c
+          school_count -> @sch_33cae01c0fe5
+        unknown_grade_span:object
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_268724fe33e8
+          school_count -> @sch_33cae01c0fe5
+      panel -> @sch_55bd470a62fe
+  sat_frpm_readiness_by_record_type:object
+    D -> @sch_8bc67119c394
+    S -> @sch_8bc67119c394
+  schema_state:object
+    county_locale_panel -> @sch_55bd470a62fe
+    districts -> @sch_55bd470a62fe
+    sat -> @sch_55bd470a62fe
+    student_level_demographics -> @sch_55bd470a62fe
+collection district_rollups
+  _id -> @sch_55bd470a62fe
+  assessment_by_record_type:object
+    D:array [missing=64.2%]
+      []:object [template=@tpl_f6104c84c117]
+    S:array [missing=65.5%]
+      []:object [template=@tpl_f6104c84c117]
+  district_identity:object
+    county -> @sch_55bd470a62fe
+    district -> @sch_55bd470a62fe
+    district_key -> @sch_55bd470a62fe
+    source_state -> @sch_55bd470a62fe
+  equity_by_academic_year:object
+    2014-2015:object [missing=29.2%;components=@cmp_da538ad4aa17]
+      frpm_pct_k12 -> @sch_390c5df8ba28
+      presence_state -> @sch_55bd470a62fe
+      school_count -> @sch_33cae01c0fe5
+  panel_views:array
+    []:object
+      metrics_by_grade_span:object
+        1:object [missing=99.26%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_35760b26d917
+          school_count -> @sch_33cae01c0fe5
+        1-1:object [missing=99.83%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_9b942a448e1e
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_8008627609ce
+          school_count -> @sch_33cae01c0fe5
+        1-10:object [missing=98.96%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        1-12:object [missing=96.45%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=82.35%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_764129309da3
+          school_count -> @sch_33cae01c0fe5
+        1-2:object [missing=99.14%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        1-3:object [missing=99.48%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_acb4adec25ce
+          school_count -> @sch_33cae01c0fe5
+        1-4:object [missing=99.78%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_8008627609ce
+          school_count -> @sch_33cae01c0fe5
+        1-5:object [missing=98.62%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=69.23%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=38.46%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        1-6:object [missing=98.1%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=52.94%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_764129309da3
+          school_count -> @sch_33cae01c0fe5
+        1-7:object [missing=99.84%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_8008627609ce
+          school_count -> @sch_33cae01c0fe5
+        1-8:object [missing=97.53%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=82.61%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=47.83%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        1-Adult:object [missing=99.62%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_9b942a448e1e
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_8008627609ce
+          school_count -> @sch_33cae01c0fe5
+        10:object [missing=98.78%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=18.18%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        10-11:object [missing=97.95%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        10-12:object [missing=80.28%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=87.31%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=12.69%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        11:object [missing=98.88%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_50272582e23f
+          school_count -> @sch_33cae01c0fe5
+        11-12:object [missing=90.32%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=93.68%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=12.63%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        11-Adult:object [missing=99.7%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        12:object [missing=95.8%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=7.5%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        12-12:object [missing=99.89%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_9b942a448e1e
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        12-Adult:object [missing=99.72%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        2:object [missing=99.75%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_8008627609ce
+          school_count -> @sch_33cae01c0fe5
+        2-10:object [missing=99.09%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ae8aa53c96d7
+          school_count -> @sch_33cae01c0fe5
+        2-12:object [missing=98.57%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_c3f0dc758d98
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=7.14%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        2-3:object [missing=99.47%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_d11ef4bfbf1b
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=20.0%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        2-4:object [missing=95.0%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_8008627609ce
+          school_count -> @sch_33cae01c0fe5
+        2-5:object [missing=99.11%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_70bf559efd89
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_5fbace2b5063
+          school_count -> @sch_33cae01c0fe5
+        2-6:object [missing=98.1%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7cd3b0e37a58
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ae8aa53c96d7
+          school_count -> @sch_33cae01c0fe5
+        2-7:object [missing=99.78%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ae8aa53c96d7
+          school_count -> @sch_33cae01c0fe5
+        2-8:object [missing=99.15%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_70bf559efd89
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ae8aa53c96d7
+          school_count -> @sch_33cae01c0fe5
+        3:object [missing=99.17%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_5fbace2b5063
+          school_count -> @sch_33cae01c0fe5
+        3-12:object [missing=98.16%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_5f29a43edeae
+          school_count -> @sch_33cae01c0fe5
+        3-13:object [missing=99.58%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_9b942a448e1e
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_8008627609ce
+          school_count -> @sch_33cae01c0fe5
+        3-4:object [missing=99.67%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_27fff44e87f1
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=66.67%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        3-5:object [missing=97.04%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_0d90518133c5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_35760b26d917
+          school_count -> @sch_33cae01c0fe5
+        3-6:object [missing=97.93%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=84.21%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=42.11%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        3-7:object [missing=99.72%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ae8aa53c96d7
+          school_count -> @sch_33cae01c0fe5
+        3-8:object [missing=98.89%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=55.56%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=55.56%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        4:object [missing=99.25%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ae8aa53c96d7
+          school_count -> @sch_33cae01c0fe5
+        4-11:object [missing=99.66%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_be66a751eff3
+          school_count -> @sch_33cae01c0fe5
+        4-12:object [missing=98.4%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_c4197154d4ba
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_a210a677bcc2
+          school_count -> @sch_33cae01c0fe5
+        4-5:object [missing=98.2%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=61.11%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=38.89%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        4-6:object [missing=96.88%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=51.72%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=27.59%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        4-7:object [missing=99.63%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ae8aa53c96d7
+          school_count -> @sch_33cae01c0fe5
+        4-8:object [missing=96.74%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=37.5%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=59.38%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        5:object [missing=99.05%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=44.44%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        5-10:object [missing=99.73%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_9b942a448e1e
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        5-11:object [missing=99.79%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        5-12:object [missing=98.38%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=68.75%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=31.25%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        5-6:object [missing=97.78%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=95.24%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_be66a751eff3
+          school_count -> @sch_33cae01c0fe5
+        5-7:object [missing=99.71%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ae8aa53c96d7
+          school_count -> @sch_33cae01c0fe5
+        5-8:object [missing=92.64%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=35.71%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=61.43%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        5-9:object [missing=99.18%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        6:object [missing=98.1%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=36.84%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        6-10:object [missing=99.08%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_70bf559efd89
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_a210a677bcc2
+          school_count -> @sch_33cae01c0fe5
+        6-11:object [missing=99.36%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7cd3b0e37a58
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_5f29a43edeae
+          school_count -> @sch_33cae01c0fe5
+        6-12:object [missing=93.57%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=42.19%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=17.19%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        6-6:object [missing=99.78%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_9b942a448e1e
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_8008627609ce
+          school_count -> @sch_33cae01c0fe5
+        6-7:object [missing=98.62%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=46.15%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        6-8:object [missing=71.1%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=18.34%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=39.79%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        6-9:object [missing=98.6%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_c3f0dc758d98
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=21.43%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        7:object [missing=98.72%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ae8aa53c96d7
+          school_count -> @sch_33cae01c0fe5
+        7-10:object [missing=97.76%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=80.95%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=19.05%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        7-11:object [missing=98.73%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=8.33%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        7-12:object [missing=82.78%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=31.98%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=14.53%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        7-8:object [missing=82.48%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=37.71%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=41.71%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        7-9:object [missing=97.77%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_41b17e123e2b
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=9.52%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        8:object [missing=96.83%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=61.29%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        8-10:object [missing=98.82%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_50272582e23f
+          school_count -> @sch_33cae01c0fe5
+        8-11:object [missing=98.45%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_acb4adec25ce
+          school_count -> @sch_33cae01c0fe5
+        8-12:object [missing=92.1%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=92.31%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=26.92%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        8-9:object [missing=98.95%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        9:object [missing=98.67%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_d3f5aaa11259
+          school_count -> @sch_33cae01c0fe5
+        9-10:object [missing=96.93%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_e2a4a96ef86b
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=23.33%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        9-11:object [missing=96.6%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=94.12%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=14.71%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        9-12:object [missing=62.6%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=20.05%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=20.05%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        9-Adult:object [missing=99.49%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_3f342c38c8b8
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_acb4adec25ce
+          school_count -> @sch_33cae01c0fe5
+        9-Post Secondary:object [missing=99.42%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_8008627609ce
+          school_count -> @sch_33cae01c0fe5
+        Adult:object [missing=81.3%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=2.14%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        Adult-Adult -> @sch_7beffaa118b1
+        K:object [missing=94.0%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=38.33%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        K-1:object [missing=96.92%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=68.97%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=34.48%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        K-10:object [missing=99.41%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_be66a751eff3
+          school_count -> @sch_33cae01c0fe5
+        K-11:object [missing=99.04%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=87.5%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_5fbace2b5063
+          school_count -> @sch_33cae01c0fe5
+        K-12:object [missing=77.38%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=25.66%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=24.78%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        K-2:object [missing=96.07%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=56.76%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=51.35%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        K-3:object [missing=93.42%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=48.44%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=54.69%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        K-4:object [missing=94.74%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=38.0%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=58.0%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        K-5:object [missing=73.2%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=14.93%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=41.04%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        K-6:object [missing=75.6%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=30.33%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=47.13%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        K-7:object [missing=93.35%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=72.73%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=46.97%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        K-8:object [missing=58.02%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=15.99%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=64.92%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        K-9:object [missing=99.42%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_c4197154d4ba
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ae8aa53c96d7
+          school_count -> @sch_33cae01c0fe5
+        K-Adult:object [missing=98.68%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_9b942a448e1e
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        K-K:object [missing=99.57%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_9b942a448e1e
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ae8aa53c96d7
+          school_count -> @sch_33cae01c0fe5
+        P:object [missing=90.94%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=41.11%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        P-1:object [missing=99.89%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_9b942a448e1e
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_8008627609ce
+          school_count -> @sch_33cae01c0fe5
+        P-12:object [missing=99.09%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_9b942a448e1e
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_be66a751eff3
+          school_count -> @sch_33cae01c0fe5
+        P-2:object [missing=99.48%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_9b942a448e1e
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        P-5:object [missing=98.36%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=6.25%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_5fbace2b5063
+          school_count -> @sch_33cae01c0fe5
+        P-6:object [missing=98.64%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_9b942a448e1e
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=53.85%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        P-7:object [missing=99.8%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_9b942a448e1e
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_8008627609ce
+          school_count -> @sch_33cae01c0fe5
+        P-8:object [missing=98.85%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_9b942a448e1e
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=63.64%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        P-Adult:object [missing=98.77%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object [components=@cmp_da538ad4aa17]
+            frpm_pct_k12:number [missing=10.0%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_b236376206f3
+          school_count -> @sch_33cae01c0fe5
+        P-K:object [missing=99.37%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_bfcc7a9747c7
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_be66a751eff3
+          school_count -> @sch_33cae01c0fe5
+        P-P -> @sch_7beffaa118b1
+        Ungraded:object [missing=63.16%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=50.82%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        unknown_grade_span:object [missing=3.9%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_7dfd36df77da
+          presence_state -> @sch_55bd470a62fe
+          sat:object [components=@cmp_8a0fc35239f5]
+            ge_1500_rate:number [missing=65.35%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+      panel -> @sch_55bd470a62fe
+  program_mix:object
+    charter_count -> @sch_33cae01c0fe5
+    closed_count -> @sch_33cae01c0fe5
+    magnet_count -> @sch_33cae01c0fe5
+    presence_state -> @sch_55bd470a62fe
+    virtual_count -> @sch_33cae01c0fe5
+  schema_state:object
+    frpm -> @sch_55bd470a62fe
+    sat -> @sch_55bd470a62fe
+    schools -> @sch_55bd470a62fe
+    student_level_demographics -> @sch_55bd470a62fe
+  schools_by_grade_span:object
+    1:array [missing=99.26%]
+      []:object [template=@tpl_d1bd42430bc0]
+    1-10:array [missing=98.96%]
+      [] -> @sch_1b11c8ef1e63
+    1-12:array [missing=96.87%]
+      []:object [template=@tpl_d1bd42430bc0]
+    1-2:array [missing=99.14%]
+      [] -> @sch_1b11c8ef1e63
+    1-3:array [missing=99.48%]
+      [] -> @sch_1b11c8ef1e63
+    1-4:array [missing=99.78%]
+      [] -> @sch_07f2a5f88e88
+    1-5:array [missing=98.72%]
+      []:object [template=@tpl_d1bd42430bc0]
+    1-6:array [missing=98.55%]
+      [] -> @sch_20465c958ca7
+    1-7:array [missing=99.84%]
+      [] -> @sch_1b11c8ef1e63
+    1-8:array [missing=97.64%]
+      []:object [template=@tpl_d1bd42430bc0]
+    10:array [missing=98.78%]
+      []:object [template=@tpl_d1bd42430bc0]
+    10-11:array [missing=97.95%]
+      [] -> @sch_a67f14bb9258
+    10-12:array [missing=80.88%]
+      []:object [template=@tpl_d1bd42430bc0]
+    11:array [missing=98.88%]
+      []:object [template=@tpl_d1bd42430bc0]
+    11-12:array [missing=90.52%]
+      []:object [template=@tpl_d1bd42430bc0]
+    11-Adult:array [missing=99.7%]
+      [] -> @sch_1b11c8ef1e63
+    12:array [missing=95.8%]
+      []:object [template=@tpl_d1bd42430bc0]
+    12-Adult:array [missing=99.72%]
+      [] -> @sch_1b11c8ef1e63
+    2:array [missing=99.75%]
+      [] -> @sch_1b11c8ef1e63
+    2-10:array [missing=99.09%]
+      [] -> @sch_492277721c60
+    2-12:array [missing=98.57%]
+      []:object [template=@tpl_d1bd42430bc0]
+    2-3:array [missing=99.47%]
+      [] -> @sch_8c056fa5eda4
+    2-4:array [missing=95.0%]
+      [] -> @sch_1b11c8ef1e63
+    2-5:array [missing=99.11%]
+      [] -> @sch_8c056fa5eda4
+    2-6:array [missing=98.1%]
+      []:object [template=@tpl_d1bd42430bc0]
+    2-7:array [missing=99.78%]
+      [] -> @sch_1b11c8ef1e63
+    2-8:array [missing=99.26%]
+      []:object [template=@tpl_d1bd42430bc0]
+    3:array [missing=99.17%]
+      [] -> @sch_1ece93dc2aa0
+    3-12:array [missing=98.16%]
+      [] -> @sch_07f2a5f88e88
+    3-4:array [missing=99.67%]
+      [] -> @sch_07f2a5f88e88
+    3-5:array [missing=97.25%]
+      [] -> @sch_7f9b9d824110
+    3-6:array [missing=98.04%]
+      []:object [template=@tpl_d1bd42430bc0]
+    3-7:array [missing=99.72%]
+      [] -> @sch_1b11c8ef1e63
+    3-8:array [missing=98.99%]
+      [] -> @sch_a39ba08b4817
+    4:array [missing=99.25%]
+      [] -> @sch_1b11c8ef1e63
+    4-11:array [missing=99.66%]
+      [] -> @sch_1b11c8ef1e63
+    4-12:array [missing=98.6%]
+      [] -> @sch_6e467885d648
+    4-5:array [missing=98.2%]
+      []:object [template=@tpl_d1bd42430bc0]
+    4-6:array [missing=97.09%]
+      []:object [template=@tpl_d1bd42430bc0]
+    4-7:array [missing=99.63%]
+      [] -> @sch_7f9b9d824110
+    4-8:array [missing=97.36%]
+      []:object [template=@tpl_d1bd42430bc0]
+    5:array [missing=99.05%]
+      [] -> @sch_eb522f95b4fb
+    5-11:array [missing=99.79%]
+      [] -> @sch_492277721c60
+    5-12:array [missing=98.63%]
+      []:object [template=@tpl_d1bd42430bc0]
+    5-6:array [missing=97.78%]
+      []:object [template=@tpl_d1bd42430bc0]
+    5-7:array [missing=99.71%]
+      [] -> @sch_6e467885d648
+    5-8:array [missing=93.17%]
+      []:object [template=@tpl_d1bd42430bc0]
+    5-9:array [missing=99.18%]
+      [] -> @sch_1b11c8ef1e63
+    6:array [missing=98.1%]
+      [] -> @sch_eb522f95b4fb
+    6-10:array [missing=99.43%]
+      [] -> @sch_1b11c8ef1e63
+    6-11:array [missing=99.47%]
+      []:object [template=@tpl_d1bd42430bc0]
+    6-12:array [missing=95.08%]
+      []:object [template=@tpl_d1bd42430bc0]
+    6-7:array [missing=98.62%]
+      []:object [template=@tpl_d1bd42430bc0]
+    6-8:array [missing=72.07%]
+      []:object [template=@tpl_d1bd42430bc0]
+    6-9:array [missing=98.7%]
+      []:object [template=@tpl_d1bd42430bc0]
+    7:array [missing=98.72%]
+      []:object [template=@tpl_d1bd42430bc0]
+    7-10:array [missing=97.73%]
+      [] -> @sch_1ece93dc2aa0
+    7-11:array [missing=98.73%]
+      [] -> @sch_7f9b9d824110
+    7-12:array [missing=86.59%]
+      []:object [template=@tpl_d1bd42430bc0]
+    7-8:array [missing=83.28%]
+      []:object [template=@tpl_d1bd42430bc0]
+    7-9:array [missing=98.19%]
+      [] -> @sch_a67f14bb9258
+    8:array [missing=96.83%]
+      []:object [template=@tpl_d1bd42430bc0]
+    8-10:array [missing=98.82%]
+      []:object [template=@tpl_d1bd42430bc0]
+    8-11:array [missing=98.45%]
+      []:object [template=@tpl_d1bd42430bc0]
+    8-12:array [missing=92.4%]
+      []:object [template=@tpl_d1bd42430bc0]
+    8-9:array [missing=98.95%]
+      [] -> @sch_eb522f95b4fb
+    9:array [missing=98.67%]
+      [] -> @sch_1b11c8ef1e63
+    9-10:array [missing=96.93%]
+      [] -> @sch_07f2a5f88e88
+    9-11:array [missing=96.6%]
+      [] -> @sch_20465c958ca7
+    9-12:array [missing=63.4%]
+      []:object [template=@tpl_d1bd42430bc0]
+    9-Adult:array [missing=99.69%]
+      [] -> @sch_1b11c8ef1e63
+    9-Post Secondary:array [missing=99.42%]
+      [] -> @sch_1b11c8ef1e63
+    Adult:array [missing=81.3%]
+      []:object [template=@tpl_d1bd42430bc0]
+    K:array [missing=94.0%]
+      []:object [template=@tpl_d1bd42430bc0]
+    K-1:array [missing=97.03%]
+      []:object [template=@tpl_d1bd42430bc0]
+    K-10:array [missing=99.41%]
+      [] -> @sch_6e467885d648
+    K-11:array [missing=99.16%]
+      [] -> @sch_a39ba08b4817
+    K-12:array [missing=81.38%]
+      []:object [template=@tpl_d1bd42430bc0]
+    K-2:array [missing=96.28%]
+      []:object [template=@tpl_d1bd42430bc0]
+    K-3:array [missing=93.83%]
+      []:object [template=@tpl_d1bd42430bc0]
+    K-4:array [missing=95.16%]
+      []:object [template=@tpl_d1bd42430bc0]
+    K-5:array [missing=73.67%]
+      []:object [template=@tpl_d1bd42430bc0]
+    K-6:array [missing=76.9%]
+      []:object [template=@tpl_d1bd42430bc0]
+    K-7:array [missing=94.56%]
+      []:object [template=@tpl_d1bd42430bc0]
+    K-8:array [missing=61.02%]
+      []:object [template=@tpl_d1bd42430bc0]
+    K-9:array [missing=99.57%]
+      [] -> @sch_07f2a5f88e88
+    P:array [missing=90.94%]
+      [] -> @sch_1b11c8ef1e63
+    P-1:array [missing=99.89%]
+      [] -> @sch_1b11c8ef1e63
+    P-5:array [missing=99.88%]
+      [] -> @sch_1b11c8ef1e63
+    P-Adult:array [missing=99.86%]
+      [] -> @sch_1b11c8ef1e63
+    P-K:array [missing=99.55%]
+      [] -> @sch_1b11c8ef1e63
+    Ungraded:array [missing=63.16%]
+      [] -> @sch_1b11c8ef1e63
+    unknown_grade_span:array [missing=3.9%]
+      []:object [template=@tpl_d1bd42430bc0]
+collection school_profiles
+  _id -> @sch_55bd470a62fe
+  _provenance:object
+    source_keys:object
+      CDSCode -> @sch_55bd470a62fe
+      county -> @sch_55bd470a62fe
+      district -> @sch_55bd470a62fe
+    source_tables:array
+      []:string
+  assessment_panels:object
+    readiness_summary:object [components=@cmp_8a0fc35239f5]
+      ge_1500_rate:number [missing=90.0%]
+      presence_state -> @sch_55bd470a62fe
+      record_count -> @sch_33cae01c0fe5
+    sat_by_record_type:object
+      D:array [missing=97.1%]
+        []:object [template=@tpl_f6104c84c117]
+      S:array [missing=91.09%]
+        []:object [template=@tpl_f6104c84c117]
+  equity_panels:object
+    frpm_by_academic_year:object
+      2014-2015:object [missing=44.64%]
+        county -> @sch_55bd470a62fe
+        district -> @sch_55bd470a62fe
+        grade_spans:array
+          []:object
+            enrollment:number [missing=0.18%]
+            grade_span -> @sch_55bd470a62fe
+            high_grade -> @sch_55bd470a62fe
+            low_grade -> @sch_55bd470a62fe
+            meal_programs:object
+              free_meal_count:number [missing=1.18%]
+              free_pct:number [missing=1.18%]
+              frpm_count:number [missing=0.9%]
+              frpm_pct:number [missing=0.9%]
+              frpm_presence_state -> @sch_55bd470a62fe
+        presence_state -> @sch_55bd470a62fe
+        school_snapshots:array
+          []:object
+            calpads_certified:boolean
+            district_type -> @sch_55bd470a62fe
+            nslp_provision_status:object
+              presence_state -> @sch_55bd470a62fe
+              value:string [missing=82.82%]
+            school_name -> @sch_55bd470a62fe
+            school_type:string [missing=0.18%]
+    grade_span_history:object
+      1-12:array [missing=99.54%]
+        [] -> @sch_01de279e913c
+      1-3:array [missing=99.81%]
+        []:unknown
+      1-5:array [missing=99.8%]
+        []:unknown
+      1-6:array [missing=99.74%]
+        []:unknown
+      10:array [missing=99.62%]
+        []:unknown
+      10-11:array [missing=98.72%]
+        []:unknown
+      10-12:array [missing=99.1%]
+        []:unknown
+      11-12:array [missing=99.43%]
+        [] -> @sch_01de279e913c
+      12:array [missing=99.7%]
+        []:unknown
+      2-12:array [missing=98.51%]
+        [] -> @sch_01de279e913c
+      3-5:array [missing=99.87%]
+        []:unknown
+      3-6:array [missing=99.31%]
+        [] -> @sch_01de279e913c
+      3-8:array [missing=99.71%]
+        []:unknown
+      4-5:array [missing=99.53%]
+        [] -> @sch_01de279e913c
+      4-6:array [missing=99.62%]
+        [] -> @sch_01de279e913c
+      4-8:array [missing=99.66%]
+        [] -> @sch_01de279e913c
+      5:array [missing=99.59%]
+        []:unknown
+      5-12:array [missing=99.89%]
+        []:unknown
+      5-8:array [missing=99.52%]
+        [] -> @sch_01de279e913c
+      6:array [missing=99.73%]
+        []:unknown
+      6-10 -> @sch_a7fe4b6560ab
+      6-11:array [missing=99.55%]
+        []:unknown
+      6-12:array [missing=99.05%]
+        [] -> @sch_01de279e913c
+      6-6:array [missing=99.7%]
+        [] -> @sch_01de279e913c
+      6-7:array [missing=99.55%]
+        []:unknown
+      6-8:array [missing=94.14%]
+        [] -> @sch_01de279e913c
+      7-10:array [missing=99.78%]
+        []:unknown
+      7-11:array [missing=99.8%]
+        []:unknown
+      7-12:array [missing=98.39%]
+        [] -> @sch_01de279e913c
+      7-8:array [missing=96.64%]
+        [] -> @sch_01de279e913c
+      7-9:array [missing=99.88%]
+        []:unknown
+      8:array [missing=99.88%]
+        []:unknown
+      8-10:array [missing=99.87%]
+        []:unknown
+      8-11:array [missing=99.87%]
+        []:unknown
+      8-12:array [missing=99.19%]
+        [] -> @sch_01de279e913c
+      8-8:array [missing=99.78%]
+        [] -> @sch_01de279e913c
+      8-9:array [missing=99.81%]
+        []:unknown
+      9:array [missing=99.4%]
+        []:unknown
+      9-10:array [missing=99.7%]
+        []:unknown
+      9-11:array [missing=99.73%]
+        []:unknown
+      9-12:array [missing=86.19%]
+        [] -> @sch_01de279e913c
+      Adult:array [missing=97.79%]
+        []:unknown
+      K:array [missing=99.27%]
+        []:unknown
+      K-1:array [missing=99.41%]
+        [] -> @sch_01de279e913c
+      K-11:array [missing=99.72%]
+        []:unknown
+      K-12:array [missing=95.47%]
+        []:object [template=@tpl_9418f29b6d71]
+      K-2:array [missing=99.3%]
+        [] -> @sch_01de279e913c
+      K-3:array [missing=99.51%]
+        [] -> @sch_01de279e913c
+      K-4:array [missing=99.47%]
+        [] -> @sch_01de279e913c
+      K-5:array [missing=83.22%]
+        []:object [template=@tpl_9418f29b6d71]
+      K-6:array [missing=88.08%]
+        [] -> @sch_01de279e913c
+      K-8:array [missing=93.19%]
+        [] -> @sch_01de279e913c
+      P:array [missing=98.59%]
+        []:unknown
+      P-5 -> @sch_a7fe4b6560ab
+      P-6 -> @sch_a7fe4b6560ab
+      Ungraded:array [missing=86.7%]
+        []:unknown
+      unknown_grade_span:array [missing=92.38%]
+        []:unknown
+  panel_views:array
+    []:object
+      metrics_by_grade_span:object
+        1-12:object [missing=99.53%;template=@tpl_5cfb78b7554b]
+        1-3:object [missing=99.81%;template=@tpl_5cfb78b7554b]
+        1-5:object [missing=99.8%;template=@tpl_5cfb78b7554b]
+        1-6:object [missing=99.74%;template=@tpl_5cfb78b7554b]
+        1-8:object [missing=99.89%;template=@tpl_5cfb78b7554b]
+        10:object [missing=99.62%;template=@tpl_5cfb78b7554b]
+        10-11:object [missing=98.72%;template=@tpl_5cfb78b7554b]
+        10-12:object [missing=97.35%;template=@tpl_5cfb78b7554b]
+        11-12:object [missing=98.96%;template=@tpl_5cfb78b7554b]
+        12:object [missing=99.29%;template=@tpl_5cfb78b7554b]
+        2-10:object [missing=99.23%;template=@tpl_5cfb78b7554b]
+        3-5:object [missing=99.87%;template=@tpl_5cfb78b7554b]
+        3-6:object [missing=99.31%;template=@tpl_5cfb78b7554b]
+        3-8:object [missing=99.71%;template=@tpl_5cfb78b7554b]
+        4-12:object [missing=99.89%;template=@tpl_5cfb78b7554b]
+        4-5:object [missing=99.53%;template=@tpl_5cfb78b7554b]
+        4-6:object [missing=99.62%;template=@tpl_5cfb78b7554b]
+        4-8:object [missing=99.78%;template=@tpl_5cfb78b7554b]
+        5:object [missing=99.59%;template=@tpl_5cfb78b7554b]
+        5-12:object [missing=99.89%;template=@tpl_5cfb78b7554b]
+        5-6:object [missing=99.79%;template=@tpl_5cfb78b7554b]
+        5-8:object [missing=99.4%;template=@tpl_5cfb78b7554b]
+        6:object [missing=99.45%;template=@tpl_5cfb78b7554b]
+        6-11:object [missing=99.4%;template=@tpl_5cfb78b7554b]
+        6-12:object [missing=99.25%;template=@tpl_5cfb78b7554b]
+        6-7:object [missing=99.55%;template=@tpl_5cfb78b7554b]
+        6-8:object [missing=94.34%;template=@tpl_5cfb78b7554b]
+        7-10:object [missing=99.78%;template=@tpl_5cfb78b7554b]
+        7-11:object [missing=99.8%;template=@tpl_5cfb78b7554b]
+        7-12:object [missing=99.14%;template=@tpl_5cfb78b7554b]
+        7-8:object [missing=96.74%;template=@tpl_5cfb78b7554b]
+        7-9:object [missing=99.88%;template=@tpl_5cfb78b7554b]
+        8:object [missing=99.51%;template=@tpl_5cfb78b7554b]
+        8-10 -> @sch_42266096f199
+        8-11 -> @sch_42266096f199
+        8-12:object [missing=98.85%;template=@tpl_5cfb78b7554b]
+        8-9:object [missing=99.81%;template=@tpl_5cfb78b7554b]
+        9:object [missing=99.4%;template=@tpl_5cfb78b7554b]
+        9-10:object [missing=99.49%;template=@tpl_5cfb78b7554b]
+        9-11:object [missing=99.64%;template=@tpl_5cfb78b7554b]
+        9-12:object [missing=88.19%;template=@tpl_5cfb78b7554b]
+        Adult:object [missing=97.79%;template=@tpl_5cfb78b7554b]
+        K:object [missing=99.27%;template=@tpl_5cfb78b7554b]
+        K-1:object [missing=99.41%;template=@tpl_5cfb78b7554b]
+        K-11:object [missing=99.72%;template=@tpl_5cfb78b7554b]
+        K-12:object [missing=96.98%;template=@tpl_5cfb78b7554b]
+        K-2:object [missing=99.3%;template=@tpl_5cfb78b7554b]
+        K-3:object [missing=99.39%;template=@tpl_5cfb78b7554b]
+        K-4:object [missing=99.58%;template=@tpl_5cfb78b7554b]
+        K-5:object [missing=82.91%;template=@tpl_5cfb78b7554b]
+        K-6:object [missing=87.27%;template=@tpl_5cfb78b7554b]
+        K-7:object [missing=99.79%;template=@tpl_5cfb78b7554b]
+        K-8:object [missing=93.5%;template=@tpl_5cfb78b7554b]
+        P:object [missing=98.59%;template=@tpl_5cfb78b7554b]
+        Ungraded:object [missing=86.7%;template=@tpl_5cfb78b7554b]
+        unknown_grade_span:object [missing=92.28%;template=@tpl_5cfb78b7554b]
+      panel -> @sch_55bd470a62fe
+  schema_state:object
+    keys([external_demographics_table,frpm_panel,phone,sat_panel,school_name,website]) -> @sch_55bd470a62fe
+  school_profile:object
+    district_context:object
+      keys([county,county_key,district,district_key,doc_code,doc_type]) -> @sch_55bd470a62fe
+    grade_span:object
+      instructional_level:object
+        code:string [missing=7.7%]
+        name:string [missing=7.7%]
+        presence_state -> @sch_55bd470a62fe
+      offered:string [missing=21.0%]
+      presence_state -> @sch_55bd470a62fe
+      served:string [missing=32.2%]
+      span_key -> @sch_55bd470a62fe
+    identity:object
+      cds_code -> @sch_55bd470a62fe
+      name:object
+        presence_state -> @sch_55bd470a62fe
+        value -> @sch_55bd470a62fe
+      nces:object
+        district:object
+          presence_state -> @sch_55bd470a62fe
+          value:string [missing=6.1%]
+        school:object
+          presence_state -> @sch_55bd470a62fe
+          value:string [missing=27.8%]
+      status:object
+        closed_date:object
+          presence_state -> @sch_55bd470a62fe
+          value:string [missing=67.4%]
+        open_date:object
+          presence_state -> @sch_55bd470a62fe
+          value:string [missing=7.7%]
+        type -> @sch_55bd470a62fe
+    locale:object
+      contact:object
+        extension:object
+          presence_state -> @sch_55bd470a62fe
+          value:string [missing=97.1%]
+        phone:object
+          presence_state -> @sch_55bd470a62fe
+          value:string [missing=34.4%]
+        website:object
+          presence_state -> @sch_55bd470a62fe
+          value:string [missing=59.0%]
+      geo:object
+        latitude:number [missing=26.5%]
+        longitude:number [missing=26.5%]
+        presence_state -> @sch_55bd470a62fe
+      mailing_address -> @sch_e5eacd347427
+      physical_address -> @sch_e5eacd347427
+    programs:object
+      charter:object
+        flag:boolean
+        funding_type:object
+          presence_state -> @sch_55bd470a62fe
+          value:string [missing=90.7%]
+        number:object
+          presence_state -> @sch_55bd470a62fe
+          value:string [missing=89.6%]
+        presence_state -> @sch_55bd470a62fe
+      educational_option:object
+        code:string [missing=31.4%]
+        name:string [missing=31.4%]
+        presence_state -> @sch_55bd470a62fe
+      magnet:object
+        flag:boolean
+        presence_state -> @sch_55bd470a62fe
+      tags:array
+        []:string
+      virtual:object
+        code:string [missing=39.0%]
+        delivery_mode -> @sch_55bd470a62fe
+        presence_state -> @sch_55bd470a62fe
+definitions subtrees
+  @sch_55bd470a62fe:string
+  @sch_33cae01c0fe5:integer
+  @sch_8738ab7a5560:null [missing=100.0%]
+  @sch_8008627609ce:object [components=@cmp_8a0fc35239f5]
+    ge_1500_rate -> @sch_8738ab7a5560
+    presence_state -> @sch_55bd470a62fe
+    record_count -> @sch_33cae01c0fe5
+  @sch_390c5df8ba28:number
+  @sch_9b942a448e1e:object [components=@cmp_da538ad4aa17]
+    frpm_pct_k12 -> @sch_390c5df8ba28
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_570446bf4da1:object
+    2014-2015 -> @sch_9b942a448e1e
+  @sch_8f4c144d1ce8:object [missing=90.91%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_8008627609ce
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_570446bf4da1
+    school_count -> @sch_33cae01c0fe5
+  @sch_b236376206f3:object [components=@cmp_8a0fc35239f5]
+    ge_1500_rate -> @sch_390c5df8ba28
+    presence_state -> @sch_55bd470a62fe
+    record_count -> @sch_33cae01c0fe5
+  @sch_8d0f8264fa60:object
+  @sch_f82c4602f050:object [missing=96.67%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_8008627609ce
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_570446bf4da1
+    school_count -> @sch_33cae01c0fe5
+  @sch_d284a8acb642:object [missing=98.04%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_8008627609ce
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_8d0f8264fa60
+    school_count -> @sch_33cae01c0fe5
+  @sch_8f0c9d36a42e:object [missing=94.12%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_b236376206f3
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_570446bf4da1
+    school_count -> @sch_33cae01c0fe5
+  @sch_748d87b0f809:object [missing=94.12%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_8008627609ce
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_8d0f8264fa60
+    school_count -> @sch_33cae01c0fe5
+  @sch_90bbfc7c7770:object [missing=94.12%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_8008627609ce
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_570446bf4da1
+    school_count -> @sch_33cae01c0fe5
+  @sch_814d268909ff:object [missing=97.78%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_b236376206f3
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_570446bf4da1
+    school_count -> @sch_33cae01c0fe5
+  @sch_40dce079ce31:object [missing=96.97%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_8008627609ce
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_8d0f8264fa60
+    school_count -> @sch_33cae01c0fe5
+  @sch_f91a7176ba45:object [missing=80.0%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_b236376206f3
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_570446bf4da1
+    school_count -> @sch_33cae01c0fe5
+  @sch_17e0b7e62d4f:object [missing=97.92%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_b236376206f3
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_570446bf4da1
+    school_count -> @sch_33cae01c0fe5
+  @sch_cb89e6e06bad:object [missing=90.0%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_8008627609ce
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_570446bf4da1
+    school_count -> @sch_33cae01c0fe5
+  @sch_3ccb3c4dabfa:object [missing=98.21%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_8008627609ce
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_8d0f8264fa60
+    school_count -> @sch_33cae01c0fe5
+  @sch_8693334fd4a8:object [missing=98.21%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_8008627609ce
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_570446bf4da1
+    school_count -> @sch_33cae01c0fe5
+  @sch_7683d6708709:object [missing=91.67%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_8008627609ce
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_8d0f8264fa60
+    school_count -> @sch_33cae01c0fe5
+  @sch_bb580d74f907:object [missing=96.43%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_b236376206f3
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_570446bf4da1
+    school_count -> @sch_33cae01c0fe5
+  @sch_1e39695f58e9:object [missing=96.43%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_8008627609ce
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_8d0f8264fa60
+    school_count -> @sch_33cae01c0fe5
+  @sch_aa6c0be95174:object [missing=96.43%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_8008627609ce
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_570446bf4da1
+    school_count -> @sch_33cae01c0fe5
+  @sch_d0e018b53f8c:object [missing=92.31%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_8008627609ce
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_8d0f8264fa60
+    school_count -> @sch_33cae01c0fe5
+  @sch_953c1d9dd095:object [missing=92.31%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_b236376206f3
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_570446bf4da1
+    school_count -> @sch_33cae01c0fe5
+  @sch_f9861742f498:object [missing=95.83%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_8008627609ce
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_8d0f8264fa60
+    school_count -> @sch_33cae01c0fe5
+  @sch_1baee6d65535:object [missing=94.44%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_8008627609ce
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_570446bf4da1
+    school_count -> @sch_33cae01c0fe5
+  @sch_013a6de953ce:object [missing=94.74%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_8008627609ce
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_8d0f8264fa60
+    school_count -> @sch_33cae01c0fe5
+  @sch_41e394a0ffcc:object [missing=94.74%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_b236376206f3
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_570446bf4da1
+    school_count -> @sch_33cae01c0fe5
+  @sch_2996f8d7d5f5:object [missing=92.86%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_b236376206f3
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_570446bf4da1
+    school_count -> @sch_33cae01c0fe5
+  @sch_f35a045cb9cd:object [missing=97.14%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_b236376206f3
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_570446bf4da1
+    school_count -> @sch_33cae01c0fe5
+  @sch_25d03ff71877:object [missing=97.14%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_8008627609ce
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_570446bf4da1
+    school_count -> @sch_33cae01c0fe5
+  @sch_02ec1eb635ee:object [missing=97.14%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_8008627609ce
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_8d0f8264fa60
+    school_count -> @sch_33cae01c0fe5
+  @sch_1ace17ffc83f:object [missing=96.88%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_b236376206f3
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_570446bf4da1
+    school_count -> @sch_33cae01c0fe5
+  @sch_d35d24b94247:object [missing=98.08%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_8008627609ce
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_570446bf4da1
+    school_count -> @sch_33cae01c0fe5
+  @sch_9d7fa1f00411:object [missing=98.15%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_b236376206f3
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_570446bf4da1
+    school_count -> @sch_33cae01c0fe5
+  @sch_a67e394feec0:object [missing=98.15%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_8008627609ce
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_8d0f8264fa60
+    school_count -> @sch_33cae01c0fe5
+  @sch_36cb00dd3572:object [missing=98.11%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_b236376206f3
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_570446bf4da1
+    school_count -> @sch_33cae01c0fe5
+  @sch_60afad72067f:object [missing=97.62%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_8008627609ce
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_570446bf4da1
+    school_count -> @sch_33cae01c0fe5
+  @sch_6da6c1caf553:object [missing=98.28%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_8008627609ce
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_8d0f8264fa60
+    school_count -> @sch_33cae01c0fe5
+  @sch_393fd3763179:object
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_8008627609ce
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_8d0f8264fa60
+    school_count -> @sch_33cae01c0fe5
+  @sch_9dcfa5481cbd:object [missing=96.0%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_8008627609ce
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_8d0f8264fa60
+    school_count -> @sch_33cae01c0fe5
+  @sch_d8fe5e5a2b60:object [missing=97.22%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_8008627609ce
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_8d0f8264fa60
+    school_count -> @sch_33cae01c0fe5
+  @sch_b8a0c404e34e:object [missing=96.77%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_b236376206f3
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_570446bf4da1
+    school_count -> @sch_33cae01c0fe5
+  @sch_498593fddfbe:object [missing=75.0%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_b236376206f3
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_570446bf4da1
+    school_count -> @sch_33cae01c0fe5
+  @sch_4723b9277991:object [missing=97.87%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_b236376206f3
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_570446bf4da1
+    school_count -> @sch_33cae01c0fe5
+  @sch_9d737d9fda88:object [missing=97.87%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_8008627609ce
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_8d0f8264fa60
+    school_count -> @sch_33cae01c0fe5
+  @sch_cdc9294a88f9:object [missing=96.15%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_8008627609ce
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_8d0f8264fa60
+    school_count -> @sch_33cae01c0fe5
+  @sch_52aa5bab4008:object [missing=98.0%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_b236376206f3
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_570446bf4da1
+    school_count -> @sch_33cae01c0fe5
+  @sch_166405b96285:object [missing=98.0%]
+    active_school_count -> @sch_33cae01c0fe5
+    assessment_summary -> @sch_8008627609ce
+    district -> @sch_55bd470a62fe
+    equity_by_academic_year -> @sch_570446bf4da1
+    school_count -> @sch_33cae01c0fe5
+  @sch_7dfd36df77da:object [components=@cmp_21428d3dcd43]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_57d8a7d98868:object [missing=66.67%]
+    active_school_count -> @sch_33cae01c0fe5
+    frpm -> @sch_7dfd36df77da
+    presence_state -> @sch_55bd470a62fe
+    sat -> @sch_b236376206f3
+    school_count -> @sch_33cae01c0fe5
+  @sch_3f342c38c8b8:object [components=@cmp_da538ad4aa17]
+    frpm_pct_k12:number [missing=60.0%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_4c8ffe2edddb:object [components=@cmp_da538ad4aa17]
+    frpm_pct_k12:number [missing=85.71%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_f538c6c15345:object [missing=87.1%]
+    active_school_count -> @sch_33cae01c0fe5
+    frpm -> @sch_7dfd36df77da
+    presence_state -> @sch_55bd470a62fe
+    sat -> @sch_b236376206f3
+    school_count -> @sch_33cae01c0fe5
+  @sch_50272582e23f:object [components=@cmp_8a0fc35239f5]
+    ge_1500_rate:number [missing=9.09%]
+    presence_state -> @sch_55bd470a62fe
+    record_count -> @sch_33cae01c0fe5
+  @sch_d332b4f75726:number [missing=50.0%]
+  @sch_0d90518133c5:object [components=@cmp_da538ad4aa17]
+    frpm_pct_k12 -> @sch_d332b4f75726
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_9b22a24f0d19:object [missing=90.91%]
+    active_school_count -> @sch_33cae01c0fe5
+    frpm -> @sch_9b942a448e1e
+    presence_state -> @sch_55bd470a62fe
+    sat -> @sch_b236376206f3
+    school_count -> @sch_33cae01c0fe5
+  @sch_9c0a7d098780:object [components=@cmp_8a0fc35239f5]
+    ge_1500_rate:number [missing=4.55%]
+    presence_state -> @sch_55bd470a62fe
+    record_count -> @sch_33cae01c0fe5
+  @sch_a97b407ed34c:object [components=@cmp_8a0fc35239f5]
+    ge_1500_rate:number [missing=1.75%]
+    presence_state -> @sch_55bd470a62fe
+    record_count -> @sch_33cae01c0fe5
+  @sch_cf016559e8c1:object [missing=75.0%]
+    active_school_count -> @sch_33cae01c0fe5
+    frpm -> @sch_7dfd36df77da
+    presence_state -> @sch_55bd470a62fe
+    sat -> @sch_b236376206f3
+    school_count -> @sch_33cae01c0fe5
+  @sch_1db520bef829:object [components=@cmp_da538ad4aa17]
+    frpm_pct_k12:number [missing=85.11%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_d990b8eda6b1:object [missing=18.97%]
+    active_school_count -> @sch_33cae01c0fe5
+    frpm -> @sch_1db520bef829
+    presence_state -> @sch_55bd470a62fe
+    sat -> @sch_b236376206f3
+    school_count -> @sch_33cae01c0fe5
+  @sch_c3f0dc758d98:object [components=@cmp_da538ad4aa17]
+    frpm_pct_k12:number [missing=92.86%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_70bf559efd89:object [components=@cmp_da538ad4aa17]
+    frpm_pct_k12:number [missing=62.5%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_074778fa6363:object [components=@cmp_da538ad4aa17]
+    frpm_pct_k12:number [missing=88.89%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_417b1f15b932:object [missing=93.88%]
+    active_school_count -> @sch_33cae01c0fe5
+    frpm -> @sch_7dfd36df77da
+    presence_state -> @sch_55bd470a62fe
+    sat -> @sch_b236376206f3
+    school_count -> @sch_33cae01c0fe5
+  @sch_d3f5aaa11259:object [components=@cmp_8a0fc35239f5]
+    ge_1500_rate:number [missing=7.69%]
+    presence_state -> @sch_55bd470a62fe
+    record_count -> @sch_33cae01c0fe5
+  @sch_a39658753897:object [missing=94.23%]
+    active_school_count -> @sch_33cae01c0fe5
+    frpm -> @sch_7dfd36df77da
+    presence_state -> @sch_55bd470a62fe
+    sat -> @sch_b236376206f3
+    school_count -> @sch_33cae01c0fe5
+  @sch_3375b07daa61:object [missing=97.22%]
+    active_school_count -> @sch_33cae01c0fe5
+    frpm -> @sch_9b942a448e1e
+    presence_state -> @sch_55bd470a62fe
+    sat -> @sch_b236376206f3
+    school_count -> @sch_33cae01c0fe5
+  @sch_27fff44e87f1:object [components=@cmp_da538ad4aa17]
+    frpm_pct_k12:number [missing=66.67%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_4de9a7a152df:object [components=@cmp_da538ad4aa17]
+    frpm_pct_k12:number [missing=77.78%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_980211492d84:object [components=@cmp_8a0fc35239f5]
+    ge_1500_rate:number [missing=1.82%]
+    presence_state -> @sch_55bd470a62fe
+    record_count -> @sch_33cae01c0fe5
+  @sch_41b17e123e2b:object [components=@cmp_da538ad4aa17]
+    frpm_pct_k12:number [missing=57.14%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_81191ee24304:object [missing=88.89%]
+    active_school_count -> @sch_33cae01c0fe5
+    frpm -> @sch_9b942a448e1e
+    presence_state -> @sch_55bd470a62fe
+    sat -> @sch_b236376206f3
+    school_count -> @sch_33cae01c0fe5
+  @sch_e2a4a96ef86b:object [components=@cmp_da538ad4aa17]
+    frpm_pct_k12:number [missing=93.33%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_268724fe33e8:object [components=@cmp_8a0fc35239f5]
+    ge_1500_rate:number [missing=1.72%]
+    presence_state -> @sch_55bd470a62fe
+    record_count -> @sch_33cae01c0fe5
+  @sch_bfcc7a9747c7:object [components=@cmp_da538ad4aa17]
+    frpm_pct_k12:number [missing=33.33%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_d11ef4bfbf1b:object [components=@cmp_da538ad4aa17]
+    frpm_pct_k12:number [missing=40.0%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_2afecefb66ee:object [components=@cmp_8a0fc35239f5]
+    district -> @sch_55bd470a62fe
+    district_key -> @sch_55bd470a62fe
+    presence_state -> @sch_55bd470a62fe
+  @sch_8bc67119c394:array [missing=1.72%]
+    [] -> @sch_2afecefb66ee
+  @sch_35760b26d917:object [components=@cmp_8a0fc35239f5]
+    ge_1500_rate:number [missing=42.86%]
+    presence_state -> @sch_55bd470a62fe
+    record_count -> @sch_33cae01c0fe5
+  @sch_764129309da3:object [components=@cmp_8a0fc35239f5]
+    ge_1500_rate:number [missing=23.53%]
+    presence_state -> @sch_55bd470a62fe
+    record_count -> @sch_33cae01c0fe5
+  @sch_acb4adec25ce:object [components=@cmp_8a0fc35239f5]
+    ge_1500_rate:number [missing=40.0%]
+    presence_state -> @sch_55bd470a62fe
+    record_count -> @sch_33cae01c0fe5
+  @sch_ae8aa53c96d7:object [components=@cmp_8a0fc35239f5]
+    ge_1500_rate -> @sch_d332b4f75726
+    presence_state -> @sch_55bd470a62fe
+    record_count -> @sch_33cae01c0fe5
+  @sch_5fbace2b5063:object [components=@cmp_8a0fc35239f5]
+    ge_1500_rate:number [missing=37.5%]
+    presence_state -> @sch_55bd470a62fe
+    record_count -> @sch_33cae01c0fe5
+  @sch_7cd3b0e37a58:object [components=@cmp_da538ad4aa17]
+    frpm_pct_k12:number [missing=83.33%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_5f29a43edeae:object [components=@cmp_8a0fc35239f5]
+    ge_1500_rate:number [missing=16.67%]
+    presence_state -> @sch_55bd470a62fe
+    record_count -> @sch_33cae01c0fe5
+  @sch_be66a751eff3:object [components=@cmp_8a0fc35239f5]
+    ge_1500_rate:number [missing=33.33%]
+    presence_state -> @sch_55bd470a62fe
+    record_count -> @sch_33cae01c0fe5
+  @sch_c4197154d4ba:object [components=@cmp_da538ad4aa17]
+    frpm_pct_k12:number [missing=75.0%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_a210a677bcc2:object [components=@cmp_8a0fc35239f5]
+    ge_1500_rate:number [missing=12.5%]
+    presence_state -> @sch_55bd470a62fe
+    record_count -> @sch_33cae01c0fe5
+  @sch_7beffaa118b1:object [missing=99.79%]
+    active_school_count -> @sch_33cae01c0fe5
+    frpm -> @sch_9b942a448e1e
+    presence_state -> @sch_55bd470a62fe
+    sat -> @sch_b236376206f3
+    school_count -> @sch_33cae01c0fe5
+  @sch_1b11c8ef1e63:object [template=@tpl_d1bd42430bc0]
+  @sch_07f2a5f88e88:object [template=@tpl_d1bd42430bc0]
+  @sch_20465c958ca7:object [template=@tpl_d1bd42430bc0]
+  @sch_a67f14bb9258:object [template=@tpl_d1bd42430bc0]
+  @sch_492277721c60:object [template=@tpl_d1bd42430bc0]
+  @sch_8c056fa5eda4:object [template=@tpl_d1bd42430bc0]
+  @sch_1ece93dc2aa0:object [template=@tpl_d1bd42430bc0]
+  @sch_7f9b9d824110:object [template=@tpl_d1bd42430bc0]
+  @sch_a39ba08b4817:object [template=@tpl_d1bd42430bc0]
+  @sch_6e467885d648:object [template=@tpl_d1bd42430bc0]
+  @sch_eb522f95b4fb:object [template=@tpl_d1bd42430bc0]
+  @sch_01de279e913c:object [template=@tpl_9418f29b6d71]
+  @sch_a7fe4b6560ab:array [missing=99.44%]
+    [] -> @sch_01de279e913c
+  @sch_42266096f199:object [missing=99.75%;template=@tpl_5cfb78b7554b]
+  @sch_e5eacd347427:object
+    presence_state -> @sch_55bd470a62fe
+    keys([city,state,street,street_abbreviation,zip]):string [missing=1.2%]
+definitions templates
+  @tpl_5cfb78b7554b:unknown
+    frpm:object [missing=50.0%]
+      enrollment_k12:integer
+      free_meal_count_k12:integer
+      frpm_count_k12:integer
+      frpm_pct_k12:null [missing=100.0%]
+      presence_state:string
+      school_count:integer
+    panel_presence_state:string [missing=50.0%]
+    profile_presence_state:string
+    program_tags:array
+      []:string
+    sat:object [missing=50.0%]
+      ge_1500:integer
+      ge_1500_rate:null [missing=100.0%]
+      presence_state:string
+      record_count:integer
+      tested:integer
+    status:string
+  @tpl_d1bd42430bc0:unknown
+    cds_code:string
+    frpm:object
+      enrollment_k12:integer
+      free_meal_count_k12:integer
+      frpm_count_k12:integer
+      frpm_pct_k12:null [missing=100.0%]
+      presence_state:string
+      school_count:integer
+    program_tags:array
+      []:string
+    school:string
+    status:string
+  @tpl_9418f29b6d71:unknown
+    academic_year:string
+    enrollment_k12:number
+    frpm_pct_k12:number
+    presence_state:string
+    school_name:string
+  @tpl_f6104c84c117:unknown
+    cds:string
+    county_name:string
+    district_name:string
+    enroll12:integer
+    readiness:object
+      ge_1500_rate:number [missing=11.78%]
+      num_ge_1500:integer [missing=31.92%]
+    record_type:string
+    school_name:object
+      presence_state:string
+      value:string
+    scores:object
+      math:integer [missing=31.92%]
+      reading:integer [missing=31.92%]
+      score_presence_state:string
+      writing:integer [missing=31.92%]
+    tested:integer
+definitions components
+  @cmp_da538ad4aa17:unknown
+    enrollment_k12:number
+    free_meal_count_k12:number
+    frpm_count_k12:number
+  @cmp_8a0fc35239f5:unknown
+    ge_1500:integer
+    tested:integer
+  @cmp_21428d3dcd43:unknown
+    enrollment_k12:integer
+    free_meal_count_k12:integer
+    frpm_count_k12:integer
+    frpm_pct_k12:null [missing=100.0%]

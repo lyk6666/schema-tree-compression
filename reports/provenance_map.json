@@ -1,0 +1,90 @@
+{
+  "california_schools": {
+    "source_file": "schema_tree_california_schools.json",
+    "source_sha256": "d91a0175bb92018cbe5ef469b730e58936d821ae041fed28160ad2a5841ec573",
+    "canonical_sha256": "f78dbf93d278b8ff0e0d2d89aecb1647d97de8399c80f2670acd32dae1495f71",
+    "exact_profile_sha256": "237f4215d076c59f6f1976210daa4b6b1a76106bf0d759ad56d38c3a2fd53394",
+    "covering_source_exact_sha256": "e6758b31c2dedca970297f48fe76f6f495175b7ef9668e254aefaaeb44eff493",
+    "aggressive_source_covering_sha256": "cea4511052af785b8fc53a4c6ac6c4fd2969cde3917c404e494ecff4d1514f11"
+  },
+  "codebase_community": {
+    "source_file": "schema_tree_codebase_community.json",
+    "source_sha256": "ab7476a22c0b85fbbdb63b2c4dad5640ba5a0298b3ad49373734d39620e411a4",
+    "canonical_sha256": "e2cb64132c551b7bda28a7554c6b1d64bda004d2bf83bfba4ec1b1794b64ea53",
+    "exact_profile_sha256": "8d4c57f53fe3acde0c540e95c85f1a78565c703fc953a0f2839fa89c3bb71d31",
+    "covering_source_exact_sha256": "f7207243cf343b5f45cd8dc484cf73aab187a2ce069cc94afafd0f4a24b72112",
+    "aggressive_source_covering_sha256": "188900ab9a014d3f9fb53d240909733a0f2939a9c9d1064e1a7acbe6adabec63"
+  },
+  "debit_card_specializing": {
+    "source_file": "schema_tree_debit_card_specializing.json",
+    "source_sha256": "998e3238e9206717b4b8620d8ac6abd5b800dfb3d7f81953ab9f290dcbb9f2b2",
+    "canonical_sha256": "c33563057c8b92579ed063a1ef79c58eddda7d46c11b1f18933043000db6be7b",
+    "exact_profile_sha256": "4a940762a9c0087d980e1d84f9ee8c23cb62ff345f5dae1dc74d23347797c7a6",
+    "covering_source_exact_sha256": "cd8edb2a5127cd21b13d55417c8d10e3ddad7a87031849ca4905a1c7c57a73a3",
+    "aggressive_source_covering_sha256": "e64bbff2c5ce3bd49e366b58a67e355f51a3723a8b7df55e1027490ef1afa747"
+  },
+  "european_football_2": {
+    "source_file": "schema_tree_european_football_2.json",
+    "source_sha256": "403a22c9140785c91fba718d2104223e67cc675b3bd0324f0262ea8ef2784e0a",
+    "canonical_sha256": "ce09af6c3219eae57548f193d4b16a63832ca5c517adf6bd7a08bed3db475bb1",
+    "exact_profile_sha256": "35a277cb1ad99ac222a2453a4962f0cadf67652f51c5b38c02798921791a7d1d",
+    "covering_source_exact_sha256": "cb8f7a0c87eb224adf6c00c7e52ddf24be508b34e1013a337a4a26243eaba1bc",
+    "aggressive_source_covering_sha256": "589d01abb71c95aa0dfb3c1881acc513f222a397c7f93181d672a79c2daba2c9"
+  },
+  "financial": {
+    "source_file": "schema_tree_financial.json",
+    "source_sha256": "a8b915841479c9e00decbabdd08ee49259ed566999efae1adfee469b1bd9e4fe",
+    "canonical_sha256": "cf1797615815cc717d405f89ab7ee8a6a3b68360d94823b868d82751b8bfe1ac",
+    "exact_profile_sha256": "0951351e4be47b5b93d17558f7d4e5b58e56b61a305d91be019eda4a8391e790",
+    "covering_source_exact_sha256": "c9e1d4051958c540116b49d933352b10be69cea359d300e3e74516ac20694271",
+    "aggressive_source_covering_sha256": "fff0ae113a732c5fb8030f628f4bbfe469db43e6c81e3f25e81e4c49926ba098"
+  },
+  "formula_1": {
+    "source_file": "schema_tree_formula_1.json",
+    "source_sha256": "c257cee5479e1956f27bc747b3691070663dd24de44ad9b7bd78d0f1a4740b47",
+    "canonical_sha256": "9d17d297bf1e5260b18d65028bb6f117d57956e1b5ac44c2f127816683b37fdb",
+    "exact_profile_sha256": "1d130bb4c7f967bad2204d3e5c9ac9c369394d19d2ed5be54fdc03e9a23f2690",
+    "covering_source_exact_sha256": "5af305279a79ac65e5f71aa96600ccb976b7671ee4cfe64db8da90ddf8d2fef8",
+    "aggressive_source_covering_sha256": "152e49406419bebc35b86a0873d4fc4ab7c5f19065ebb57678d4e5b0f920b6fc"
+  },
+  "student_club": {
+    "source_file": "schema_tree_student_club.json",
+    "source_sha256": "420a2825e81ff93d10aa8a3218acbbf8f9d9d3eff2715f9b148010cc2a303116",
+    "canonical_sha256": "cc53ebfd867f7944e567fe31c3429151e855967e45513be67943e833e440a0b7",
+    "exact_profile_sha256": "d84b5d2a55bf1ed52aeb314e94abb7360782dbe7329559e6760f92b0e4428c2b",
+    "covering_source_exact_sha256": "35caa6542b92e5ce47bbb69965c4e4238a0650bd4aa0a20f85c4df5d3c978176",
+    "aggressive_source_covering_sha256": "abfc86c6c772114a17a51631f574459ba7d1d2d5fa98e18e375403d3f3561a2e"
+  },
+  "superhero": {
+    "source_file": "schema_tree_superhero.json",
+    "source_sha256": "4bfa270149573646d08afc91f5180246e972676d13a1a2f52312bd812c6a7369",
+    "canonical_sha256": "e6ed3b8a4b85657cfb0d0a9360a1696d81dd1d5f5df9372d1a2a127da64f87a6",
+    "exact_profile_sha256": "7278474dd0f1e2690695307fc6d0903c6f378b22bb439df599b03093ed205de0",
+    "covering_source_exact_sha256": "b533b9fdeac9e85a82985af739a1991305a5a87a33ff13221c9506b0ceb2f2b8",
+    "aggressive_source_covering_sha256": "8537bf6be26fba13a2d3bfbe8c92eaefbbdf9b969520aa432a9e9b0b2441a0d4"
+  },
+  "thrombosis_prediction": {
+    "source_file": "schema_tree_thrombosis_prediction.json",
+    "source_sha256": "0e2ab8c056dcb649ad6c53e9ba8677fef68112cff05f9a32b9d4d53e533621d4",
+    "canonical_sha256": "9cdfe89b2c1548fe263ac7e5d5bd689094497a48af5d81622667f57f32c21a57",
+    "exact_profile_sha256": "aa63c09396e9a463862f8772c499efc27c49c895beff405e0d1de423eabcbd0a",
+    "covering_source_exact_sha256": "8f9a94dd130d74345e83a337111219e66df3fa4e5091ded2777d1b2ee24058ce",
+    "aggressive_source_covering_sha256": "7ff28036443d0c7e2c345e1622081fef25d38de80c2c608e5cff443b70592fa0"
+  },
+  "toxicology": {
+    "source_file": "schema_tree_toxicology.json",
+    "source_sha256": "8c20cad4c420a9fdc25ddea375d1a69fe2295d8f94aa61de6a2a76c4c31adc1d",
+    "canonical_sha256": "ac67da5530d6e5be7f6f352097f889867ed47897bd6c9257129eb67745348c55",
+    "exact_profile_sha256": "b2ed819902dac4439d81a4fa316768ac35a7d7245cb5ab4d88e53fbdbc0fe0a1",
+    "covering_source_exact_sha256": "47fe655364769b40b93ec2b2e46cf54feacd04578d07a853f3f86345f4f78b9d",
+    "aggressive_source_covering_sha256": "1500151ce3af634b8cbfe4d5b641182fc2e515d10d8acd0d75ad9cc2fc271c21"
+  },
+  "card_games": {
+    "source_file": "schema_tree_card_games.json",
+    "source_sha256": "d5117b89ff70469b5de791f7b115bd985a857342ba5b55e14269a145d18d4f20",
+    "canonical_sha256": "401b11c2808d9e4f58c3ae351417bb4e5bd87e6a8a0604547cd7218b91c1ca47",
+    "exact_profile_sha256": "7958917ca16aab3aa097c4aa768229fc3f479c588f8fddee2d889f2da8e06b43",
+    "covering_source_exact_sha256": "b70a89a69b33b5a3351ece613b763e19ff51e48200afe7a8fa792533bcfee2f1",
+    "aggressive_source_covering_sha256": "a47b1c8c56dcc1220450d22f4d0b0241d7029ab35e3fa44ffa04d85e1d373626"
+  }
+}

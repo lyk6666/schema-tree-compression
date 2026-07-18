@@ -1,0 +1,168 @@
+database card_games
+profile aggressive
+collection card_print_dossiers
+  _id:string
+  card_id:integer
+  gameplay:object
+    combat:object
+      loyalty:object
+        state:string
+        value:string [missing=98.3%]
+      power:object
+        state:string
+        value:string [missing=50.3%]
+      toughness:object
+        state:string
+        value:string [missing=50.3%]
+    mana:object
+      color_identity:array
+        []:string
+      colors:array
+        []:string
+      converted:number
+      cost:string [missing=9.3%]
+    rules_text:object
+      keywords:array
+        []:string
+      oracle:object
+        state:string
+        value:string [missing=1.4%]
+      original:object
+        state:string
+        value:string [missing=17.5%]
+    type_line:object
+      oracle:string
+      original:string [missing=16.4%]
+      subtypes:array
+        []:string
+      supertypes:array
+        []:string
+      types:array
+        []:string
+  legality:object
+    by_format:object
+      <CATEGORY#v1>:object [missing=48.87%]
+        events:array
+          []:object
+            format:string
+            legality_id:integer
+            status:string
+            status_presence_state:string
+        latest_status:string
+        status_presence_state:string
+    format_count:integer
+  localization:object
+    language_count:integer
+    translations_by_language:object
+      <CATEGORY#v1> -> @sch_8267e79d1c1a
+  print_features:object
+    availability:array
+      []:string
+    border_color:string
+    flags_by_name:object
+      <CATEGORY#v1>:object
+        state:string
+        value:boolean
+    tags:array
+      []:string
+  print_identity:object
+    artist:string
+    ascii_name:null [missing=100.0%]
+    layout:string
+    name:string
+    number:string
+    rarity:string
+    set:object
+      code:string
+      name:string
+      release_date:string
+      type:string
+    side:object
+      state:string
+      value:string [missing=96.0%]
+    uuid:string
+  rulings:object
+    by_year:object
+      <YYYY#v1>:object [missing=96.68%]
+        events:array
+          []:object
+            date:string
+            ruling_id:integer
+            text -> @sch_94d424826fee
+    ruling_count:integer
+  schema_state:object
+    digital_faces:string
+    foreign_data:string
+    legalities:string
+    power:string
+    rulings:string
+  views:array
+    []:object
+      status_by_format:object [missing=50.0%]
+        <CATEGORY#v1>:object [missing=48.87%]
+          status:string
+          status_presence_state:string
+      translations_by_language:object [missing=49.97%]
+        <CATEGORY#v1> -> @sch_8267e79d1c1a
+      view_id:string
+collection set_release_ecosystems
+  _id:string
+  cards_by_rarity:object
+    common:object [missing=49.36%]
+      cards -> @sch_931a1839a96e
+    mythic:object [missing=57.45%]
+      cards -> @sch_931a1839a96e
+    rare:object [missing=14.78%]
+      cards:array
+        []:object
+          artist:string [missing=0.1%]
+          layout:string
+          name:string
+          number:string
+          uuid:string
+    uncommon:object [missing=48.36%]
+      cards -> @sch_931a1839a96e
+  release:object
+    block:object
+      state:string
+      value:string [missing=50.64%]
+    date:string
+    foil_policy:object
+      foil_only:boolean
+      foreign_only:boolean
+      online_only:boolean
+    name:string
+    sizes:object
+      base:integer
+      total:integer
+    type:string
+  schema_state:object
+    booster_schema:string
+    cards:string
+    parent_code:string
+    translations:string
+  set_code:string
+  translations_by_language:object
+    <CATEGORY#v1>:object [missing=77.92%]
+      translation:string [missing=19.09%]
+      translation_presence_state:string
+definitions subtrees
+  @sch_94d424826fee:object
+    state:string
+    value:string
+  @sch_5254d7e66bb2:object
+    foreign_data_id:integer
+    multiverse_id:integer [missing=8.71%]
+    name:string
+    text -> @sch_94d424826fee
+    type -> @sch_94d424826fee
+  @sch_8267e79d1c1a:array [missing=42.56%]
+    [] -> @sch_5254d7e66bb2
+  @sch_35c389e9888b:object
+    artist:string
+    layout:string
+    name:string
+    number:string
+    uuid:string
+  @sch_931a1839a96e:array
+    [] -> @sch_35c389e9888b

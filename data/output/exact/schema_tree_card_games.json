@@ -1,0 +1,1444 @@
+{
+  "format": "schema-compression-profiles/exact",
+  "format_version": 1,
+  "profile": "exact",
+  "database_name": "card_games",
+  "source_canonical_sha256": "401b11c2808d9e4f58c3ae351417bb4e5bd87e6a8a0604547cd7218b91c1ca47",
+  "root": {
+    "collections": {
+      "card_print_dossiers": {
+        "field_count": 10,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": true,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "card_id": {
+            "missingOrNullPercentage": 0.0,
+            "type": "integer"
+          },
+          "gameplay": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "combat": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "loyalty": {
+                    "missingOrNullPercentage": 0.0,
+                    "properties": {
+                      "state": {
+                        "$schemaRef": "sch_55bd470a62fe"
+                      },
+                      "value": {
+                        "missingOrNullPercentage": 98.3,
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "power": {
+                    "$schemaRef": "sch_ea51163758a4"
+                  },
+                  "toughness": {
+                    "$schemaRef": "sch_ea51163758a4"
+                  }
+                },
+                "type": "object"
+              },
+              "mana": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "color_identity": {
+                    "$schemaRef": "sch_e51b33f821ec"
+                  },
+                  "colors": {
+                    "$schemaRef": "sch_e51b33f821ec"
+                  },
+                  "converted": {
+                    "missingOrNullPercentage": 0.0,
+                    "type": "number"
+                  },
+                  "cost": {
+                    "missingOrNullPercentage": 9.3,
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "rules_text": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "keywords": {
+                    "$schemaRef": "sch_e51b33f821ec"
+                  },
+                  "oracle": {
+                    "missingOrNullPercentage": 0.0,
+                    "properties": {
+                      "state": {
+                        "$schemaRef": "sch_55bd470a62fe"
+                      },
+                      "value": {
+                        "missingOrNullPercentage": 1.4,
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "original": {
+                    "missingOrNullPercentage": 0.0,
+                    "properties": {
+                      "state": {
+                        "$schemaRef": "sch_55bd470a62fe"
+                      },
+                      "value": {
+                        "missingOrNullPercentage": 17.5,
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              },
+              "type_line": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "oracle": {
+                    "$schemaRef": "sch_55bd470a62fe"
+                  },
+                  "original": {
+                    "missingOrNullPercentage": 16.4,
+                    "type": "string"
+                  },
+                  "subtypes": {
+                    "$schemaRef": "sch_e51b33f821ec"
+                  },
+                  "supertypes": {
+                    "$schemaRef": "sch_e51b33f821ec"
+                  },
+                  "types": {
+                    "$schemaRef": "sch_e51b33f821ec"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          },
+          "legality": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "by_format": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "brawl": {
+                    "$schemaRef": "sch_f7c3f351c186"
+                  },
+                  "commander": {
+                    "$schemaRef": "sch_805e68d01929"
+                  },
+                  "duel": {
+                    "$schemaRef": "sch_805e68d01929"
+                  },
+                  "future": {
+                    "$schemaRef": "sch_f7c3f351c186"
+                  },
+                  "gladiator": {
+                    "$schemaRef": "sch_0d242eeeb6a0"
+                  },
+                  "historic": {
+                    "$schemaRef": "sch_0d242eeeb6a0"
+                  },
+                  "legacy": {
+                    "$schemaRef": "sch_805e68d01929"
+                  },
+                  "modern": {
+                    "missingOrNullPercentage": 20.6,
+                    "properties": {
+                      "status_presence_state": {
+                        "$schemaRef": "sch_55bd470a62fe"
+                      }
+                    },
+                    "type": "object",
+                    "property_components": [
+                      "cmp_97dfddf5fe36"
+                    ]
+                  },
+                  "oldschool": {
+                    "missingOrNullPercentage": 95.28,
+                    "properties": {
+                      "status_presence_state": {
+                        "$schemaRef": "sch_55bd470a62fe"
+                      }
+                    },
+                    "type": "object",
+                    "property_components": [
+                      "cmp_97dfddf5fe36"
+                    ]
+                  },
+                  "pauper": {
+                    "missingOrNullPercentage": 60.93,
+                    "properties": {
+                      "status_presence_state": {
+                        "$schemaRef": "sch_55bd470a62fe"
+                      }
+                    },
+                    "type": "object",
+                    "property_components": [
+                      "cmp_97dfddf5fe36"
+                    ]
+                  },
+                  "penny": {
+                    "missingOrNullPercentage": 30.2,
+                    "properties": {
+                      "status_presence_state": {
+                        "$schemaRef": "sch_55bd470a62fe"
+                      }
+                    },
+                    "type": "object",
+                    "property_components": [
+                      "cmp_97dfddf5fe36"
+                    ]
+                  },
+                  "pioneer": {
+                    "missingOrNullPercentage": 53.6,
+                    "properties": {
+                      "status_presence_state": {
+                        "$schemaRef": "sch_55bd470a62fe"
+                      }
+                    },
+                    "type": "object",
+                    "property_components": [
+                      "cmp_97dfddf5fe36"
+                    ]
+                  },
+                  "premodern": {
+                    "missingOrNullPercentage": 72.85,
+                    "properties": {
+                      "status_presence_state": {
+                        "$schemaRef": "sch_55bd470a62fe"
+                      }
+                    },
+                    "type": "object",
+                    "property_components": [
+                      "cmp_97dfddf5fe36"
+                    ]
+                  },
+                  "standard": {
+                    "$schemaRef": "sch_f7c3f351c186"
+                  },
+                  "vintage": {
+                    "$schemaRef": "sch_805e68d01929"
+                  }
+                },
+                "type": "object"
+              },
+              "format_count": {
+                "missingOrNullPercentage": 0.0,
+                "type": "integer"
+              }
+            },
+            "type": "object"
+          },
+          "localization": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "language_count": {
+                "missingOrNullPercentage": 0.0,
+                "type": "integer"
+              },
+              "translations_by_language": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "Chinese Simplified": {
+                    "$schemaRef": "sch_039eb86cee8e"
+                  },
+                  "Chinese Traditional": {
+                    "items": {
+                      "type": "object",
+                      "template_ref": "tpl_2f1e82bbc8f5"
+                    },
+                    "missingOrNullPercentage": 66.07,
+                    "type": "array"
+                  },
+                  "French": {
+                    "$schemaRef": "sch_37973eca3f12"
+                  },
+                  "German": {
+                    "$schemaRef": "sch_afea5b96b850"
+                  },
+                  "Italian": {
+                    "$schemaRef": "sch_3bf4db1c9a23"
+                  },
+                  "Japanese": {
+                    "$schemaRef": "sch_db9d1256839e"
+                  },
+                  "Korean": {
+                    "$schemaRef": "sch_537359cdd6df"
+                  },
+                  "Portuguese (Brazil)": {
+                    "$schemaRef": "sch_470a87f28d8d"
+                  },
+                  "Russian": {
+                    "items": {
+                      "type": "object",
+                      "template_ref": "tpl_2f1e82bbc8f5"
+                    },
+                    "missingOrNullPercentage": 53.95,
+                    "type": "array"
+                  },
+                  "Spanish": {
+                    "$schemaRef": "sch_b59f4930a72b"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          },
+          "print_features": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "availability": {
+                "$schemaRef": "sch_e51b33f821ec"
+              },
+              "border_color": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "flags_by_name": {
+                "missingOrNullPercentage": 0.0,
+                "type": "object",
+                "exact_key_groups": [
+                  {
+                    "key_pattern": "CATEGORY",
+                    "key_encoding": {
+                      "kind": "list",
+                      "values": [
+                        "content_warning",
+                        "has_foil",
+                        "has_nonfoil",
+                        "is_promo",
+                        "is_reprint"
+                      ]
+                    },
+                    "key_count": 5,
+                    "value_schema": {
+                      "missingOrNullPercentage": 0.0,
+                      "properties": {
+                        "state": {
+                          "$schemaRef": "sch_55bd470a62fe"
+                        },
+                        "value": {
+                          "missingOrNullPercentage": 0.0,
+                          "type": "boolean"
+                        }
+                      },
+                      "type": "object"
+                    }
+                  }
+                ],
+                "exact_key_group_format": 1
+              },
+              "tags": {
+                "$schemaRef": "sch_e51b33f821ec"
+              }
+            },
+            "type": "object"
+          },
+          "print_identity": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "ascii_name": {
+                "missingOrNullPercentage": 100.0,
+                "type": null
+              },
+              "set": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "code": {
+                    "$schemaRef": "sch_55bd470a62fe"
+                  },
+                  "name": {
+                    "$schemaRef": "sch_55bd470a62fe"
+                  },
+                  "release_date": {
+                    "$schemaRef": "sch_55bd470a62fe"
+                  },
+                  "type": {
+                    "$schemaRef": "sch_55bd470a62fe"
+                  }
+                },
+                "type": "object"
+              },
+              "side": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "state": {
+                    "$schemaRef": "sch_55bd470a62fe"
+                  },
+                  "value": {
+                    "missingOrNullPercentage": 96.0,
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object",
+            "exact_key_groups": [
+              {
+                "key_pattern": "EXACT_KEYSET",
+                "key_encoding": {
+                  "kind": "list",
+                  "values": [
+                    "artist",
+                    "layout",
+                    "name",
+                    "number",
+                    "rarity",
+                    "uuid"
+                  ]
+                },
+                "key_count": 6,
+                "value_schema": {
+                  "$schemaRef": "sch_55bd470a62fe"
+                }
+              }
+            ],
+            "exact_key_group_format": 1
+          },
+          "rulings": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "by_year": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "2004": {
+                    "missingOrNullPercentage": 95.19,
+                    "properties": {
+                      "events": {
+                        "$schemaRef": "sch_8a9461ebf9a0"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "2005": {
+                    "missingOrNullPercentage": 98.89,
+                    "properties": {
+                      "events": {
+                        "$schemaRef": "sch_8a9461ebf9a0"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "2006": {
+                    "missingOrNullPercentage": 99.06,
+                    "properties": {
+                      "events": {
+                        "$schemaRef": "sch_8a9461ebf9a0"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "2007": {
+                    "missingOrNullPercentage": 98.12,
+                    "properties": {
+                      "events": {
+                        "$schemaRef": "sch_8a9461ebf9a0"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "2008": {
+                    "missingOrNullPercentage": 96.08,
+                    "properties": {
+                      "events": {
+                        "$schemaRef": "sch_8a9461ebf9a0"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "2009": {
+                    "missingOrNullPercentage": 96.05,
+                    "properties": {
+                      "events": {
+                        "$schemaRef": "sch_8a9461ebf9a0"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "2010": {
+                    "missingOrNullPercentage": 97.92,
+                    "properties": {
+                      "events": {
+                        "$schemaRef": "sch_8a9461ebf9a0"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "2011": {
+                    "missingOrNullPercentage": 97.69,
+                    "properties": {
+                      "events": {
+                        "$schemaRef": "sch_8a9461ebf9a0"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "2012": {
+                    "missingOrNullPercentage": 99.02,
+                    "properties": {
+                      "events": {
+                        "$schemaRef": "sch_8a9461ebf9a0"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "2013": {
+                    "missingOrNullPercentage": 94.21,
+                    "properties": {
+                      "events": {
+                        "$schemaRef": "sch_8a9461ebf9a0"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "2014": {
+                    "missingOrNullPercentage": 97.37,
+                    "properties": {
+                      "events": {
+                        "$schemaRef": "sch_8a9461ebf9a0"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "2015": {
+                    "missingOrNullPercentage": 97.53,
+                    "properties": {
+                      "events": {
+                        "$schemaRef": "sch_8a9461ebf9a0"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "2016": {
+                    "missingOrNullPercentage": 95.35,
+                    "properties": {
+                      "events": {
+                        "$schemaRef": "sch_8a9461ebf9a0"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "2017": {
+                    "missingOrNullPercentage": 94.63,
+                    "properties": {
+                      "events": {
+                        "$schemaRef": "sch_8a9461ebf9a0"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "2018": {
+                    "missingOrNullPercentage": 94.95,
+                    "properties": {
+                      "events": {
+                        "$schemaRef": "sch_8a9461ebf9a0"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "2019": {
+                    "missingOrNullPercentage": 96.0,
+                    "properties": {
+                      "events": {
+                        "$schemaRef": "sch_8a9461ebf9a0"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "2020": {
+                    "missingOrNullPercentage": 93.24,
+                    "properties": {
+                      "events": {
+                        "$schemaRef": "sch_8a9461ebf9a0"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "2021": {
+                    "missingOrNullPercentage": 98.91,
+                    "properties": {
+                      "events": {
+                        "$schemaRef": "sch_8a9461ebf9a0"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              },
+              "ruling_count": {
+                "missingOrNullPercentage": 0.0,
+                "type": "integer"
+              }
+            },
+            "type": "object"
+          },
+          "schema_state": {
+            "missingOrNullPercentage": 0.0,
+            "type": "object",
+            "exact_key_groups": [
+              {
+                "key_pattern": "EXACT_KEYSET",
+                "key_encoding": {
+                  "kind": "list",
+                  "values": [
+                    "digital_faces",
+                    "foreign_data",
+                    "legalities",
+                    "power",
+                    "rulings"
+                  ]
+                },
+                "key_count": 5,
+                "value_schema": {
+                  "$schemaRef": "sch_55bd470a62fe"
+                }
+              }
+            ],
+            "exact_key_group_format": 1
+          },
+          "views": {
+            "items": {
+              "properties": {
+                "status_by_format": {
+                  "missingOrNullPercentage": 50.0,
+                  "properties": {
+                    "brawl": {
+                      "$schemaRef": "sch_44b02282bc4a"
+                    },
+                    "commander": {
+                      "$schemaRef": "sch_39351af14e05"
+                    },
+                    "duel": {
+                      "$schemaRef": "sch_39351af14e05"
+                    },
+                    "future": {
+                      "$schemaRef": "sch_44b02282bc4a"
+                    },
+                    "gladiator": {
+                      "$schemaRef": "sch_490d4d0f5620"
+                    },
+                    "historic": {
+                      "$schemaRef": "sch_490d4d0f5620"
+                    },
+                    "legacy": {
+                      "$schemaRef": "sch_39351af14e05"
+                    },
+                    "modern": {
+                      "missingOrNullPercentage": 20.6,
+                      "properties": {
+                        "status": {
+                          "$schemaRef": "sch_55bd470a62fe"
+                        },
+                        "status_presence_state": {
+                          "$schemaRef": "sch_55bd470a62fe"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "oldschool": {
+                      "missingOrNullPercentage": 95.28,
+                      "properties": {
+                        "status": {
+                          "$schemaRef": "sch_55bd470a62fe"
+                        },
+                        "status_presence_state": {
+                          "$schemaRef": "sch_55bd470a62fe"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "pauper": {
+                      "missingOrNullPercentage": 60.93,
+                      "properties": {
+                        "status": {
+                          "$schemaRef": "sch_55bd470a62fe"
+                        },
+                        "status_presence_state": {
+                          "$schemaRef": "sch_55bd470a62fe"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "penny": {
+                      "missingOrNullPercentage": 30.2,
+                      "properties": {
+                        "status": {
+                          "$schemaRef": "sch_55bd470a62fe"
+                        },
+                        "status_presence_state": {
+                          "$schemaRef": "sch_55bd470a62fe"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "pioneer": {
+                      "missingOrNullPercentage": 53.6,
+                      "properties": {
+                        "status": {
+                          "$schemaRef": "sch_55bd470a62fe"
+                        },
+                        "status_presence_state": {
+                          "$schemaRef": "sch_55bd470a62fe"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "premodern": {
+                      "missingOrNullPercentage": 72.85,
+                      "properties": {
+                        "status": {
+                          "$schemaRef": "sch_55bd470a62fe"
+                        },
+                        "status_presence_state": {
+                          "$schemaRef": "sch_55bd470a62fe"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "standard": {
+                      "$schemaRef": "sch_44b02282bc4a"
+                    },
+                    "vintage": {
+                      "$schemaRef": "sch_39351af14e05"
+                    }
+                  },
+                  "type": "object"
+                },
+                "translations_by_language": {
+                  "missingOrNullPercentage": 49.97,
+                  "properties": {
+                    "Chinese Simplified": {
+                      "$schemaRef": "sch_039eb86cee8e"
+                    },
+                    "Chinese Traditional": {
+                      "items": {
+                        "type": "object",
+                        "template_ref": "tpl_2f1e82bbc8f5"
+                      },
+                      "missingOrNullPercentage": 66.07,
+                      "type": "array"
+                    },
+                    "French": {
+                      "$schemaRef": "sch_37973eca3f12"
+                    },
+                    "German": {
+                      "$schemaRef": "sch_afea5b96b850"
+                    },
+                    "Italian": {
+                      "$schemaRef": "sch_3bf4db1c9a23"
+                    },
+                    "Japanese": {
+                      "$schemaRef": "sch_db9d1256839e"
+                    },
+                    "Korean": {
+                      "$schemaRef": "sch_537359cdd6df"
+                    },
+                    "Portuguese (Brazil)": {
+                      "$schemaRef": "sch_470a87f28d8d"
+                    },
+                    "Russian": {
+                      "items": {
+                        "type": "object",
+                        "template_ref": "tpl_2f1e82bbc8f5"
+                      },
+                      "missingOrNullPercentage": 53.95,
+                      "type": "array"
+                    },
+                    "Spanish": {
+                      "$schemaRef": "sch_b59f4930a72b"
+                    }
+                  },
+                  "type": "object"
+                },
+                "view_id": {
+                  "$schemaRef": "sch_55bd470a62fe"
+                }
+              },
+              "type": "object"
+            },
+            "missingOrNullPercentage": 0.0,
+            "type": "array"
+          }
+        },
+        "total_documents": 56822
+      },
+      "set_release_ecosystems": {
+        "field_count": 6,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": false,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "cards_by_rarity": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "common": {
+                "missingOrNullPercentage": 49.36,
+                "properties": {
+                  "cards": {
+                    "$schemaRef": "sch_6155b59db185"
+                  }
+                },
+                "type": "object"
+              },
+              "mythic": {
+                "missingOrNullPercentage": 57.45,
+                "properties": {
+                  "cards": {
+                    "$schemaRef": "sch_6155b59db185"
+                  }
+                },
+                "type": "object"
+              },
+              "rare": {
+                "missingOrNullPercentage": 14.78,
+                "properties": {
+                  "cards": {
+                    "items": {
+                      "properties": {
+                        "artist": {
+                          "missingOrNullPercentage": 0.1,
+                          "type": "string"
+                        },
+                        "layout": {
+                          "$schemaRef": "sch_55bd470a62fe"
+                        },
+                        "name": {
+                          "$schemaRef": "sch_55bd470a62fe"
+                        },
+                        "number": {
+                          "$schemaRef": "sch_55bd470a62fe"
+                        },
+                        "uuid": {
+                          "$schemaRef": "sch_55bd470a62fe"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "missingOrNullPercentage": 0.0,
+                    "type": "array"
+                  }
+                },
+                "type": "object"
+              },
+              "uncommon": {
+                "missingOrNullPercentage": 48.36,
+                "properties": {
+                  "cards": {
+                    "$schemaRef": "sch_6155b59db185"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          },
+          "release": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "block": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "state": {
+                    "$schemaRef": "sch_55bd470a62fe"
+                  },
+                  "value": {
+                    "missingOrNullPercentage": 50.64,
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "date": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "foil_policy": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "foil_only": {
+                    "missingOrNullPercentage": 0.0,
+                    "type": "boolean"
+                  },
+                  "foreign_only": {
+                    "missingOrNullPercentage": 0.0,
+                    "type": "boolean"
+                  },
+                  "online_only": {
+                    "missingOrNullPercentage": 0.0,
+                    "type": "boolean"
+                  }
+                },
+                "type": "object"
+              },
+              "name": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "sizes": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "base": {
+                    "missingOrNullPercentage": 0.0,
+                    "type": "integer"
+                  },
+                  "total": {
+                    "missingOrNullPercentage": 0.0,
+                    "type": "integer"
+                  }
+                },
+                "type": "object"
+              },
+              "type": {
+                "$schemaRef": "sch_55bd470a62fe"
+              }
+            },
+            "type": "object"
+          },
+          "schema_state": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "booster_schema": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "cards": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "parent_code": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "translations": {
+                "$schemaRef": "sch_55bd470a62fe"
+              }
+            },
+            "type": "object"
+          },
+          "set_code": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "translations_by_language": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "French": {
+                "missingOrNullPercentage": 77.92,
+                "properties": {
+                  "translation": {
+                    "$schemaRef": "sch_55bd470a62fe"
+                  },
+                  "translation_presence_state": {
+                    "$schemaRef": "sch_55bd470a62fe"
+                  }
+                },
+                "type": "object"
+              },
+              "German": {
+                "missingOrNullPercentage": 77.92,
+                "properties": {
+                  "translation": {
+                    "missingOrNullPercentage": 19.01,
+                    "type": "string"
+                  },
+                  "translation_presence_state": {
+                    "$schemaRef": "sch_55bd470a62fe"
+                  }
+                },
+                "type": "object"
+              },
+              "Japanese": {
+                "missingOrNullPercentage": 77.92,
+                "properties": {
+                  "translation": {
+                    "missingOrNullPercentage": 23.14,
+                    "type": "string"
+                  },
+                  "translation_presence_state": {
+                    "$schemaRef": "sch_55bd470a62fe"
+                  }
+                },
+                "type": "object"
+              },
+              "Spanish": {
+                "missingOrNullPercentage": 77.92,
+                "properties": {
+                  "translation": {
+                    "missingOrNullPercentage": 19.83,
+                    "type": "string"
+                  },
+                  "translation_presence_state": {
+                    "$schemaRef": "sch_55bd470a62fe"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object",
+            "exact_key_groups": [
+              {
+                "key_pattern": "CATEGORY",
+                "key_encoding": {
+                  "kind": "list",
+                  "values": [
+                    "Chinese Simplified",
+                    "Chinese Traditional",
+                    "Italian",
+                    "Korean",
+                    "Portuguese (Brazil)",
+                    "Russian"
+                  ]
+                },
+                "key_count": 6,
+                "value_schema": {
+                  "missingOrNullPercentage": 77.92,
+                  "properties": {
+                    "translation": {
+                      "missingOrNullPercentage": 21.49,
+                      "type": "string"
+                    },
+                    "translation_presence_state": {
+                      "$schemaRef": "sch_55bd470a62fe"
+                    }
+                  },
+                  "type": "object"
+                }
+              }
+            ],
+            "exact_key_group_format": 1
+          }
+        },
+        "total_documents": 551
+      }
+    },
+    "database_name": "card_games",
+    "total_collections": 2
+  },
+  "definitions": {
+    "subtrees": {
+      "sch_55bd470a62fe": {
+        "missingOrNullPercentage": 0.0,
+        "type": "string"
+      },
+      "sch_ea51163758a4": {
+        "missingOrNullPercentage": 0.0,
+        "properties": {
+          "state": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "value": {
+            "missingOrNullPercentage": 50.3,
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "sch_e51b33f821ec": {
+        "items": {
+          "type": "string"
+        },
+        "missingOrNullPercentage": 0.0,
+        "type": "array"
+      },
+      "sch_f7c3f351c186": {
+        "missingOrNullPercentage": 85.8,
+        "properties": {
+          "status_presence_state": {
+            "$schemaRef": "sch_55bd470a62fe"
+          }
+        },
+        "type": "object",
+        "property_components": [
+          "cmp_97dfddf5fe36"
+        ]
+      },
+      "sch_805e68d01929": {
+        "missingOrNullPercentage": 0.9,
+        "properties": {
+          "status_presence_state": {
+            "$schemaRef": "sch_55bd470a62fe"
+          }
+        },
+        "type": "object",
+        "property_components": [
+          "cmp_97dfddf5fe36"
+        ]
+      },
+      "sch_0d242eeeb6a0": {
+        "missingOrNullPercentage": 69.3,
+        "properties": {
+          "status_presence_state": {
+            "$schemaRef": "sch_55bd470a62fe"
+          }
+        },
+        "type": "object",
+        "property_components": [
+          "cmp_97dfddf5fe36"
+        ]
+      },
+      "sch_0f0533d79239": {
+        "type": "object",
+        "template_ref": "tpl_2f1e82bbc8f5",
+        "template_overrides": {
+          "multiverse_id": {
+            "missingOrNullPercentage": 0.56,
+            "type": "integer"
+          }
+        }
+      },
+      "sch_039eb86cee8e": {
+        "items": {
+          "$schemaRef": "sch_0f0533d79239"
+        },
+        "missingOrNullPercentage": 46.15,
+        "type": "array"
+      },
+      "sch_9738429e3146": {
+        "type": "object",
+        "template_ref": "tpl_2f1e82bbc8f5",
+        "template_overrides": {
+          "multiverse_id": {
+            "missingOrNullPercentage": 12.7,
+            "type": "integer"
+          }
+        }
+      },
+      "sch_37973eca3f12": {
+        "items": {
+          "$schemaRef": "sch_9738429e3146"
+        },
+        "missingOrNullPercentage": 30.63,
+        "type": "array"
+      },
+      "sch_917e6a6793f2": {
+        "type": "object",
+        "template_ref": "tpl_2f1e82bbc8f5",
+        "template_overrides": {
+          "multiverse_id": {
+            "missingOrNullPercentage": 11.94,
+            "type": "integer"
+          }
+        }
+      },
+      "sch_afea5b96b850": {
+        "items": {
+          "$schemaRef": "sch_917e6a6793f2"
+        },
+        "missingOrNullPercentage": 31.23,
+        "type": "array"
+      },
+      "sch_c0bc9fd455de": {
+        "type": "object",
+        "template_ref": "tpl_2f1e82bbc8f5",
+        "template_overrides": {
+          "multiverse_id": {
+            "missingOrNullPercentage": 13.36,
+            "type": "integer"
+          }
+        }
+      },
+      "sch_3bf4db1c9a23": {
+        "items": {
+          "$schemaRef": "sch_c0bc9fd455de"
+        },
+        "missingOrNullPercentage": 31.83,
+        "type": "array"
+      },
+      "sch_72a50b4954de": {
+        "type": "object",
+        "template_ref": "tpl_2f1e82bbc8f5",
+        "template_overrides": {
+          "multiverse_id": {
+            "missingOrNullPercentage": 16.41,
+            "type": "integer"
+          }
+        }
+      },
+      "sch_db9d1256839e": {
+        "items": {
+          "$schemaRef": "sch_72a50b4954de"
+        },
+        "missingOrNullPercentage": 28.03,
+        "type": "array"
+      },
+      "sch_43d00a920f08": {
+        "type": "object",
+        "template_ref": "tpl_2f1e82bbc8f5",
+        "template_overrides": {
+          "multiverse_id": {
+            "missingOrNullPercentage": 4.71,
+            "type": "integer"
+          }
+        }
+      },
+      "sch_537359cdd6df": {
+        "items": {
+          "$schemaRef": "sch_43d00a920f08"
+        },
+        "missingOrNullPercentage": 70.27,
+        "type": "array"
+      },
+      "sch_0970a668d63f": {
+        "type": "object",
+        "template_ref": "tpl_2f1e82bbc8f5",
+        "template_overrides": {
+          "multiverse_id": {
+            "missingOrNullPercentage": 13.19,
+            "type": "integer"
+          }
+        }
+      },
+      "sch_470a87f28d8d": {
+        "items": {
+          "$schemaRef": "sch_0970a668d63f"
+        },
+        "missingOrNullPercentage": 36.24,
+        "type": "array"
+      },
+      "sch_b4b7fad2b06c": {
+        "type": "object",
+        "template_ref": "tpl_2f1e82bbc8f5",
+        "template_overrides": {
+          "multiverse_id": {
+            "missingOrNullPercentage": 14.26,
+            "type": "integer"
+          }
+        }
+      },
+      "sch_b59f4930a72b": {
+        "items": {
+          "$schemaRef": "sch_b4b7fad2b06c"
+        },
+        "missingOrNullPercentage": 31.23,
+        "type": "array"
+      },
+      "sch_78db8e9ba2b4": {
+        "properties": {
+          "date": {
+            "$schemaRef": "sch_55bd470a62fe"
+          }
+        },
+        "type": "object",
+        "property_components": [
+          "cmp_79f011347b76"
+        ]
+      },
+      "sch_8a9461ebf9a0": {
+        "items": {
+          "$schemaRef": "sch_78db8e9ba2b4"
+        },
+        "missingOrNullPercentage": 0.0,
+        "type": "array"
+      },
+      "sch_44b02282bc4a": {
+        "missingOrNullPercentage": 85.8,
+        "properties": {
+          "status": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "status_presence_state": {
+            "$schemaRef": "sch_55bd470a62fe"
+          }
+        },
+        "type": "object"
+      },
+      "sch_39351af14e05": {
+        "missingOrNullPercentage": 0.9,
+        "properties": {
+          "status": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "status_presence_state": {
+            "$schemaRef": "sch_55bd470a62fe"
+          }
+        },
+        "type": "object"
+      },
+      "sch_490d4d0f5620": {
+        "missingOrNullPercentage": 69.3,
+        "properties": {
+          "status": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "status_presence_state": {
+            "$schemaRef": "sch_55bd470a62fe"
+          }
+        },
+        "type": "object"
+      },
+      "sch_353253f54b08": {
+        "type": "object",
+        "exact_key_groups": [
+          {
+            "key_pattern": "EXACT_KEYSET",
+            "key_encoding": {
+              "kind": "list",
+              "values": [
+                "artist",
+                "layout",
+                "name",
+                "number",
+                "uuid"
+              ]
+            },
+            "key_count": 5,
+            "value_schema": {
+              "$schemaRef": "sch_55bd470a62fe"
+            }
+          }
+        ],
+        "exact_key_group_format": 1
+      },
+      "sch_6155b59db185": {
+        "items": {
+          "$schemaRef": "sch_353253f54b08"
+        },
+        "missingOrNullPercentage": 0.0,
+        "type": "array"
+      }
+    },
+    "templates": {
+      "tpl_2f1e82bbc8f5": {
+        "properties": {
+          "foreign_data_id": {
+            "missingOrNullPercentage": 0.0,
+            "type": "integer"
+          },
+          "multiverse_id": {
+            "missingOrNullPercentage": 0.0,
+            "type": "integer"
+          },
+          "name": {
+            "missingOrNullPercentage": 0.0,
+            "type": "string"
+          },
+          "text": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "state": {
+                "missingOrNullPercentage": 0.0,
+                "type": "string"
+              },
+              "value": {
+                "missingOrNullPercentage": 0.0,
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "type": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "state": {
+                "missingOrNullPercentage": 0.0,
+                "type": "string"
+              },
+              "value": {
+                "missingOrNullPercentage": 0.0,
+                "type": "string"
+              }
+            },
+            "type": "object"
+          }
+        }
+      }
+    },
+    "components": {
+      "cmp_97dfddf5fe36": {
+        "properties": {
+          "events": {
+            "items": {
+              "properties": {
+                "format": {
+                  "missingOrNullPercentage": 0.0,
+                  "type": "string"
+                },
+                "legality_id": {
+                  "missingOrNullPercentage": 0.0,
+                  "type": "integer"
+                },
+                "status": {
+                  "missingOrNullPercentage": 0.0,
+                  "type": "string"
+                },
+                "status_presence_state": {
+                  "missingOrNullPercentage": 0.0,
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "missingOrNullPercentage": 0.0,
+            "type": "array"
+          },
+          "latest_status": {
+            "missingOrNullPercentage": 0.0,
+            "type": "string"
+          }
+        }
+      },
+      "cmp_79f011347b76": {
+        "properties": {
+          "ruling_id": {
+            "missingOrNullPercentage": 0.0,
+            "type": "integer"
+          },
+          "text": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "state": {
+                "missingOrNullPercentage": 0.0,
+                "type": "string"
+              },
+              "value": {
+                "missingOrNullPercentage": 0.0,
+                "type": "string"
+              }
+            },
+            "type": "object"
+          }
+        }
+      },
+      "cmp_9f6112180cc8": {
+        "properties": {
+          "format": {
+            "missingOrNullPercentage": 0.0,
+            "type": "string"
+          },
+          "legality_id": {
+            "missingOrNullPercentage": 0.0,
+            "type": "integer"
+          }
+        }
+      }
+    }
+  },
+  "metrics": {
+    "source_compact_bytes": 44554,
+    "output_compact_bytes": 20132,
+    "source_estimated_tokens": 15506,
+    "output_estimated_tokens": 6631,
+    "exact_key_groups": 4,
+    "subtree_definitions": 29,
+    "template_definitions": 1,
+    "component_definitions": 3,
+    "dynamic_key_groups": 0,
+    "schema_references": 118,
+    "component_references": 6,
+    "template_references": 4,
+    "schema_nodes": 225,
+    "explicit_properties": 197
+  }
+}

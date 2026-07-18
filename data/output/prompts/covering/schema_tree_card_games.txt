@@ -1,0 +1,163 @@
+database card_games
+profile covering
+collection card_print_dossiers
+  _id -> @sch_55bd470a62fe
+  card_id -> @sch_33cae01c0fe5
+  gameplay:object
+    combat:object
+      loyalty:object
+        state -> @sch_55bd470a62fe
+        value:string [missing=98.3%]
+      power -> @sch_ea51163758a4
+      toughness -> @sch_ea51163758a4
+    mana:object
+      color_identity -> @sch_e51b33f821ec
+      colors -> @sch_e51b33f821ec
+      converted:number
+      cost:string [missing=9.3%]
+    rules_text:object
+      keywords -> @sch_e51b33f821ec
+      oracle:object
+        state -> @sch_55bd470a62fe
+        value:string [missing=1.4%]
+      original:object
+        state -> @sch_55bd470a62fe
+        value:string [missing=17.5%]
+    type_line:object
+      oracle -> @sch_55bd470a62fe
+      original:string [missing=16.4%]
+      subtypes -> @sch_e51b33f821ec
+      supertypes -> @sch_e51b33f821ec
+      types -> @sch_e51b33f821ec
+  legality:object
+    by_format:object
+      <CATEGORY#v1>:object [missing=48.87%]
+        events:array
+          []:object
+            format -> @sch_55bd470a62fe
+            legality_id -> @sch_33cae01c0fe5
+            status -> @sch_55bd470a62fe
+            status_presence_state -> @sch_55bd470a62fe
+        latest_status -> @sch_55bd470a62fe
+        status_presence_state -> @sch_55bd470a62fe
+    format_count -> @sch_33cae01c0fe5
+  localization:object
+    language_count -> @sch_33cae01c0fe5
+    translations_by_language:object
+      <CATEGORY#v1> -> @sch_18edf60193e4
+  print_features:object
+    availability -> @sch_e51b33f821ec
+    border_color -> @sch_55bd470a62fe
+    flags_by_name:object
+      <CATEGORY#v1>:object
+        state -> @sch_55bd470a62fe
+        value:boolean
+    tags -> @sch_e51b33f821ec
+  print_identity:object
+    artist -> @sch_55bd470a62fe
+    ascii_name:null [missing=100.0%]
+    layout -> @sch_55bd470a62fe
+    name -> @sch_55bd470a62fe
+    number -> @sch_55bd470a62fe
+    rarity -> @sch_55bd470a62fe
+    set:object
+      code -> @sch_55bd470a62fe
+      name -> @sch_55bd470a62fe
+      release_date -> @sch_55bd470a62fe
+      type -> @sch_55bd470a62fe
+    side:object
+      state -> @sch_55bd470a62fe
+      value:string [missing=96.0%]
+    uuid -> @sch_55bd470a62fe
+  rulings:object
+    by_year:object
+      <YYYY#v1>:object [missing=96.68%]
+        events:array
+          []:object
+            date -> @sch_55bd470a62fe
+            ruling_id -> @sch_33cae01c0fe5
+            text -> @sch_37f76b6d0b43
+    ruling_count -> @sch_33cae01c0fe5
+  schema_state:object
+    digital_faces -> @sch_55bd470a62fe
+    foreign_data -> @sch_55bd470a62fe
+    legalities -> @sch_55bd470a62fe
+    power -> @sch_55bd470a62fe
+    rulings -> @sch_55bd470a62fe
+  views:array
+    []:object
+      status_by_format:object [missing=50.0%]
+        <CATEGORY#v1>:object [missing=48.87%]
+          status -> @sch_55bd470a62fe
+          status_presence_state -> @sch_55bd470a62fe
+      translations_by_language:object [missing=49.97%]
+        <CATEGORY#v1> -> @sch_18edf60193e4
+      view_id -> @sch_55bd470a62fe
+collection set_release_ecosystems
+  _id -> @sch_55bd470a62fe
+  cards_by_rarity:object
+    common:object [missing=49.36%]
+      cards -> @sch_07136798b400
+    mythic:object [missing=57.45%]
+      cards -> @sch_07136798b400
+    rare:object [missing=14.78%]
+      cards:array
+        []:object
+          artist:string [missing=0.1%]
+          layout -> @sch_55bd470a62fe
+          name -> @sch_55bd470a62fe
+          number -> @sch_55bd470a62fe
+          uuid -> @sch_55bd470a62fe
+    uncommon:object [missing=48.36%]
+      cards -> @sch_07136798b400
+  release:object
+    block:object
+      state -> @sch_55bd470a62fe
+      value:string [missing=50.64%]
+    date -> @sch_55bd470a62fe
+    foil_policy:object
+      foil_only:boolean
+      foreign_only:boolean
+      online_only:boolean
+    name -> @sch_55bd470a62fe
+    sizes:object
+      base -> @sch_33cae01c0fe5
+      total -> @sch_33cae01c0fe5
+    type -> @sch_55bd470a62fe
+  schema_state:object
+    booster_schema -> @sch_55bd470a62fe
+    cards -> @sch_55bd470a62fe
+    parent_code -> @sch_55bd470a62fe
+    translations -> @sch_55bd470a62fe
+  set_code -> @sch_55bd470a62fe
+  translations_by_language:object
+    <CATEGORY#v1>:object [missing=77.92%]
+      translation:string [missing=19.09%]
+      translation_presence_state -> @sch_55bd470a62fe
+definitions subtrees
+  @sch_55bd470a62fe:string
+  @sch_33cae01c0fe5:integer
+  @sch_ea51163758a4:object
+    state -> @sch_55bd470a62fe
+    value:string [missing=50.3%]
+  @sch_e51b33f821ec:array
+    []:string
+  @sch_37f76b6d0b43:object
+    state -> @sch_55bd470a62fe
+    value -> @sch_55bd470a62fe
+  @sch_873a79f71ebf:object
+    foreign_data_id -> @sch_33cae01c0fe5
+    multiverse_id:integer [missing=8.71%]
+    name -> @sch_55bd470a62fe
+    text -> @sch_37f76b6d0b43
+    type -> @sch_37f76b6d0b43
+  @sch_18edf60193e4:array [missing=42.56%]
+    [] -> @sch_873a79f71ebf
+  @sch_adcc84f32e2d:object
+    artist -> @sch_55bd470a62fe
+    layout -> @sch_55bd470a62fe
+    name -> @sch_55bd470a62fe
+    number -> @sch_55bd470a62fe
+    uuid -> @sch_55bd470a62fe
+  @sch_07136798b400:array
+    [] -> @sch_adcc84f32e2d

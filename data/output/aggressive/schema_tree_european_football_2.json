@@ -1,0 +1,1363 @@
+{
+  "format": "schema-compression-profiles/aggressive",
+  "format_version": 1,
+  "profile": "aggressive",
+  "database_name": "european_football_2",
+  "source_exact_sha256": "cb8f7a0c87eb224adf6c00c7e52ddf24be508b34e1013a337a4a26243eaba1bc",
+  "source_covering_sha256": "589d01abb71c95aa0dfb3c1881acc513f222a397c7f93181d672a79c2daba2c9",
+  "token_budget": 12000,
+  "root": {
+    "collections": {
+      "league_season_buckets": {
+        "field_count": 8,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": true,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "type": "string"
+          },
+          "country": {
+            "$schemaRef": "sch_91704ea7f669"
+          },
+          "league": {
+            "$schemaRef": "sch_91704ea7f669"
+          },
+          "matches_by_stage": {
+            "dynamic_key": true,
+            "dynamic_key_format_version": 1,
+            "dynamic_keys": [
+              {
+                "example_keys": [
+                  "1"
+                ],
+                "key_pattern": "INTEGER",
+                "key_regex": "^\\d+$",
+                "observed_key_count": 38,
+                "value_schema": {
+                  "missingOrNullPercentage": 8.49,
+                  "properties": {
+                    "fixtures": {
+                      "items": {
+                        "properties": {
+                          "away": {
+                            "$schemaRef": "sch_36dfa6652200"
+                          },
+                          "date": {
+                            "type": "string"
+                          },
+                          "home": {
+                            "$schemaRef": "sch_36dfa6652200"
+                          },
+                          "match_id": {
+                            "type": "integer"
+                          },
+                          "result_bucket": {
+                            "type": "string"
+                          }
+                        },
+                        "type": "object"
+                      },
+                      "type": "array"
+                    }
+                  },
+                  "type": "object"
+                },
+                "variant_id": "v1"
+              }
+            ],
+            "type": "object"
+          },
+          "schema_state": {
+            "properties": {
+              "country": {
+                "type": "string"
+              },
+              "external_standings_feed": {
+                "type": "string"
+              },
+              "matches": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "season": {
+            "type": "string"
+          },
+          "team_table": {
+            "items": {
+              "properties": {
+                "goals_against": {
+                  "type": "integer"
+                },
+                "goals_for": {
+                  "type": "integer"
+                },
+                "played": {
+                  "type": "integer"
+                },
+                "result_buckets_by_result": {
+                  "properties": {
+                    "draws": {
+                      "$schemaRef": "sch_9a008cde3d00"
+                    },
+                    "losses": {
+                      "$schemaRef": "sch_9a008cde3d00"
+                    },
+                    "wins": {
+                      "$schemaRef": "sch_9a008cde3d00"
+                    }
+                  },
+                  "type": "object"
+                },
+                "team": {
+                  "$schemaRef": "sch_d8fe3884b20b"
+                }
+              },
+              "type": "object"
+            },
+            "type": "array"
+          },
+          "teams_by_result_bucket": {
+            "properties": {
+              "away_win": {
+                "properties": {
+                  "teams": {
+                    "items": {
+                      "properties": {
+                        "match_id": {
+                          "type": "integer"
+                        },
+                        "score": {
+                          "properties": {
+                            "away": {
+                              "type": "integer"
+                            },
+                            "home": {
+                              "type": "integer"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "team": {
+                          "properties": {
+                            "long_name": {
+                              "type": "string"
+                            },
+                            "name_state": {
+                              "type": "string"
+                            },
+                            "short_name": {
+                              "type": "string"
+                            },
+                            "team_api_id": {
+                              "type": "integer"
+                            },
+                            "team_fifa_api_id": {
+                              "type": "integer"
+                            }
+                          },
+                          "type": "object"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "type": "array"
+                  }
+                },
+                "type": "object"
+              },
+              "draw": {
+                "properties": {
+                  "teams": {
+                    "items": {
+                      "properties": {
+                        "match_id": {
+                          "type": "integer"
+                        },
+                        "score": {
+                          "properties": {
+                            "away": {
+                              "type": "integer"
+                            },
+                            "home": {
+                              "type": "integer"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "team": {
+                          "$schemaRef": "sch_d8fe3884b20b"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "type": "array"
+                  }
+                },
+                "type": "object"
+              },
+              "home_win": {
+                "properties": {
+                  "teams": {
+                    "items": {
+                      "properties": {
+                        "match_id": {
+                          "type": "integer"
+                        },
+                        "score": {
+                          "properties": {
+                            "away": {
+                              "type": "integer"
+                            },
+                            "home": {
+                              "type": "integer"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "team": {
+                          "properties": {
+                            "long_name": {
+                              "type": "string"
+                            },
+                            "name_state": {
+                              "type": "string"
+                            },
+                            "short_name": {
+                              "type": "string"
+                            },
+                            "team_api_id": {
+                              "type": "integer"
+                            },
+                            "team_fifa_api_id": {
+                              "missingOrNullPercentage": 0.68,
+                              "type": "integer"
+                            }
+                          },
+                          "type": "object"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "type": "array"
+                  }
+                },
+                "type": "object"
+              },
+              "scheduled_or_missing_score": {
+                "properties": {
+                  "teams": {
+                    "items": {},
+                    "type": "array"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          }
+        },
+        "total_documents": 88
+      },
+      "match_documents": {
+        "field_count": 8,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": false,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "type": "string"
+          },
+          "betting_market": {
+            "properties": {
+              "bookmakers_by_code": {
+                "dynamic_key": true,
+                "dynamic_key_format_version": 1,
+                "dynamic_keys": [
+                  {
+                    "example_keys": [
+                      "B365"
+                    ],
+                    "key_pattern": "CATEGORY",
+                    "key_regex": "^.+$",
+                    "observed_key_count": 10,
+                    "value_schema": {
+                      "missingOrNullPercentage": 23.38,
+                      "properties": {
+                        "away": {
+                          "type": "number"
+                        },
+                        "draw": {
+                          "type": "number"
+                        },
+                        "home": {
+                          "type": "number"
+                        },
+                        "state": {
+                          "type": "string"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "variant_id": "v1"
+                  }
+                ],
+                "type": "object"
+              },
+              "schema_state": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "competition": {
+            "properties": {
+              "country": {
+                "$schemaRef": "sch_91704ea7f669"
+              },
+              "date": {
+                "$schemaRef": "sch_94d424826fee"
+              },
+              "league": {
+                "$schemaRef": "sch_91704ea7f669"
+              },
+              "season": {
+                "type": "string"
+              },
+              "stage": {
+                "type": "integer"
+              }
+            },
+            "type": "object"
+          },
+          "identity": {
+            "properties": {
+              "match_api_id": {
+                "type": "integer"
+              },
+              "match_api_id_state": {
+                "type": "string"
+              },
+              "match_id": {
+                "type": "integer"
+              }
+            },
+            "type": "object"
+          },
+          "lineups": {
+            "properties": {
+              "away": {
+                "properties": {
+                  "formation_slots_by_role": {
+                    "properties": {
+                      "attack": {
+                        "$schemaRef": "sch_b48f1e8a2ecc"
+                      },
+                      "goalkeeper_defence": {
+                        "missingOrNullPercentage": 4.9,
+                        "properties": {
+                          "players": {
+                            "$schemaRef": "sch_6044a58e4a82"
+                          }
+                        },
+                        "type": "object"
+                      },
+                      "midfield": {
+                        "$schemaRef": "sch_b48f1e8a2ecc"
+                      },
+                      "unknown": {
+                        "$schemaRef": "sch_59070f467f4a"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "players": {
+                    "items": {
+                      "properties": {
+                        "coordinates": {
+                          "properties": {
+                            "state": {
+                              "type": "string"
+                            },
+                            "x": {
+                              "missingOrNullPercentage": 3.25,
+                              "type": "integer"
+                            },
+                            "y": {
+                              "missingOrNullPercentage": 3.25,
+                              "type": "integer"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "player": {
+                          "$schemaRef": "sch_093eb7ea7a4a"
+                        },
+                        "rating_by_season": {
+                          "dynamic_key": true,
+                          "dynamic_key_format_version": 1,
+                          "dynamic_keys": [
+                            {
+                              "example_keys": [
+                                "2007"
+                              ],
+                              "key_pattern": "YYYY",
+                              "key_regex": "^(?:19|20)\\d{2}$",
+                              "observed_key_count": 10,
+                              "value_schema": {
+                                "missingOrNullPercentage": 18.17,
+                                "properties": {
+                                  "latest_date": {
+                                    "type": "string"
+                                  },
+                                  "overall_rating": {
+                                    "type": "integer"
+                                  },
+                                  "potential": {
+                                    "type": "integer"
+                                  },
+                                  "sprint_speed": {
+                                    "type": "integer"
+                                  },
+                                  "state": {
+                                    "type": "string"
+                                  }
+                                },
+                                "type": "object"
+                              },
+                              "variant_id": "v1"
+                            }
+                          ],
+                          "type": "object"
+                        },
+                        "role": {
+                          "type": "string"
+                        },
+                        "slot": {
+                          "type": "integer"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "type": "array"
+                  },
+                  "schema_state": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "home": {
+                "properties": {
+                  "formation_slots_by_role": {
+                    "properties": {
+                      "attack": {
+                        "$schemaRef": "sch_b48f1e8a2ecc"
+                      },
+                      "goalkeeper_defence": {
+                        "missingOrNullPercentage": 4.8,
+                        "properties": {
+                          "players": {
+                            "$schemaRef": "sch_6044a58e4a82"
+                          }
+                        },
+                        "type": "object"
+                      },
+                      "midfield": {
+                        "$schemaRef": "sch_b48f1e8a2ecc"
+                      },
+                      "unknown": {
+                        "$schemaRef": "sch_59070f467f4a"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "players": {
+                    "items": {
+                      "properties": {
+                        "coordinates": {
+                          "properties": {
+                            "state": {
+                              "type": "string"
+                            },
+                            "x": {
+                              "missingOrNullPercentage": 3.44,
+                              "type": "integer"
+                            },
+                            "y": {
+                              "missingOrNullPercentage": 3.44,
+                              "type": "integer"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "player": {
+                          "$schemaRef": "sch_093eb7ea7a4a"
+                        },
+                        "rating_by_season": {
+                          "dynamic_key": true,
+                          "dynamic_key_format_version": 1,
+                          "dynamic_keys": [
+                            {
+                              "example_keys": [
+                                "2007"
+                              ],
+                              "key_pattern": "YYYY",
+                              "key_regex": "^(?:19|20)\\d{2}$",
+                              "observed_key_count": 10,
+                              "value_schema": {
+                                "missingOrNullPercentage": 17.67,
+                                "properties": {
+                                  "latest_date": {
+                                    "type": "string"
+                                  },
+                                  "overall_rating": {
+                                    "type": "integer"
+                                  },
+                                  "potential": {
+                                    "type": "integer"
+                                  },
+                                  "sprint_speed": {
+                                    "type": "integer"
+                                  },
+                                  "state": {
+                                    "type": "string"
+                                  }
+                                },
+                                "type": "object"
+                              },
+                              "variant_id": "v1"
+                            }
+                          ],
+                          "type": "object"
+                        },
+                        "role": {
+                          "type": "string"
+                        },
+                        "slot": {
+                          "type": "integer"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "type": "array"
+                  },
+                  "schema_state": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          },
+          "observability": {
+            "properties": {
+              "card_feed_state": {
+                "type": "string"
+              },
+              "goal_event_feed_state": {
+                "type": "string"
+              },
+              "lineup_coordinates_state": {
+                "type": "string"
+              },
+              "possession_feed_state": {
+                "type": "string"
+              },
+              "shot_feed_state": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "scoreline": {
+            "properties": {
+              "away_goals": {
+                "type": "integer"
+              },
+              "goal_total": {
+                "type": "integer"
+              },
+              "home_goals": {
+                "type": "integer"
+              },
+              "status_bucket": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "teams": {
+            "properties": {
+              "away": {
+                "properties": {
+                  "long_name": {
+                    "type": "string"
+                  },
+                  "name_state": {
+                    "type": "string"
+                  },
+                  "short_name": {
+                    "type": "string"
+                  },
+                  "team_api_id": {
+                    "type": "integer"
+                  },
+                  "team_fifa_api_id": {
+                    "missingOrNullPercentage": 0.5,
+                    "type": "integer"
+                  }
+                },
+                "type": "object"
+              },
+              "home": {
+                "properties": {
+                  "long_name": {
+                    "type": "string"
+                  },
+                  "name_state": {
+                    "type": "string"
+                  },
+                  "short_name": {
+                    "type": "string"
+                  },
+                  "team_api_id": {
+                    "type": "integer"
+                  },
+                  "team_fifa_api_id": {
+                    "missingOrNullPercentage": 0.3,
+                    "type": "integer"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          }
+        },
+        "total_documents": 25979
+      },
+      "player_profiles": {
+        "field_count": 5,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": false,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "type": "string"
+          },
+          "attribute_timeline": {
+            "properties": {
+              "by_year": {
+                "dynamic_key": true,
+                "dynamic_key_format_version": 1,
+                "dynamic_keys": [
+                  {
+                    "example_keys": [
+                      "2007"
+                    ],
+                    "key_pattern": "YYYY",
+                    "key_regex": "^(?:19|20)\\d{2}$",
+                    "observed_key_count": 10,
+                    "value_schema": {
+                      "missingOrNullPercentage": 34.09,
+                      "properties": {
+                        "snapshots": {
+                          "items": {
+                            "properties": {
+                              "date": {
+                                "type": "string"
+                              },
+                              "overall_rating": {
+                                "$schemaRef": "sch_317587f25bca"
+                              },
+                              "pace": {
+                                "properties": {
+                                  "acceleration": {
+                                    "$schemaRef": "sch_317587f25bca"
+                                  },
+                                  "agility": {
+                                    "missingOrNullPercentage": 2.28,
+                                    "type": "integer"
+                                  },
+                                  "sprint_speed": {
+                                    "$schemaRef": "sch_317587f25bca"
+                                  }
+                                },
+                                "type": "object"
+                              },
+                              "potential": {
+                                "$schemaRef": "sch_317587f25bca"
+                              },
+                              "technical": {
+                                "properties": {
+                                  "ball_control": {
+                                    "$schemaRef": "sch_317587f25bca"
+                                  },
+                                  "dribbling": {
+                                    "$schemaRef": "sch_317587f25bca"
+                                  },
+                                  "finishing": {
+                                    "$schemaRef": "sch_317587f25bca"
+                                  },
+                                  "short_passing": {
+                                    "$schemaRef": "sch_317587f25bca"
+                                  }
+                                },
+                                "type": "object"
+                              },
+                              "work_rate": {
+                                "properties": {
+                                  "attacking": {
+                                    "missingOrNullPercentage": 2.97,
+                                    "type": "string"
+                                  },
+                                  "defensive": {
+                                    "missingOrNullPercentage": 0.57,
+                                    "type": "string"
+                                  }
+                                },
+                                "type": "object"
+                              }
+                            },
+                            "type": "object"
+                          },
+                          "type": "array"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "variant_id": "v1"
+                  }
+                ],
+                "type": "object"
+              },
+              "preferred_foot_state": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "player": {
+            "$schemaRef": "sch_093eb7ea7a4a"
+          },
+          "rating_by_season": {
+            "dynamic_key": true,
+            "dynamic_key_format_version": 1,
+            "dynamic_keys": [
+              {
+                "example_keys": [
+                  "2007"
+                ],
+                "key_pattern": "YYYY",
+                "key_regex": "^(?:19|20)\\d{2}$",
+                "observed_key_count": 10,
+                "value_schema": {
+                  "missingOrNullPercentage": 34.09,
+                  "properties": {
+                    "latest_date": {
+                      "type": "string"
+                    },
+                    "overall_rating": {
+                      "type": "integer"
+                    },
+                    "potential": {
+                      "type": "integer"
+                    },
+                    "sprint_speed": {
+                      "type": "integer"
+                    },
+                    "state": {
+                      "type": "string"
+                    }
+                  },
+                  "type": "object"
+                },
+                "variant_id": "v1"
+              }
+            ],
+            "type": "object"
+          },
+          "schema_state": {
+            "properties": {
+              "attributes": {
+                "type": "string"
+              },
+              "birthday": {
+                "type": "string"
+              },
+              "external_transfer_feed": {
+                "type": "string"
+              },
+              "profile": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          }
+        },
+        "total_documents": 11060
+      },
+      "team_profiles": {
+        "field_count": 6,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": false,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "type": "string"
+          },
+          "attribute_timeline": {
+            "properties": {
+              "by_year": {
+                "dynamic_key": true,
+                "dynamic_key_format_version": 1,
+                "dynamic_keys": [
+                  {
+                    "example_keys": [
+                      "2010"
+                    ],
+                    "key_pattern": "YYYY",
+                    "key_regex": "^(?:19|20)\\d{2}$",
+                    "observed_key_count": 6,
+                    "value_schema": {
+                      "missingOrNullPercentage": 18.74,
+                      "properties": {
+                        "snapshots": {
+                          "items": {
+                            "properties": {
+                              "build_up": {
+                                "properties": {
+                                  "passing": {
+                                    "type": "integer"
+                                  },
+                                  "passing_class": {
+                                    "type": "string"
+                                  },
+                                  "speed": {
+                                    "type": "integer"
+                                  },
+                                  "speed_class": {
+                                    "type": "string"
+                                  }
+                                },
+                                "type": "object"
+                              },
+                              "chance_creation": {
+                                "properties": {
+                                  "crossing": {
+                                    "type": "integer"
+                                  },
+                                  "passing": {
+                                    "type": "integer"
+                                  },
+                                  "shooting": {
+                                    "type": "integer"
+                                  }
+                                },
+                                "type": "object"
+                              },
+                              "date": {
+                                "type": "string"
+                              },
+                              "defence": {
+                                "properties": {
+                                  "aggression": {
+                                    "type": "integer"
+                                  },
+                                  "line": {
+                                    "type": "string"
+                                  },
+                                  "pressure": {
+                                    "type": "integer"
+                                  },
+                                  "width": {
+                                    "type": "integer"
+                                  }
+                                },
+                                "type": "object"
+                              },
+                              "presence_state": {
+                                "type": "string"
+                              }
+                            },
+                            "type": "object"
+                          },
+                          "type": "array"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "variant_id": "v1"
+                  }
+                ],
+                "type": "object"
+              },
+              "schema_state": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "matches_by_season": {
+            "dynamic_key": true,
+            "dynamic_key_format_version": 1,
+            "dynamic_keys": [
+              {
+                "example_keys": [
+                  "2008/2009"
+                ],
+                "key_pattern": "CATEGORY",
+                "key_regex": "^.+$",
+                "observed_key_count": 8,
+                "value_schema": {
+                  "missingOrNullPercentage": 37.9,
+                  "properties": {
+                    "fixtures": {
+                      "items": {
+                        "properties": {
+                          "country": {
+                            "type": "string"
+                          },
+                          "date": {
+                            "type": "string"
+                          },
+                          "league": {
+                            "type": "string"
+                          },
+                          "match_id": {
+                            "type": "integer"
+                          },
+                          "opponent": {
+                            "properties": {
+                              "long_name": {
+                                "type": "string"
+                              },
+                              "name_state": {
+                                "type": "string"
+                              },
+                              "short_name": {
+                                "type": "string"
+                              },
+                              "team_api_id": {
+                                "type": "integer"
+                              },
+                              "team_fifa_api_id": {
+                                "missingOrNullPercentage": 0.75,
+                                "type": "integer"
+                              }
+                            },
+                            "type": "object"
+                          },
+                          "result_bucket": {
+                            "type": "string"
+                          },
+                          "score": {
+                            "$schemaRef": "sch_c3e13dde7a4f"
+                          },
+                          "side": {
+                            "type": "string"
+                          },
+                          "stage": {
+                            "type": "integer"
+                          }
+                        },
+                        "type": "object"
+                      },
+                      "type": "array"
+                    },
+                    "summary": {
+                      "properties": {
+                        "draws": {
+                          "type": "integer"
+                        },
+                        "goals_against": {
+                          "type": "integer"
+                        },
+                        "goals_for": {
+                          "type": "integer"
+                        },
+                        "played": {
+                          "type": "integer"
+                        },
+                        "wins": {
+                          "type": "integer"
+                        }
+                      },
+                      "type": "object"
+                    }
+                  },
+                  "type": "object"
+                },
+                "variant_id": "v1"
+              }
+            ],
+            "type": "object"
+          },
+          "players": {
+            "items": {
+              "properties": {
+                "first_seen_match_id": {
+                  "type": "integer"
+                },
+                "player": {
+                  "$schemaRef": "sch_093eb7ea7a4a"
+                },
+                "rating_by_season": {
+                  "dynamic_key": true,
+                  "dynamic_key_format_version": 1,
+                  "dynamic_keys": [
+                    {
+                      "example_keys": [
+                        "2007"
+                      ],
+                      "key_pattern": "YYYY",
+                      "key_regex": "^(?:19|20)\\d{2}$",
+                      "observed_key_count": 10,
+                      "value_schema": {
+                        "missingOrNullPercentage": 25.11,
+                        "properties": {
+                          "latest_date": {
+                            "type": "string"
+                          },
+                          "overall_rating": {
+                            "type": "integer"
+                          },
+                          "potential": {
+                            "type": "integer"
+                          },
+                          "sprint_speed": {
+                            "type": "integer"
+                          },
+                          "state": {
+                            "type": "string"
+                          }
+                        },
+                        "type": "object"
+                      },
+                      "variant_id": "v1"
+                    }
+                  ],
+                  "type": "object"
+                }
+              },
+              "type": "object"
+            },
+            "type": "array"
+          },
+          "schema_state": {
+            "properties": {
+              "attributes": {
+                "type": "string"
+              },
+              "external_injury_feed": {
+                "type": "string"
+              },
+              "matches": {
+                "type": "string"
+              },
+              "players": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "team": {
+            "properties": {
+              "long_name": {
+                "type": "string"
+              },
+              "name_state": {
+                "type": "string"
+              },
+              "short_name": {
+                "type": "string"
+              },
+              "team_api_id": {
+                "type": "integer"
+              },
+              "team_fifa_api_id": {
+                "missingOrNullPercentage": 3.68,
+                "type": "integer"
+              }
+            },
+            "type": "object"
+          }
+        },
+        "total_documents": 299
+      }
+    },
+    "database_name": "european_football_2",
+    "total_collections": 4
+  },
+  "definitions": {
+    "subtrees": {
+      "sch_91704ea7f669": {
+        "properties": {
+          "id": {
+            "type": "integer"
+          },
+          "name": {
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "sch_36dfa6652200": {
+        "properties": {
+          "long_name": {
+            "type": "string"
+          },
+          "name_state": {
+            "type": "string"
+          },
+          "short_name": {
+            "type": "string"
+          },
+          "team_api_id": {
+            "type": "integer"
+          },
+          "team_fifa_api_id": {
+            "missingOrNullPercentage": 0.67,
+            "type": "integer"
+          }
+        },
+        "type": "object"
+      },
+      "sch_c3e13dde7a4f": {
+        "properties": {
+          "against": {
+            "type": "integer"
+          },
+          "for": {
+            "type": "integer"
+          }
+        },
+        "type": "object"
+      },
+      "sch_f49b5c7adf5f": {
+        "properties": {
+          "match_id": {
+            "type": "integer"
+          },
+          "score": {
+            "$schemaRef": "sch_c3e13dde7a4f"
+          },
+          "side": {
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "sch_33807d404e76": {
+        "items": {
+          "$schemaRef": "sch_f49b5c7adf5f"
+        },
+        "type": "array"
+      },
+      "sch_9a008cde3d00": {
+        "properties": {
+          "matches": {
+            "$schemaRef": "sch_33807d404e76"
+          }
+        },
+        "type": "object"
+      },
+      "sch_d8fe3884b20b": {
+        "properties": {
+          "long_name": {
+            "type": "string"
+          },
+          "name_state": {
+            "type": "string"
+          },
+          "short_name": {
+            "type": "string"
+          },
+          "team_api_id": {
+            "type": "integer"
+          },
+          "team_fifa_api_id": {
+            "missingOrNullPercentage": 0.46,
+            "type": "integer"
+          }
+        },
+        "type": "object"
+      },
+      "sch_94d424826fee": {
+        "properties": {
+          "state": {
+            "type": "string"
+          },
+          "value": {
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "sch_e13213bccd90": {
+        "properties": {
+          "state": {
+            "type": "string"
+          },
+          "x": {
+            "type": "integer"
+          },
+          "y": {
+            "type": "integer"
+          }
+        },
+        "type": "object"
+      },
+      "sch_5a0aef550b0c": {
+        "properties": {
+          "state": {
+            "type": "string"
+          },
+          "value": {
+            "type": "integer"
+          }
+        },
+        "type": "object"
+      },
+      "sch_7c43407839f5": {
+        "properties": {
+          "height": {
+            "$schemaRef": "sch_5a0aef550b0c"
+          },
+          "weight": {
+            "$schemaRef": "sch_5a0aef550b0c"
+          }
+        },
+        "type": "object"
+      },
+      "sch_093eb7ea7a4a": {
+        "properties": {
+          "birthday": {
+            "$schemaRef": "sch_94d424826fee"
+          },
+          "body": {
+            "$schemaRef": "sch_7c43407839f5"
+          },
+          "name": {
+            "type": "string"
+          },
+          "player_api_id": {
+            "type": "integer"
+          },
+          "player_fifa_api_id": {
+            "type": "integer"
+          }
+        },
+        "type": "object"
+      },
+      "sch_39975980903e": {
+        "properties": {
+          "coordinates": {
+            "$schemaRef": "sch_e13213bccd90"
+          },
+          "player": {
+            "$schemaRef": "sch_093eb7ea7a4a"
+          },
+          "slot": {
+            "type": "integer"
+          }
+        },
+        "type": "object"
+      },
+      "sch_6044a58e4a82": {
+        "items": {
+          "$schemaRef": "sch_39975980903e"
+        },
+        "type": "array"
+      },
+      "sch_b48f1e8a2ecc": {
+        "missingOrNullPercentage": 4.6,
+        "properties": {
+          "players": {
+            "$schemaRef": "sch_6044a58e4a82"
+          }
+        },
+        "type": "object"
+      },
+      "sch_a023d802342f": {
+        "properties": {
+          "state": {
+            "type": "string"
+          },
+          "x": {
+            "missingOrNullPercentage": 100.0,
+            "type": null
+          },
+          "y": {
+            "missingOrNullPercentage": 100.0,
+            "type": null
+          }
+        },
+        "type": "object"
+      },
+      "sch_5b9abb980789": {
+        "properties": {
+          "coordinates": {
+            "$schemaRef": "sch_a023d802342f"
+          },
+          "player": {
+            "$schemaRef": "sch_093eb7ea7a4a"
+          },
+          "slot": {
+            "type": "integer"
+          }
+        },
+        "type": "object"
+      },
+      "sch_660ee35b5a15": {
+        "items": {
+          "$schemaRef": "sch_5b9abb980789"
+        },
+        "type": "array"
+      },
+      "sch_59070f467f4a": {
+        "missingOrNullPercentage": 96.42,
+        "properties": {
+          "players": {
+            "$schemaRef": "sch_660ee35b5a15"
+          }
+        },
+        "type": "object"
+      },
+      "sch_317587f25bca": {
+        "missingOrNullPercentage": 0.57,
+        "type": "integer"
+      }
+    }
+  },
+  "omissions": {
+    "count": 0,
+    "by_collection": {}
+  },
+  "validation": {
+    "budget_met": true,
+    "output_estimated_tokens": 6305,
+    "token_budget": 12000
+  },
+  "metrics": {
+    "source_covering_compact_bytes": 23392,
+    "output_compact_bytes": 16083,
+    "source_covering_estimated_tokens": 7419,
+    "expanded_covering_estimated_tokens": 12839,
+    "root_estimated_tokens_after_projection": 9507,
+    "output_estimated_tokens": 6305,
+    "omitted_paths": 0,
+    "subtree_definitions": 20,
+    "dynamic_key_groups": 9,
+    "exact_key_groups": 0,
+    "schema_references": 33,
+    "component_references": 0,
+    "template_references": 0,
+    "schema_nodes": 260,
+    "explicit_properties": 213
+  }
+}

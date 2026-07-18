@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="680" viewBox="0 0 1600 680" role="img" aria-labelledby="title desc">
+  <title id="title">Aggressive Profile process</title>
+  <desc id="desc">The covering schema is projected, removable candidates are scored by utility per token, low-utility candidates are removed until the budget is met, then the schema is packed and validated.</desc>
+
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#172033" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#647185"/>
+    </marker>
+    <style>
+      .title { font: 700 34px Arial, sans-serif; fill: #172033; }
+      .subtitle { font: 400 18px Arial, sans-serif; fill: #59677a; }
+      .heading { font: 700 19px Arial, sans-serif; fill: #172033; }
+      .body { font: 400 14px Arial, sans-serif; fill: #59677a; }
+      .code { font: 600 14px Consolas, monospace; fill: #26344a; }
+      .result { font: 700 19px Arial, sans-serif; fill: #2f6f40; }
+      .note { font: 600 15px Arial, sans-serif; fill: #59677a; }
+      .flow { fill: none; stroke: #647185; stroke-width: 3; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect width="1600" height="680" fill="#f7f9fc"/>
+  <rect x="40" y="35" width="1520" height="600" rx="8" fill="#ffffff" stroke="#d8dee8"/>
+
+  <text x="80" y="94" class="title">Aggressive Profile</text>
+  <text x="80" y="127" class="subtitle">Remove the lowest-value schema content until the configured token budget is met.</text>
+
+  <!-- Covering input -->
+  <g filter="url(#shadow)">
+    <rect x="70" y="230" width="190" height="215" rx="8" fill="#edf5ff" stroke="#6394ca" stroke-width="2"/>
+    <text x="92" y="272" class="heading">Covering schema</text>
+    <text x="92" y="315" class="body">All observed paths</text>
+    <text x="92" y="341" class="body">and types are present.</text>
+    <text x="92" y="382" class="code">properties</text>
+    <text x="92" y="409" class="code">dynamic_keys</text>
+  </g>
+
+  <!-- Metadata projection -->
+  <g filter="url(#shadow)">
+    <rect x="305" y="230" width="210" height="215" rx="8" fill="#eef7f1" stroke="#72a982" stroke-width="2"/>
+    <text x="327" y="272" class="heading">Trim metadata</text>
+    <text x="327" y="315" class="body">Drop hashes, detailed</text>
+    <text x="327" y="341" class="body">coverage metrics, and</text>
+    <text x="327" y="367" class="body">extra examples.</text>
+    <text x="327" y="409" class="code">examples: 3 -&gt; 1</text>
+  </g>
+
+  <!-- Candidate collection -->
+  <g filter="url(#shadow)">
+    <rect x="560" y="205" width="230" height="265" rx="8" fill="#fff7e8" stroke="#d19a36" stroke-width="2"/>
+    <text x="582" y="247" class="heading">Collect candidates</text>
+    <text x="582" y="288" class="body">Every removable property</text>
+    <text x="582" y="314" class="body">or dynamic-key group.</text>
+    <rect x="582" y="340" width="184" height="97" rx="6" fill="#ffffff" stroke="#e1c78f"/>
+    <text x="597" y="367" class="code">internal_note</text>
+    <text x="597" y="394" class="code">shipping_address</text>
+    <text x="597" y="421" class="code">sales_by_year</text>
+  </g>
+
+  <!-- Score and select -->
+  <g filter="url(#shadow)">
+    <rect x="835" y="205" width="255" height="265" rx="8" fill="#f5efff" stroke="#9270c9" stroke-width="2"/>
+    <text x="857" y="247" class="heading">Rank by utility</text>
+    <text x="857" y="288" class="code">importance</text>
+    <line x1="857" y1="298" x2="969" y2="298" stroke="#704aa8" stroke-width="2"/>
+    <text x="857" y="321" class="code">tokens saved</text>
+    <text x="857" y="361" class="body">Protect _id and workload</text>
+    <text x="857" y="387" class="body">paths. Rank the rest from</text>
+    <text x="857" y="413" class="body">lowest utility upward.</text>
+    <text x="857" y="449" class="code">remove low score first</text>
+  </g>
+
+  <!-- Budget loop -->
+  <g filter="url(#shadow)">
+    <rect x="1135" y="230" width="190" height="215" rx="8" fill="#fff1f1" stroke="#c96c6c" stroke-width="2"/>
+    <text x="1157" y="272" class="heading">Prune to budget</text>
+    <text x="1157" y="315" class="body">Remove candidates</text>
+    <text x="1157" y="341" class="body">until the complete</text>
+    <text x="1157" y="367" class="body">output fits.</text>
+    <text x="1157" y="409" class="code">limit: 12,000</text>
+  </g>
+
+  <!-- Output -->
+  <g filter="url(#shadow)">
+    <rect x="1370" y="230" width="160" height="215" rx="8" fill="#edf8ee" stroke="#69a273" stroke-width="2"/>
+    <text x="1392" y="272" class="heading">Pack + validate</text>
+    <text x="1392" y="315" class="body">Deduplicate refs</text>
+    <text x="1392" y="341" class="body">and recount the</text>
+    <text x="1392" y="367" class="body">whole wrapper.</text>
+    <text x="1450" y="414" text-anchor="middle" class="result">Budget met</text>
+  </g>
+
+  <!-- Arrows -->
+  <path d="M 260 337 L 302 337" class="flow"/>
+  <path d="M 515 337 L 557 337" class="flow"/>
+  <path d="M 790 337 L 832 337" class="flow"/>
+  <path d="M 1090 337 L 1132 337" class="flow"/>
+  <path d="M 1325 337 L 1367 337" class="flow"/>
+
+  <!-- Loop and footer -->
+  <path d="M 1450 445 L 1450 512 L 1230 512 L 1230 448" fill="none" stroke="#9a6570" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+  <text x="1340" y="540" text-anchor="middle" class="body">If still over budget, prune again.</text>
+
+  <rect x="305" y="565" width="785" height="42" rx="7" fill="#fff7e8" stroke="#dfc58e"/>
+  <text x="697" y="592" text-anchor="middle" class="note">Aggressive does not guarantee complete schema coverage; Exact and Covering remain unchanged.</text>
+</svg>

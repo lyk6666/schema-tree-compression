@@ -1,0 +1,1194 @@
+{
+  "format": "schema-compression-profiles/aggressive",
+  "format_version": 1,
+  "profile": "aggressive",
+  "database_name": "formula_1",
+  "source_exact_sha256": "5af305279a79ac65e5f71aa96600ccb976b7671ee4cfe64db8da90ddf8d2fef8",
+  "source_covering_sha256": "152e49406419bebc35b86a0873d4fc4ab7c5f19065ebb57678d4e5b0f920b6fc",
+  "token_budget": 12000,
+  "root": {
+    "collections": {
+      "f1_actor_profiles": {
+        "field_count": 9,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": false,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "type": "string"
+          },
+          "career_by_year": {
+            "dynamic_key": true,
+            "dynamic_key_format_version": 1,
+            "dynamic_keys": [
+              {
+                "example_keys": [
+                  "1950"
+                ],
+                "key_pattern": "YYYY",
+                "key_regex": "^(?:19|20)\\d{2}$",
+                "observed_key_count": 68,
+                "value_schema": {
+                  "missingOrNullPercentage": 94.42,
+                  "properties": {
+                    "finishes_by_position_order": {
+                      "dynamic_key": true,
+                      "dynamic_key_format_version": 1,
+                      "dynamic_keys": [
+                        {
+                          "example_keys": [
+                            "1"
+                          ],
+                          "key_pattern": "INTEGER",
+                          "key_regex": "^\\d+$",
+                          "value_schema": {
+                            "missingOrNullPercentage": 71.5,
+                            "properties": {
+                              "points": {
+                                "type": "number"
+                              },
+                              "race_id": {
+                                "type": "integer"
+                              }
+                            },
+                            "type": "object"
+                          },
+                          "variant_id": "v1"
+                        }
+                      ],
+                      "type": "object"
+                    },
+                    "points": {
+                      "type": "number"
+                    },
+                    "race_count": {
+                      "type": "integer"
+                    }
+                  },
+                  "type": "object"
+                },
+                "variant_id": "v1"
+              }
+            ],
+            "missingOrNullPercentage": 25.1,
+            "type": "object"
+          },
+          "circuit": {
+            "missingOrNullPercentage": 93.53,
+            "properties": {
+              "circuit_id": {
+                "type": "integer"
+              },
+              "country": {
+                "type": "string"
+              },
+              "location": {
+                "$schemaRef": "sch_42e062084873"
+              },
+              "name": {
+                "type": "string"
+              },
+              "ref": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "constructor": {
+            "missingOrNullPercentage": 80.9,
+            "properties": {
+              "constructor_id": {
+                "type": "integer"
+              },
+              "name": {
+                "type": "string"
+              },
+              "nationality": {
+                "type": "string"
+              },
+              "ref": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "driver": {
+            "missingOrNullPercentage": 25.1,
+            "properties": {
+              "code": {
+                "missingOrNullPercentage": 90.52,
+                "type": "string"
+              },
+              "dob": {
+                "properties": {
+                  "state": {
+                    "type": "string"
+                  },
+                  "value": {
+                    "missingOrNullPercentage": 0.13,
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "driver_id": {
+                "type": "integer"
+              },
+              "name": {
+                "$schemaRef": "sch_3458b18923f3"
+              },
+              "nationality": {
+                "type": "string"
+              },
+              "number": {
+                "missingOrNullPercentage": 95.99,
+                "type": "integer"
+              },
+              "ref": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "entity_type": {
+            "type": "string"
+          },
+          "races_by_year": {
+            "dynamic_key": true,
+            "dynamic_key_format_version": 1,
+            "dynamic_keys": [
+              {
+                "example_keys": [
+                  "1950"
+                ],
+                "key_pattern": "YYYY",
+                "key_regex": "^(?:19|20)\\d{2}$",
+                "observed_key_count": 68,
+                "value_schema": {
+                  "items": {
+                    "properties": {
+                      "date": {
+                        "type": "string"
+                      },
+                      "name": {
+                        "type": "string"
+                      },
+                      "race_id": {
+                        "type": "integer"
+                      },
+                      "round": {
+                        "type": "integer"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "missingOrNullPercentage": 78.85,
+                  "type": "array"
+                },
+                "variant_id": "v1"
+              }
+            ],
+            "missingOrNullPercentage": 93.53,
+            "type": "object"
+          },
+          "schema_state": {
+            "properties": {
+              "career_results": {
+                "missingOrNullPercentage": 25.1,
+                "type": "string"
+              },
+              "circuit_altitude": {
+                "missingOrNullPercentage": 93.53,
+                "type": "string"
+              },
+              "race_history": {
+                "missingOrNullPercentage": 93.53,
+                "type": "string"
+              },
+              "season_results": {
+                "missingOrNullPercentage": 80.9,
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "seasons_by_year": {
+            "dynamic_key": true,
+            "dynamic_key_format_version": 1,
+            "dynamic_keys": [
+              {
+                "example_keys": [
+                  "1950"
+                ],
+                "key_pattern": "YYYY",
+                "key_regex": "^(?:19|20)\\d{2}$",
+                "observed_key_count": 68,
+                "value_schema": {
+                  "missingOrNullPercentage": 92.09,
+                  "properties": {
+                    "points": {
+                      "type": "number"
+                    },
+                    "race_count": {
+                      "type": "integer"
+                    }
+                  },
+                  "type": "object"
+                },
+                "variant_id": "v1"
+              }
+            ],
+            "missingOrNullPercentage": 80.9,
+            "type": "object"
+          }
+        },
+        "total_documents": 1120
+      },
+      "race_weekends_v2": {
+        "field_count": 8,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": true,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "type": "string"
+          },
+          "_provenance": {
+            "properties": {
+              "source_keys": {
+                "properties": {
+                  "circuitId": {
+                    "type": "integer"
+                  },
+                  "raceId": {
+                    "type": "integer"
+                  }
+                },
+                "type": "object"
+              },
+              "source_tables": {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              }
+            },
+            "type": "object"
+          },
+          "calendar": {
+            "properties": {
+              "date": {
+                "type": "string"
+              },
+              "race_name": {
+                "type": "string"
+              },
+              "round": {
+                "type": "integer"
+              },
+              "season_year": {
+                "type": "integer"
+              },
+              "time": {
+                "properties": {
+                  "state": {
+                    "type": "string"
+                  },
+                  "value": {
+                    "missingOrNullPercentage": 75.68,
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "url": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "circuit": {
+            "properties": {
+              "circuit_id": {
+                "type": "integer"
+              },
+              "country": {
+                "type": "string"
+              },
+              "location": {
+                "$schemaRef": "sch_42e062084873"
+              },
+              "name": {
+                "type": "string"
+              },
+              "ref": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "race_id": {
+            "type": "integer"
+          },
+          "schema_state": {
+            "properties": {
+              "driver_standings": {
+                "type": "string"
+              },
+              "external_weather_feed": {
+                "type": "string"
+              },
+              "lap_times": {
+                "type": "string"
+              },
+              "pit_stops": {
+                "type": "string"
+              },
+              "qualifying": {
+                "type": "string"
+              },
+              "race_results": {
+                "type": "string"
+              },
+              "race_time": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "sessions": {
+            "properties": {
+              "qualifying": {
+                "properties": {
+                  "elimination_windows": {
+                    "properties": {
+                      "q1_slowest_five": {
+                        "properties": {
+                          "entries": {
+                            "items": {
+                              "properties": {
+                                "driver": {
+                                  "properties": {
+                                    "code": {
+                                      "missingOrNullPercentage": 22.57,
+                                      "type": "string"
+                                    },
+                                    "dob": {
+                                      "$schemaRef": "sch_94d424826fee"
+                                    },
+                                    "driver_id": {
+                                      "type": "integer"
+                                    },
+                                    "name": {
+                                      "$schemaRef": "sch_3458b18923f3"
+                                    },
+                                    "nationality": {
+                                      "type": "string"
+                                    },
+                                    "number": {
+                                      "missingOrNullPercentage": 67.46,
+                                      "type": "integer"
+                                    },
+                                    "ref": {
+                                      "type": "string"
+                                    }
+                                  },
+                                  "type": "object"
+                                },
+                                "position": {
+                                  "type": "integer"
+                                },
+                                "q1": {
+                                  "missingOrNullPercentage": 5.64,
+                                  "type": "string"
+                                }
+                              },
+                              "type": "object"
+                            },
+                            "type": "array"
+                          },
+                          "schema_state": {
+                            "type": "string"
+                          }
+                        },
+                        "type": "object"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "entries": {
+                    "items": {
+                      "properties": {
+                        "car_number": {
+                          "type": "integer"
+                        },
+                        "constructor": {
+                          "$schemaRef": "sch_c62d750a8fe8"
+                        },
+                        "driver": {
+                          "properties": {
+                            "code": {
+                              "missingOrNullPercentage": 10.28,
+                              "type": "string"
+                            },
+                            "dob": {
+                              "$schemaRef": "sch_94d424826fee"
+                            },
+                            "driver_id": {
+                              "type": "integer"
+                            },
+                            "name": {
+                              "$schemaRef": "sch_3458b18923f3"
+                            },
+                            "nationality": {
+                              "type": "string"
+                            },
+                            "number": {
+                              "missingOrNullPercentage": 42.38,
+                              "type": "integer"
+                            },
+                            "ref": {
+                              "type": "string"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "position": {
+                          "type": "integer"
+                        },
+                        "qualify_id": {
+                          "type": "integer"
+                        },
+                        "times_by_phase": {
+                          "properties": {
+                            "q1": {
+                              "properties": {
+                                "state": {
+                                  "type": "string"
+                                },
+                                "value": {
+                                  "missingOrNullPercentage": 0.31,
+                                  "type": "string"
+                                }
+                              },
+                              "type": "object"
+                            },
+                            "q2": {
+                              "properties": {
+                                "state": {
+                                  "type": "string"
+                                },
+                                "value": {
+                                  "missingOrNullPercentage": 32.92,
+                                  "type": "string"
+                                }
+                              },
+                              "type": "object"
+                            },
+                            "q3": {
+                              "properties": {
+                                "state": {
+                                  "type": "string"
+                                },
+                                "value": {
+                                  "missingOrNullPercentage": 34.8,
+                                  "type": "string"
+                                }
+                              },
+                              "type": "object"
+                            }
+                          },
+                          "type": "object"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "type": "array"
+                  },
+                  "schema_state": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "race": {
+                "properties": {
+                  "constructor_points_by_team": {
+                    "dynamic_key": true,
+                    "dynamic_key_format_version": 1,
+                    "dynamic_keys": [
+                      {
+                        "example_keys": [
+                          "ags"
+                        ],
+                        "key_pattern": "CATEGORY",
+                        "key_regex": "^.+$",
+                        "observed_key_count": 172,
+                        "value_schema": {
+                          "missingOrNullPercentage": 93.23,
+                          "properties": {
+                            "constructor": {
+                              "$schemaRef": "sch_c62d750a8fe8"
+                            },
+                            "points": {
+                              "type": "number"
+                            },
+                            "status": {
+                              "properties": {
+                                "state": {
+                                  "type": "string"
+                                },
+                                "value": {
+                                  "missingOrNullPercentage": 99.99,
+                                  "type": [
+                                    "null",
+                                    "string"
+                                  ]
+                                }
+                              },
+                              "type": "object"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "variant_id": "v1"
+                      }
+                    ],
+                    "type": "object"
+                  },
+                  "entries": {
+                    "items": {
+                      "properties": {
+                        "constructor": {
+                          "$schemaRef": "sch_c62d750a8fe8"
+                        },
+                        "driver": {
+                          "properties": {
+                            "code": {
+                              "missingOrNullPercentage": 64.18,
+                              "type": "string"
+                            },
+                            "dob": {
+                              "$schemaRef": "sch_94d424826fee"
+                            },
+                            "driver_id": {
+                              "type": "integer"
+                            },
+                            "name": {
+                              "$schemaRef": "sch_3458b18923f3"
+                            },
+                            "nationality": {
+                              "type": "string"
+                            },
+                            "number": {
+                              "missingOrNullPercentage": 80.19,
+                              "type": "integer"
+                            },
+                            "ref": {
+                              "type": "string"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "finish": {
+                          "properties": {
+                            "classified_state": {
+                              "type": "string"
+                            },
+                            "laps_completed": {
+                              "type": "integer"
+                            },
+                            "points": {
+                              "type": "number"
+                            },
+                            "position": {
+                              "missingOrNullPercentage": 0.02,
+                              "type": "integer"
+                            },
+                            "position_order": {
+                              "type": "integer"
+                            },
+                            "position_text": {
+                              "type": "string"
+                            },
+                            "status": {
+                              "type": "string"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "grid": {
+                          "type": "integer"
+                        },
+                        "pace_profile": {
+                          "properties": {
+                            "laps_by_number": {
+                              "dynamic_key": true,
+                              "dynamic_key_format_version": 1,
+                              "dynamic_keys": [
+                                {
+                                  "example_keys": [
+                                    "1"
+                                  ],
+                                  "key_pattern": "INTEGER",
+                                  "key_regex": "^\\d+$",
+                                  "observed_key_count": 78,
+                                  "value_schema": {
+                                    "missingOrNullPercentage": 69.33,
+                                    "properties": {
+                                      "milliseconds": {
+                                        "type": "integer"
+                                      },
+                                      "position": {
+                                        "type": "integer"
+                                      },
+                                      "state": {
+                                        "type": "string"
+                                      },
+                                      "time": {
+                                        "type": "string"
+                                      }
+                                    },
+                                    "type": "object"
+                                  },
+                                  "variant_id": "v1"
+                                }
+                              ],
+                              "type": "object"
+                            },
+                            "schema_state": {
+                              "properties": {
+                                "lap_times": {
+                                  "type": "string"
+                                },
+                                "pit_stops": {
+                                  "type": "string"
+                                },
+                                "sector_splits": {
+                                  "type": "string"
+                                }
+                              },
+                              "type": "object"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "pit_stops": {
+                          "items": {
+                            "properties": {
+                              "duration": {
+                                "properties": {
+                                  "milliseconds": {
+                                    "type": "integer"
+                                  },
+                                  "raw": {
+                                    "type": "string"
+                                  },
+                                  "state": {
+                                    "type": "string"
+                                  }
+                                },
+                                "type": "object"
+                              },
+                              "lap": {
+                                "type": "integer"
+                              },
+                              "stop": {
+                                "type": "integer"
+                              },
+                              "time": {
+                                "$schemaRef": "sch_94d424826fee"
+                              }
+                            },
+                            "type": "object"
+                          },
+                          "type": "array"
+                        },
+                        "result_id": {
+                          "type": "integer"
+                        },
+                        "timing": {
+                          "properties": {
+                            "fastest_lap": {
+                              "properties": {
+                                "lap": {
+                                  "missingOrNullPercentage": 74.49,
+                                  "type": "integer"
+                                },
+                                "rank": {
+                                  "missingOrNullPercentage": 74.37,
+                                  "type": "integer"
+                                },
+                                "speed": {
+                                  "missingOrNullPercentage": 74.49,
+                                  "type": "string"
+                                },
+                                "time": {
+                                  "missingOrNullPercentage": 74.49,
+                                  "type": "string"
+                                }
+                              },
+                              "type": "object"
+                            },
+                            "milliseconds": {
+                              "missingOrNullPercentage": 17.07,
+                              "type": "integer"
+                            },
+                            "total_time": {
+                              "properties": {
+                                "state": {
+                                  "type": "string"
+                                },
+                                "value": {
+                                  "missingOrNullPercentage": 17.05,
+                                  "type": "string"
+                                }
+                              },
+                              "type": "object"
+                            }
+                          },
+                          "type": "object"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "type": "array"
+                  },
+                  "laps_by_number": {
+                    "dynamic_key": true,
+                    "dynamic_key_format_version": 1,
+                    "dynamic_keys": [
+                      {
+                        "example_keys": [
+                          "1"
+                        ],
+                        "key_pattern": "INTEGER",
+                        "key_regex": "^\\d+$",
+                        "observed_key_count": 78,
+                        "value_schema": {
+                          "missingOrNullPercentage": 69.5,
+                          "properties": {
+                            "running_order": {
+                              "items": {
+                                "properties": {
+                                  "constructor": {
+                                    "$schemaRef": "sch_c62d750a8fe8"
+                                  },
+                                  "driver": {
+                                    "properties": {
+                                      "code": {
+                                        "missingOrNullPercentage": 11.81,
+                                        "type": "string"
+                                      },
+                                      "dob": {
+                                        "$schemaRef": "sch_94d424826fee"
+                                      },
+                                      "driver_id": {
+                                        "type": "integer"
+                                      },
+                                      "name": {
+                                        "$schemaRef": "sch_3458b18923f3"
+                                      },
+                                      "nationality": {
+                                        "type": "string"
+                                      },
+                                      "number": {
+                                        "missingOrNullPercentage": 51.73,
+                                        "type": "integer"
+                                      },
+                                      "ref": {
+                                        "type": "string"
+                                      }
+                                    },
+                                    "type": "object"
+                                  },
+                                  "position": {
+                                    "type": "integer"
+                                  },
+                                  "timing": {
+                                    "properties": {
+                                      "lap_time": {
+                                        "type": "string"
+                                      },
+                                      "milliseconds": {
+                                        "type": "integer"
+                                      },
+                                      "time_state": {
+                                        "type": "string"
+                                      }
+                                    },
+                                    "type": "object"
+                                  }
+                                },
+                                "type": "object"
+                              },
+                              "type": "array"
+                            },
+                            "schema_state": {
+                              "type": "string"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "variant_id": "v1"
+                      }
+                    ],
+                    "type": "object"
+                  },
+                  "results_by_status": {
+                    "dynamic_key": true,
+                    "dynamic_key_format_version": 1,
+                    "dynamic_keys": [
+                      {
+                        "example_keys": [
+                          "107% Rule"
+                        ],
+                        "key_pattern": "CATEGORY",
+                        "key_regex": "^.+$",
+                        "observed_key_count": 131,
+                        "value_schema": {
+                          "missingOrNullPercentage": 91.65,
+                          "properties": {
+                            "count": {
+                              "type": "integer"
+                            },
+                            "entries": {
+                              "items": {
+                                "properties": {
+                                  "constructor": {
+                                    "$schemaRef": "sch_c62d750a8fe8"
+                                  },
+                                  "driver": {
+                                    "properties": {
+                                      "code": {
+                                        "missingOrNullPercentage": 71.89,
+                                        "type": [
+                                          "null",
+                                          "string"
+                                        ]
+                                      },
+                                      "dob": {
+                                        "$schemaRef": "sch_94d424826fee"
+                                      },
+                                      "driver_id": {
+                                        "type": "integer"
+                                      },
+                                      "name": {
+                                        "$schemaRef": "sch_3458b18923f3"
+                                      },
+                                      "nationality": {
+                                        "type": "string"
+                                      },
+                                      "number": {
+                                        "missingOrNullPercentage": 87.75,
+                                        "type": [
+                                          "integer",
+                                          "null"
+                                        ]
+                                      },
+                                      "ref": {
+                                        "type": "string"
+                                      }
+                                    },
+                                    "type": "object"
+                                  },
+                                  "finish": {
+                                    "properties": {
+                                      "classified_state": {
+                                        "type": "string"
+                                      },
+                                      "laps_completed": {
+                                        "type": "integer"
+                                      },
+                                      "points": {
+                                        "type": "number"
+                                      },
+                                      "position": {
+                                        "missingOrNullPercentage": 71.27,
+                                        "type": [
+                                          "integer",
+                                          "null"
+                                        ]
+                                      },
+                                      "position_order": {
+                                        "type": "integer"
+                                      },
+                                      "position_text": {
+                                        "type": "string"
+                                      },
+                                      "status": {
+                                        "type": "string"
+                                      }
+                                    },
+                                    "type": "object"
+                                  },
+                                  "result_id": {
+                                    "type": "integer"
+                                  }
+                                },
+                                "type": "object"
+                              },
+                              "type": "array"
+                            },
+                            "laps_total": {
+                              "type": "integer"
+                            },
+                            "points_total": {
+                              "type": "number"
+                            },
+                            "schema_state": {
+                              "type": "string"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "variant_id": "v1"
+                      }
+                    ],
+                    "type": "object"
+                  },
+                  "schema_state": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          },
+          "standings_after": {
+            "properties": {
+              "constructors_by_position": {
+                "dynamic_key": true,
+                "dynamic_key_format_version": 1,
+                "dynamic_keys": [
+                  {
+                    "example_keys": [
+                      "1"
+                    ],
+                    "key_pattern": "INTEGER",
+                    "key_regex": "^\\d+$",
+                    "observed_key_count": 22,
+                    "value_schema": {
+                      "missingOrNullPercentage": 44.43,
+                      "properties": {
+                        "constructor": {
+                          "$schemaRef": "sch_c62d750a8fe8"
+                        },
+                        "points": {
+                          "type": "number"
+                        },
+                        "position_text": {
+                          "type": "string"
+                        },
+                        "wins": {
+                          "type": "integer"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "variant_id": "v1"
+                  }
+                ],
+                "type": "object"
+              },
+              "drivers_by_position": {
+                "dynamic_key": true,
+                "dynamic_key_format_version": 1,
+                "dynamic_keys": [
+                  {
+                    "example_keys": [
+                      "1"
+                    ],
+                    "key_pattern": "INTEGER",
+                    "key_regex": "^\\d+$",
+                    "observed_key_count": 108,
+                    "value_schema": {
+                      "missingOrNullPercentage": 69.66,
+                      "properties": {
+                        "driver": {
+                          "properties": {
+                            "code": {
+                              "missingOrNullPercentage": 92.76,
+                              "type": [
+                                "null",
+                                "string"
+                              ]
+                            },
+                            "dob": {
+                              "properties": {
+                                "state": {
+                                  "type": "string"
+                                },
+                                "value": {
+                                  "missingOrNullPercentage": 0.06,
+                                  "type": "string"
+                                }
+                              },
+                              "type": "object"
+                            },
+                            "driver_id": {
+                              "type": "integer"
+                            },
+                            "name": {
+                              "$schemaRef": "sch_3458b18923f3"
+                            },
+                            "nationality": {
+                              "type": "string"
+                            },
+                            "number": {
+                              "missingOrNullPercentage": 96.76,
+                              "type": [
+                                "integer",
+                                "null"
+                              ]
+                            },
+                            "ref": {
+                              "type": "string"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "points": {
+                          "type": "number"
+                        },
+                        "position_text": {
+                          "type": "string"
+                        },
+                        "wins": {
+                          "type": "integer"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "variant_id": "v1"
+                  }
+                ],
+                "type": "object"
+              }
+            },
+            "type": "object"
+          }
+        },
+        "total_documents": 954
+      }
+    },
+    "database_name": "formula_1",
+    "total_collections": 2
+  },
+  "definitions": {
+    "subtrees": {
+      "sch_42e062084873": {
+        "properties": {
+          "altitude": {
+            "properties": {
+              "state": {
+                "type": "string"
+              },
+              "value": {
+                "missingOrNullPercentage": 100.0,
+                "type": null
+              }
+            },
+            "type": "object"
+          },
+          "city": {
+            "type": "string"
+          },
+          "coordinates": {
+            "properties": {
+              "lat": {
+                "type": "number"
+              },
+              "lng": {
+                "type": "number"
+              },
+              "state": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "country": {
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "sch_3458b18923f3": {
+        "properties": {
+          "display": {
+            "type": "string"
+          },
+          "forename": {
+            "type": "string"
+          },
+          "surname": {
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "sch_94d424826fee": {
+        "properties": {
+          "state": {
+            "type": "string"
+          },
+          "value": {
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "sch_c62d750a8fe8": {
+        "properties": {
+          "constructor_id": {
+            "type": "integer"
+          },
+          "name": {
+            "type": "string"
+          },
+          "nationality": {
+            "type": "string"
+          },
+          "ref": {
+            "type": "string"
+          }
+        },
+        "type": "object"
+      }
+    }
+  },
+  "omissions": {
+    "count": 0,
+    "by_collection": {}
+  },
+  "validation": {
+    "budget_met": true,
+    "output_estimated_tokens": 5506,
+    "token_budget": 12000
+  },
+  "metrics": {
+    "source_covering_compact_bytes": 21431,
+    "output_compact_bytes": 13923,
+    "source_covering_estimated_tokens": 6828,
+    "expanded_covering_estimated_tokens": 8315,
+    "root_estimated_tokens_after_projection": 6128,
+    "output_estimated_tokens": 5506,
+    "omitted_paths": 0,
+    "subtree_definitions": 4,
+    "dynamic_key_groups": 10,
+    "exact_key_groups": 0,
+    "schema_references": 21,
+    "component_references": 0,
+    "template_references": 0,
+    "schema_nodes": 249,
+    "explicit_properties": 214
+  }
+}

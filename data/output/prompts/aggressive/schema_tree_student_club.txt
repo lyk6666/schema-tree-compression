@@ -1,0 +1,255 @@
+database student_club
+profile aggressive
+collection club_event_plans_v2
+  _id:string
+  _provenance:object
+    source_keys:object
+      event_id:string
+    source_tables:array
+      []:string
+  attendance:object
+    attendee_count:integer
+    attendees:array
+      []:object
+        account:object
+          academic_profile:object
+            major:object [missing=2.38%]
+              college:string
+              department:string
+              name:string
+            major_id:string [missing=2.38%]
+            presence_state:string
+          address_profile -> @sch_8dbb57ac19af
+          club_role:object
+            is_officer:boolean
+            position:string
+            presence_state:string
+          member_id:string
+          profile -> @sch_b1160026d6e8
+        attendance_context:object
+          role:string
+          role_presence_state:string
+          shirt_size:string
+        finance_by_category:object
+          Advertisement:object [missing=91.43%]
+            expense_count:integer
+            expense_total:number
+            expenses -> @sch_bef3fefb99d5
+            income_context -> @sch_c9dfb4c49c92
+            presence_state:string
+          Food:object [missing=93.06%]
+            expense_count:integer
+            expense_total:number
+            expenses -> @sch_bef3fefb99d5
+            income_context -> @sch_c9dfb4c49c92
+            presence_state:string
+          Speaker Gifts:object [missing=95.08%]
+            expense_count:integer
+            expense_total:number
+            expenses -> @sch_bef3fefb99d5
+            income_context -> @sch_c9dfb4c49c92
+            presence_state:string
+        member_presence_state:string
+    participation_by_role:object
+      <CATEGORY#v1>:object [missing=60.85%]
+        attendee_count:integer
+        members:array
+          []:object
+            member_id:string
+            name:string
+        presence_state:string
+    presence_state:string
+  budget_by_category:object
+    <CATEGORY#v1>:object [missing=71.26%]
+      amount_total:number
+      budget_count:integer
+      budgets:array
+        []:object
+          amounts:object
+            allocated:integer
+            overspent:boolean
+            remaining:number
+            spent:number
+          budget_id:string
+          category:string
+          expense_events:array
+            []:object
+              approval:object
+                is_approved:boolean
+                presence_state:string
+                value:string [missing=2.86%]
+              cost:number
+              description:string
+              expense_date:string
+              expense_id:string
+              paid_by:object
+                member_id:string
+                member_presence_state:string
+                name:string
+          schema_state:object
+            category:string
+            expenses:string
+          status:string
+      expense_chain:object
+        approved_cost_total:number
+        expense_count:integer
+        presence_state:string
+      presence_state:string
+      remaining_total:number
+      spent_total:number
+      status_by_state:object
+        Closed:object [missing=44.15%]
+          budget_count:integer
+          presence_state:string
+          remaining_total:number
+        Open:object [missing=45.95%;presence=80.0%]
+          budget_count:integer
+          presence_state:string
+          remaining_total:number
+        Planning:object [missing=62.12%;presence=80.0%]
+          budget_count:integer
+          presence_state:string
+          remaining_total:number
+  event:object
+    event_id:string
+    name:string
+    notes:object
+      presence_state:string
+      value:string [missing=52.38%]
+    schedule:object
+      date_presence_state:string
+      starts_at:string
+    status:string
+    type:string
+  finance_rollup:object
+    allocated_total:number
+    category_count:integer
+    remaining_total:number
+    spent_total:number
+  schema_state:object
+    attendance:string
+    budgets:string
+    external_rsvp_feed:string
+    location:string
+    notes:string
+  venue:object
+    location:string [missing=14.29%]
+    presence_state:string
+collection club_member_accounts_v2
+  _id:string
+  _provenance:object
+    source_keys:object
+      member_id:string
+    source_tables:array
+      []:string
+  account:object
+    academic_profile:object
+      major:object [missing=3.03%]
+        college:string
+        department:string
+        name:string
+      major_id:string [missing=3.03%]
+      presence_state:string
+    address_profile -> @sch_8dbb57ac19af
+    club_role:object
+      is_officer:boolean
+      position:string
+      presence_state:string
+    member_id:string
+    profile -> @sch_b1160026d6e8
+  finance:object
+    expense_by_category:object
+      <CATEGORY#v1>:object [missing=90.99%]
+        cost_total:number
+        expense_count:integer
+        expenses:array
+          []:object
+            approval_state:string
+            cost:number
+            description:string
+            expense_id:string
+        presence_state:string
+    income_by_source:object
+      Dues:object [missing=6.06%]
+        amount_total:number
+        income_count:integer
+        payments:array
+          []:object
+            amount:integer
+            date_received:string
+            income_id:string
+            notes:object
+              presence_state:string
+              value:null [missing=100.0%]
+        presence_state:string
+    summary:object
+      expense_total:number
+      income_total:number
+  participation:object
+    attendance_presence_state:string
+    event_count:integer
+    events:array
+      []:object
+        budget_by_category:object
+          <CATEGORY#v1>:object [missing=62.68%]
+            allocated_total:number
+            budget_count:integer
+            status_by_state:object
+              Closed:object [missing=0.87%]
+                budget_count:integer
+                presence_state:string
+                remaining_total:number
+              Open:object [missing=95.24%;presence=40.0%]
+                budget_count:integer
+                presence_state:string
+                remaining_total:number
+              Planning:object [missing=96.88%;presence=20.0%]
+                budget_count:integer
+                presence_state:string
+                remaining_total:number
+        event:object
+          date:string
+          location:object
+            presence_state:string
+            value:string [missing=0.68%]
+          name:string
+          status:string
+          type:string
+        event_id:string
+        event_presence_state:string
+  schema_state:object
+    advisor_account:string
+    expenses:string
+    income:string
+    major:string
+    zip_code:string
+definitions subtrees
+  @sch_5d738f16d1d6:object
+    city:string
+    county:string
+    short_state:string
+    state:string
+    zip_type:string
+  @sch_8dbb57ac19af:object
+    presence_state:string
+    zip:integer
+    zip_code -> @sch_5d738f16d1d6
+  @sch_b1160026d6e8:object
+    display_name:string
+    email:string
+    first_name:string
+    last_name:string
+    phone:object
+      presence_state:string
+      value:string
+    shirt_size:string
+  @sch_25b16cd90c8b:object
+    approved_presence_state:string
+    cost:number
+    description:string
+    expense_id:string
+  @sch_bef3fefb99d5:array
+    [] -> @sch_25b16cd90c8b
+  @sch_c9dfb4c49c92:object
+    income_presence_state:string
+    member_income_total:number

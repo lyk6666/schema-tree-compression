@@ -1,0 +1,132 @@
+database toxicology
+profile aggressive
+collection molecular_components
+  _id:string
+  atom:object [missing=50.3%]
+    atom_id:string
+    element:string
+    neighbors -> @sch_07e10bde873e
+    presence_state:string
+  bond:object [missing=49.35%]
+    bond_id:string
+    bond_type:string
+    bond_type_presence_state:string
+    endpoints -> @sch_50f2d6aeba10
+  component_type:string
+  molecule_id:string
+  source_db:string
+collection molecule_graphs
+  _id:string
+  assay:object
+    label:object
+      interpretation:string
+      presence_state:string
+      value:string
+    supplemental_panel:object
+      presence_state:string
+      reason:string
+    tags:array
+      []:string
+    views:array
+      []:object
+        assay_id:string
+        bonds_by_type:object
+          #:array [missing=98.76%]
+            [] -> @sch_00dfd69d198e
+          -:array [missing=0.58%]
+            [] -> @sch_00dfd69d198e
+          =:array [missing=15.16%]
+            [] -> @sch_00dfd69d198e
+        label_presence_state:string
+        outcome_by_label:object
+          carcinogenic:object [missing=55.56%]
+            presence_state:string
+            raw_label:string
+          non_carcinogenic:object [missing=44.31%]
+            presence_state:string
+            raw_label:string
+  chemistry:object
+    adjacency_by_atom_id:object
+      <COMPOUND_ID#v1>:array [missing=98.09%]
+        []:object
+          bond_context:object
+            connection_count:integer
+            presence_state:string
+          bond_id:string
+          neighbor -> @sch_0984d427a2c3
+          neighbor_atom_id:string
+      <COMPOUND_ID#v2>:array [missing=96.19%]
+        []:unknown
+    component_presence:object
+      atoms:string
+      bonds:string
+      connected_pairs:string
+      label:string
+    composition:object
+      atom_total:integer
+      bond_total:integer
+      bond_type_total:integer
+      element_total:integer
+    elements_by_symbol:object
+      k:object [missing=99.64%]
+        atom_count:integer
+        atoms -> @sch_89bd7012d059
+        presence_state:string
+      na:object [missing=94.94%]
+        atom_count:integer
+        atoms -> @sch_89bd7012d059
+        presence_state:string
+      zn:object [missing=99.61%]
+        atom_count:integer
+        atoms -> @sch_89bd7012d059
+        presence_state:string
+      <CATEGORY#v1>:object [missing=74.1%]
+        atom_count:integer
+        atoms:array
+          []:object
+            atom_id:string
+            element:string
+            element_presence_state:string
+            neighbors -> @sch_07e10bde873e
+        presence_state:string
+  identity:object
+    label:string
+    label_presence_state:string
+    molecule_id:string
+    source_db:string
+  provenance:object
+    source_columns:array
+      []:string
+    source_tables:array
+      []:string
+definitions subtrees
+  @sch_0984d427a2c3:object
+    atom_id:string
+    element:string
+    element_presence_state:string
+  @sch_b5b06f3d1a32:object
+    atom -> @sch_0984d427a2c3
+    atom_id:string
+    bond_id:string
+  @sch_07e10bde873e:array
+    [] -> @sch_b5b06f3d1a32
+  @sch_a31babdc1867:object
+    atom -> @sch_0984d427a2c3
+    atom_id:string
+    paired_atom -> @sch_0984d427a2c3
+    paired_atom_id:string
+  @sch_50f2d6aeba10:array
+    [] -> @sch_a31babdc1867
+  @sch_00dfd69d198e:object
+    bond_id:string
+    bond_type:string
+    bond_type_presence_state:string
+    endpoints -> @sch_50f2d6aeba10
+  @sch_cdbfc9ba3798:object
+    atom_id:string
+    element:string
+    element_presence_state:string
+    neighbors:array
+      []:unknown
+  @sch_89bd7012d059:array
+    [] -> @sch_cdbfc9ba3798

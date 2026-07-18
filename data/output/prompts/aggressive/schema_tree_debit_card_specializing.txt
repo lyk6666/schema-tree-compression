@@ -1,0 +1,308 @@
+database debit_card_specializing
+profile aggressive
+collection fuel_customer_spend_profiles
+  _id:string
+  _provenance:object
+    source_keys:object
+      CustomerID:integer
+    source_tables:array
+      []:string
+  identity:object
+    currency:object
+      state:string
+      value:string
+    customer_id:integer
+    customer_tags:array
+      []:string
+    segment:object
+      state:string
+      value:string
+    source_db:string
+  market_context:object
+    merchant_countries_by_country:object
+      CZE:object [missing=98.37%]
+        gross_total:number
+        schema_state:string
+        station_ids:array
+          []:integer
+  schema_state:object
+    customer_segment:string
+    external_loyalty_tier:string
+    monthly_consumption:string
+    transaction_events:string
+  spend:object
+    consumption_by_month:object
+      <YYYY-MM#v1>:object [missing=37.47%]
+        consumption_total:number
+        month_number:string
+        periods:array
+          []:object
+            consumption:number
+            consumption_state:string
+            source_period:string
+            trend_context:object
+              has_pos_sample:string
+              period_key:string
+        schema_state:string
+        transaction_amount_total:number
+        transaction_count:integer
+        transaction_gross_total:number
+        year:string
+    consumption_by_year:object
+      2012:object [missing=10.6%]
+        consumption_total:number
+        months -> @sch_63fc03ce46a6
+        period_count:integer
+        schema_state:string
+      2013:object [missing=12.4%]
+        consumption_total:number
+        months -> @sch_63fc03ce46a6
+        period_count:integer
+        schema_state:string
+    customer_id:integer
+    total_consumption:number
+  transactions:object
+    basket_by_date:object
+      2012-08-24:object [missing=99.02%]
+        amount_total:number
+        payment_total:number
+        payments -> @sch_a9365102318e
+        schema_state:string
+      2012-08-25:object [missing=98.94%]
+        amount_total:number
+        payment_total:number
+        payments -> @sch_a9365102318e
+        schema_state:string
+    events:array
+      []:object
+        basket:object
+          amount:integer
+          amount_state:string
+          category:string
+          product -> @sch_2772a098cd65
+          product_id:integer
+        card:object
+          card_id:integer
+          state:string
+        merchant_context:object
+          country_bucket:string
+          segment_bucket:string
+          station -> @sch_a3150f5f905d
+          station_id:integer
+        occurred_at:object
+          date:string
+          date_state:string
+          month:string
+          time:string
+          time_state:string
+        payment -> @sch_bc54d98fbcf4
+        product_mix_by_category:object
+          <CATEGORY#v1>:object [missing=71.17%]
+            items:array
+              []:object
+                description:string
+                payment:object
+                  amount:integer
+                  gross_value:number
+                  unit_price:number
+                product_id:integer
+            schema_state:string
+        transaction_id:integer
+    schema_state:string
+    station_buckets_by_station_id:object
+      <INTEGER#v1>:object [missing=99.55%]
+        events:array
+          []:object
+            date:string
+            payment -> @sch_bc54d98fbcf4
+            product_category:string
+            transaction_id:integer
+        gross_total:number
+        schema_state:string
+        visit_count:integer
+collection fuel_product_payment_timeline
+  _id:string
+  _provenance:object
+    source_keys:object
+      ProductID:integer
+    source_tables:array
+      []:string
+  identity:object
+    category:string
+    description:string
+    description_state:string
+    product_id:integer
+    source_db:string
+  market_reach:object
+    countries_by_country:object
+      CZE:object [missing=96.01%]
+        gross_total:number
+        schema_state:string
+        station_count:integer
+      SVK:object [missing=98.94%]
+        gross_total:number
+        schema_state:string
+        station_count:integer
+    station_segments_by_segment:object
+      Discount:object [missing=97.47%]
+        schema_state:string
+        station_buckets_by_station_id:object
+          <INTEGER#v1>:array [missing=82.67%]
+            [] -> @sch_1477377f03c5
+        transaction_count:integer
+      Noname:object [missing=97.68%]
+        schema_state:string
+        station_buckets_by_station_id:object
+          <INTEGER#v1>:array [missing=83.81%]
+            [] -> @sch_1477377f03c5
+        transaction_count:integer
+      Other:object [missing=99.12%]
+        schema_state:string
+        station_buckets_by_station_id:object
+          <INTEGER#v1>:array [missing=47.56%]
+            [] -> @sch_1477377f03c5
+        transaction_count:integer
+      Premium:object [missing=95.6%]
+        schema_state:string
+        station_buckets_by_station_id:object
+          1944:array [missing=87.5%]
+            [] -> @sch_1477377f03c5
+          2074:array [missing=94.12%]
+            [] -> @sch_1477377f03c5
+          2099:array [missing=90.0%]
+            [] -> @sch_1477377f03c5
+          <INTEGER#v1>:array [missing=88.68%]
+            [] -> @sch_1477377f03c5
+        transaction_count:integer
+      Value_for_money:object [missing=97.46%]
+        schema_state:string
+        station_buckets_by_station_id:object
+          <INTEGER#v1>:array [missing=84.3%]
+            [] -> @sch_1477377f03c5
+        transaction_count:integer
+  payment_timeline:object
+    by_station_id:object
+      1944:array [missing=99.6%]
+        [] -> @sch_1477377f03c5
+      2074:array [missing=99.76%]
+        [] -> @sch_1477377f03c5
+      2099:array [missing=99.64%]
+        [] -> @sch_1477377f03c5
+      <INTEGER#v1>:array [missing=99.55%]
+        [] -> @sch_1477377f03c5
+    events:array
+      []:object
+        card_id:integer
+        customer_id:integer
+        date:string
+        payment -> @sch_bc54d98fbcf4
+        station -> @sch_a3150f5f905d
+        time:string
+        transaction_id:integer
+  schema_state:object
+    description:string
+    external_product_taxonomy:string
+    transactions:string
+collection fuel_station_market_catalog
+  _id:string
+  _provenance:object
+    source_keys:object
+      GasStationID:integer
+    source_tables:array
+      []:string
+  customers_by_segment:object
+    unknown_customer_segment:array
+      []:object
+        customer_id:integer
+        date:string
+        payment -> @sch_4efced146f33
+        transaction_id:integer
+  identity:object
+    chain_id:integer
+    chain_state:string
+    source_db:string
+    station_id:integer
+  merchant_dimension:object
+    chain_segment_key:string
+    country:string
+    country_state:string
+    regional_key:string
+    segment:string
+    segment_state:string
+  product_mix_by_category:object
+    <CATEGORY#v1>:object [missing=98.8%]
+      gross_total:number
+      items:array
+        []:object
+          payment -> @sch_4efced146f33
+          product -> @sch_2772a098cd65
+          transaction_id:integer
+      schema_state:string
+      transaction_count:integer
+  schema_state:object
+    chain_id:string
+    external_merchant_rating:string
+    transactions:string
+  transactions_by_date:object
+    2012-08-24:object [missing=97.1%]
+      payments -> @sch_bdffd93b5ad4
+      schema_state:string
+      transaction_count:integer
+    2012-08-25:object [missing=95.9%]
+      payments -> @sch_bdffd93b5ad4
+      schema_state:string
+      transaction_count:integer
+    2012-08-26:object [missing=99.07%]
+      payments -> @sch_bdffd93b5ad4
+      schema_state:string
+      transaction_count:integer
+definitions subtrees
+  @sch_63fc03ce46a6:array
+    []:object
+      consumption:number
+      month:string
+      state:string
+  @sch_bc54d98fbcf4:object
+    amount:integer
+    amount_state:string
+    gross_value:number
+    price_state:string
+    unit_price:number
+  @sch_2772a098cd65:object
+    category:string
+    description:string
+    product_id:integer
+    state:string
+  @sch_a3150f5f905d:object
+    chain_id:integer
+    country:string
+    segment:string
+    state:string
+    station_id:integer
+  @sch_d49eff825008:object
+    payment -> @sch_bc54d98fbcf4
+    product -> @sch_2772a098cd65
+    station -> @sch_a3150f5f905d
+    time:string
+    transaction_id:integer
+  @sch_a9365102318e:array
+    [] -> @sch_d49eff825008
+  @sch_1477377f03c5:object
+    customer_id:integer
+    date:string
+    payment -> @sch_bc54d98fbcf4
+    station -> @sch_a3150f5f905d
+    transaction_id:integer
+  @sch_4efced146f33:object
+    amount:integer
+    gross_value:number
+    state:string
+    unit_price:number
+  @sch_c8a635afeeb3:object
+    card_id:integer
+    customer_id:integer
+    payment -> @sch_4efced146f33
+    product -> @sch_2772a098cd65
+    transaction_id:integer
+  @sch_bdffd93b5ad4:array
+    [] -> @sch_c8a635afeeb3

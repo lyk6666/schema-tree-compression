@@ -1,0 +1,276 @@
+database formula_1
+profile aggressive
+collection f1_actor_profiles
+  _id:string
+  career_by_year:object [missing=25.1%]
+    <YYYY#v1>:object [missing=94.42%]
+      finishes_by_position_order:object
+        <INTEGER#v1>:object [missing=71.5%]
+          points:number
+          race_id:integer
+      points:number
+      race_count:integer
+  circuit:object [missing=93.53%]
+    circuit_id:integer
+    country:string
+    location -> @sch_42e062084873
+    name:string
+    ref:string
+    url:string
+  constructor:object [missing=80.9%]
+    constructor_id:integer
+    name:string
+    nationality:string
+    ref:string
+  driver:object [missing=25.1%]
+    code:string [missing=90.52%]
+    dob:object
+      state:string
+      value:string [missing=0.13%]
+    driver_id:integer
+    name -> @sch_3458b18923f3
+    nationality:string
+    number:integer [missing=95.99%]
+    ref:string
+  entity_type:string
+  races_by_year:object [missing=93.53%]
+    <YYYY#v1>:array [missing=78.85%]
+      []:object
+        date:string
+        name:string
+        race_id:integer
+        round:integer
+  schema_state:object
+    career_results:string [missing=25.1%]
+    circuit_altitude:string [missing=93.53%]
+    race_history:string [missing=93.53%]
+    season_results:string [missing=80.9%]
+  seasons_by_year:object [missing=80.9%]
+    <YYYY#v1>:object [missing=92.09%]
+      points:number
+      race_count:integer
+collection race_weekends_v2
+  _id:string
+  _provenance:object
+    source_keys:object
+      circuitId:integer
+      raceId:integer
+    source_tables:array
+      []:string
+  calendar:object
+    date:string
+    race_name:string
+    round:integer
+    season_year:integer
+    time:object
+      state:string
+      value:string [missing=75.68%]
+    url:string
+  circuit:object
+    circuit_id:integer
+    country:string
+    location -> @sch_42e062084873
+    name:string
+    ref:string
+    url:string
+  race_id:integer
+  schema_state:object
+    driver_standings:string
+    external_weather_feed:string
+    lap_times:string
+    pit_stops:string
+    qualifying:string
+    race_results:string
+    race_time:string
+  sessions:object
+    qualifying:object
+      elimination_windows:object
+        q1_slowest_five:object
+          entries:array
+            []:object
+              driver:object
+                code:string [missing=22.57%]
+                dob -> @sch_94d424826fee
+                driver_id:integer
+                name -> @sch_3458b18923f3
+                nationality:string
+                number:integer [missing=67.46%]
+                ref:string
+              position:integer
+              q1:string [missing=5.64%]
+          schema_state:string
+      entries:array
+        []:object
+          car_number:integer
+          constructor -> @sch_c62d750a8fe8
+          driver:object
+            code:string [missing=10.28%]
+            dob -> @sch_94d424826fee
+            driver_id:integer
+            name -> @sch_3458b18923f3
+            nationality:string
+            number:integer [missing=42.38%]
+            ref:string
+          position:integer
+          qualify_id:integer
+          times_by_phase:object
+            q1:object
+              state:string
+              value:string [missing=0.31%]
+            q2:object
+              state:string
+              value:string [missing=32.92%]
+            q3:object
+              state:string
+              value:string [missing=34.8%]
+      schema_state:string
+    race:object
+      constructor_points_by_team:object
+        <CATEGORY#v1>:object [missing=93.23%]
+          constructor -> @sch_c62d750a8fe8
+          points:number
+          status:object
+            state:string
+            value:null|string [missing=99.99%]
+      entries:array
+        []:object
+          constructor -> @sch_c62d750a8fe8
+          driver:object
+            code:string [missing=64.18%]
+            dob -> @sch_94d424826fee
+            driver_id:integer
+            name -> @sch_3458b18923f3
+            nationality:string
+            number:integer [missing=80.19%]
+            ref:string
+          finish:object
+            classified_state:string
+            laps_completed:integer
+            points:number
+            position:integer [missing=0.02%]
+            position_order:integer
+            position_text:string
+            status:string
+          grid:integer
+          pace_profile:object
+            laps_by_number:object
+              <INTEGER#v1>:object [missing=69.33%]
+                milliseconds:integer
+                position:integer
+                state:string
+                time:string
+            schema_state:object
+              lap_times:string
+              pit_stops:string
+              sector_splits:string
+          pit_stops:array
+            []:object
+              duration:object
+                milliseconds:integer
+                raw:string
+                state:string
+              lap:integer
+              stop:integer
+              time -> @sch_94d424826fee
+          result_id:integer
+          timing:object
+            fastest_lap:object
+              lap:integer [missing=74.49%]
+              rank:integer [missing=74.37%]
+              speed:string [missing=74.49%]
+              time:string [missing=74.49%]
+            milliseconds:integer [missing=17.07%]
+            total_time:object
+              state:string
+              value:string [missing=17.05%]
+      laps_by_number:object
+        <INTEGER#v1>:object [missing=69.5%]
+          running_order:array
+            []:object
+              constructor -> @sch_c62d750a8fe8
+              driver:object
+                code:string [missing=11.81%]
+                dob -> @sch_94d424826fee
+                driver_id:integer
+                name -> @sch_3458b18923f3
+                nationality:string
+                number:integer [missing=51.73%]
+                ref:string
+              position:integer
+              timing:object
+                lap_time:string
+                milliseconds:integer
+                time_state:string
+          schema_state:string
+      results_by_status:object
+        <CATEGORY#v1>:object [missing=91.65%]
+          count:integer
+          entries:array
+            []:object
+              constructor -> @sch_c62d750a8fe8
+              driver:object
+                code:null|string [missing=71.89%]
+                dob -> @sch_94d424826fee
+                driver_id:integer
+                name -> @sch_3458b18923f3
+                nationality:string
+                number:integer|null [missing=87.75%]
+                ref:string
+              finish:object
+                classified_state:string
+                laps_completed:integer
+                points:number
+                position:integer|null [missing=71.27%]
+                position_order:integer
+                position_text:string
+                status:string
+              result_id:integer
+          laps_total:integer
+          points_total:number
+          schema_state:string
+      schema_state:string
+  standings_after:object
+    constructors_by_position:object
+      <INTEGER#v1>:object [missing=44.43%]
+        constructor -> @sch_c62d750a8fe8
+        points:number
+        position_text:string
+        wins:integer
+    drivers_by_position:object
+      <INTEGER#v1>:object [missing=69.66%]
+        driver:object
+          code:null|string [missing=92.76%]
+          dob:object
+            state:string
+            value:string [missing=0.06%]
+          driver_id:integer
+          name -> @sch_3458b18923f3
+          nationality:string
+          number:integer|null [missing=96.76%]
+          ref:string
+        points:number
+        position_text:string
+        wins:integer
+definitions subtrees
+  @sch_42e062084873:object
+    altitude:object
+      state:string
+      value:null [missing=100.0%]
+    city:string
+    coordinates:object
+      lat:number
+      lng:number
+      state:string
+    country:string
+  @sch_3458b18923f3:object
+    display:string
+    forename:string
+    surname:string
+  @sch_94d424826fee:object
+    state:string
+    value:string
+  @sch_c62d750a8fe8:object
+    constructor_id:integer
+    name:string
+    nationality:string
+    ref:string

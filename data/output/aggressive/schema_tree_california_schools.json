@@ -1,0 +1,2051 @@
+{
+  "format": "schema-compression-profiles/aggressive",
+  "format_version": 1,
+  "profile": "aggressive",
+  "database_name": "california_schools",
+  "source_exact_sha256": "e6758b31c2dedca970297f48fe76f6f495175b7ef9668e254aefaaeb44eff493",
+  "source_covering_sha256": "cea4511052af785b8fc53a4c6ac6c4fd2969cde3917c404e494ecff4d1514f11",
+  "token_budget": 12000,
+  "root": {
+    "collections": {
+      "county_equity_assessment_panels": {
+        "field_count": 6,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": false,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "type": "string"
+          },
+          "county": {
+            "type": "string"
+          },
+          "districts_by_district_key": {
+            "dynamic_key": true,
+            "dynamic_key_format_version": 1,
+            "dynamic_keys": [
+              {
+                "example_keys": [
+                  "Alameda::Alameda County Office of Education"
+                ],
+                "key_pattern": "DELIMITED_KEY",
+                "key_regex": "^.+::.+$",
+                "observed_key_count": 1014,
+                "value_schema": {
+                  "missingOrNullPercentage": 90.55,
+                  "properties": {
+                    "active_school_count": {
+                      "type": "integer"
+                    },
+                    "assessment_summary": {
+                      "properties": {
+                        "ge_1500": {
+                          "type": "integer"
+                        },
+                        "ge_1500_rate": {
+                          "missingOrNullPercentage": 52.37,
+                          "type": [
+                            "null",
+                            "number"
+                          ]
+                        },
+                        "presence_state": {
+                          "type": "string"
+                        },
+                        "record_count": {
+                          "type": "integer"
+                        },
+                        "tested": {
+                          "type": "integer"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "district": {
+                      "type": "string"
+                    },
+                    "equity_by_academic_year": {
+                      "properties": {
+                        "2014-2015": {
+                          "properties": {
+                            "enrollment_k12": {
+                              "type": "number"
+                            },
+                            "free_meal_count_k12": {
+                              "type": "number"
+                            },
+                            "frpm_count_k12": {
+                              "type": "number"
+                            },
+                            "frpm_pct_k12": {
+                              "type": "number"
+                            },
+                            "presence_state": {
+                              "type": "string"
+                            },
+                            "school_count": {
+                              "type": "integer"
+                            }
+                          },
+                          "schemaPresencePercentage": 99.8,
+                          "type": "object"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "school_count": {
+                      "type": "integer"
+                    }
+                  },
+                  "type": "object"
+                },
+                "variant_id": "v1"
+              },
+              {
+                "example_keys": [
+                  "Alameda::Amador Valley Joint Union High"
+                ],
+                "key_pattern": "DELIMITED_KEY",
+                "key_regex": "^.+::.+$",
+                "observed_key_count": 414,
+                "value_schema": {
+                  "missingOrNullPercentage": 89.73,
+                  "properties": {
+                    "active_school_count": {
+                      "type": "integer"
+                    },
+                    "assessment_summary": {
+                      "properties": {
+                        "ge_1500": {
+                          "type": "integer"
+                        },
+                        "ge_1500_rate": {
+                          "missingOrNullPercentage": 100.0,
+                          "type": "null"
+                        },
+                        "presence_state": {
+                          "type": "string"
+                        },
+                        "record_count": {
+                          "type": "integer"
+                        },
+                        "tested": {
+                          "type": "integer"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "district": {
+                      "type": "string"
+                    },
+                    "equity_by_academic_year": {
+                      "type": "object"
+                    },
+                    "school_count": {
+                      "type": "integer"
+                    }
+                  },
+                  "type": "object"
+                },
+                "variant_id": "v2"
+              }
+            ],
+            "type": "object"
+          },
+          "sat_frpm_readiness_by_record_type": {
+            "properties": {
+              "D": {
+                "$schemaRef": "sch_8be75429b04c"
+              },
+              "S": {
+                "$schemaRef": "sch_8be75429b04c"
+              }
+            },
+            "type": "object"
+          },
+          "schema_state": {
+            "properties": {
+              "county_locale_panel": {
+                "type": "string"
+              },
+              "districts": {
+                "type": "string"
+              },
+              "sat": {
+                "type": "string"
+              },
+              "student_level_demographics": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          }
+        },
+        "total_documents": 58
+      },
+      "district_rollups": {
+        "field_count": 8,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": true,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "type": "string"
+          },
+          "assessment_by_record_type": {
+            "properties": {
+              "D": {
+                "items": {
+                  "properties": {
+                    "cds": {
+                      "type": "string"
+                    },
+                    "county_name": {
+                      "type": "string"
+                    },
+                    "district_name": {
+                      "type": "string"
+                    },
+                    "enroll12": {
+                      "type": "integer"
+                    },
+                    "readiness": {
+                      "properties": {
+                        "ge_1500_rate": {
+                          "missingOrNullPercentage": 6.98,
+                          "type": "number"
+                        },
+                        "num_ge_1500": {
+                          "missingOrNullPercentage": 19.55,
+                          "type": "integer"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "record_type": {
+                      "type": "string"
+                    },
+                    "school_name": {
+                      "properties": {
+                        "presence_state": {
+                          "type": "string"
+                        },
+                        "value": {
+                          "$schemaRef": "sch_8738ab7a5560"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "scores": {
+                      "properties": {
+                        "math": {
+                          "missingOrNullPercentage": 19.55,
+                          "type": "integer"
+                        },
+                        "reading": {
+                          "missingOrNullPercentage": 19.55,
+                          "type": "integer"
+                        },
+                        "score_presence_state": {
+                          "type": "string"
+                        },
+                        "writing": {
+                          "missingOrNullPercentage": 19.55,
+                          "type": "integer"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "tested": {
+                      "type": "integer"
+                    }
+                  },
+                  "type": "object"
+                },
+                "missingOrNullPercentage": 64.2,
+                "type": "array"
+              },
+              "S": {
+                "items": {
+                  "properties": {
+                    "cds": {
+                      "type": "string"
+                    },
+                    "county_name": {
+                      "type": "string"
+                    },
+                    "district_name": {
+                      "type": "string"
+                    },
+                    "enroll12": {
+                      "type": "integer"
+                    },
+                    "readiness": {
+                      "properties": {
+                        "ge_1500_rate": {
+                          "missingOrNullPercentage": 11.78,
+                          "type": "number"
+                        },
+                        "num_ge_1500": {
+                          "missingOrNullPercentage": 31.92,
+                          "type": "integer"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "record_type": {
+                      "type": "string"
+                    },
+                    "school_name": {
+                      "$schemaRef": "sch_5aab1e7c0224"
+                    },
+                    "scores": {
+                      "properties": {
+                        "math": {
+                          "missingOrNullPercentage": 31.92,
+                          "type": "integer"
+                        },
+                        "reading": {
+                          "missingOrNullPercentage": 31.92,
+                          "type": "integer"
+                        },
+                        "score_presence_state": {
+                          "type": "string"
+                        },
+                        "writing": {
+                          "missingOrNullPercentage": 31.92,
+                          "type": "integer"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "tested": {
+                      "type": "integer"
+                    }
+                  },
+                  "type": "object"
+                },
+                "missingOrNullPercentage": 65.5,
+                "type": "array"
+              }
+            },
+            "type": "object"
+          },
+          "district_identity": {
+            "properties": {
+              "county": {
+                "type": "string"
+              },
+              "district": {
+                "type": "string"
+              },
+              "district_key": {
+                "type": "string"
+              },
+              "source_state": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "equity_by_academic_year": {
+            "properties": {
+              "2014-2015": {
+                "missingOrNullPercentage": 29.2,
+                "properties": {
+                  "enrollment_k12": {
+                    "type": "number"
+                  },
+                  "free_meal_count_k12": {
+                    "type": "number"
+                  },
+                  "frpm_count_k12": {
+                    "type": "number"
+                  },
+                  "frpm_pct_k12": {
+                    "type": "number"
+                  },
+                  "presence_state": {
+                    "type": "string"
+                  },
+                  "school_count": {
+                    "type": "integer"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          },
+          "panel_views": {
+            "items": {
+              "properties": {
+                "panel": {
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "type": "array"
+          },
+          "program_mix": {
+            "properties": {
+              "charter_count": {
+                "type": "integer"
+              },
+              "closed_count": {
+                "type": "integer"
+              },
+              "magnet_count": {
+                "type": "integer"
+              },
+              "presence_state": {
+                "type": "string"
+              },
+              "virtual_count": {
+                "type": "integer"
+              }
+            },
+            "type": "object"
+          },
+          "schema_state": {
+            "properties": {
+              "frpm": {
+                "type": "string"
+              },
+              "sat": {
+                "type": "string"
+              },
+              "schools": {
+                "type": "string"
+              },
+              "student_level_demographics": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          }
+        },
+        "total_documents": 1428
+      },
+      "school_profiles": {
+        "field_count": 7,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": true,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "type": "string"
+          },
+          "_provenance": {
+            "properties": {
+              "source_keys": {
+                "properties": {
+                  "CDSCode": {
+                    "type": "string"
+                  },
+                  "county": {
+                    "type": "string"
+                  },
+                  "district": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "source_tables": {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              }
+            },
+            "type": "object"
+          },
+          "assessment_panels": {
+            "properties": {
+              "readiness_summary": {
+                "properties": {
+                  "ge_1500": {
+                    "type": "integer"
+                  },
+                  "ge_1500_rate": {
+                    "missingOrNullPercentage": 90.0,
+                    "type": "number"
+                  },
+                  "presence_state": {
+                    "type": "string"
+                  },
+                  "record_count": {
+                    "type": "integer"
+                  },
+                  "tested": {
+                    "type": "integer"
+                  }
+                },
+                "type": "object"
+              },
+              "sat_by_record_type": {
+                "properties": {
+                  "D": {
+                    "items": {
+                      "properties": {
+                        "cds": {
+                          "type": "string"
+                        },
+                        "county_name": {
+                          "type": "string"
+                        },
+                        "district_name": {
+                          "type": "string"
+                        },
+                        "enroll12": {
+                          "type": "integer"
+                        },
+                        "readiness": {
+                          "properties": {
+                            "ge_1500_rate": {
+                              "missingOrNullPercentage": 10.71,
+                              "type": "number"
+                            },
+                            "num_ge_1500": {
+                              "missingOrNullPercentage": 17.86,
+                              "type": "integer"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "record_type": {
+                          "type": "string"
+                        },
+                        "school_name": {
+                          "properties": {
+                            "presence_state": {
+                              "type": "string"
+                            },
+                            "value": {
+                              "$schemaRef": "sch_8738ab7a5560"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "scores": {
+                          "properties": {
+                            "math": {
+                              "missingOrNullPercentage": 17.86,
+                              "type": "integer"
+                            },
+                            "reading": {
+                              "missingOrNullPercentage": 17.86,
+                              "type": "integer"
+                            },
+                            "score_presence_state": {
+                              "type": "string"
+                            },
+                            "writing": {
+                              "missingOrNullPercentage": 17.86,
+                              "type": "integer"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "tested": {
+                          "type": "integer"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "missingOrNullPercentage": 97.1,
+                    "type": "array"
+                  },
+                  "S": {
+                    "items": {
+                      "properties": {
+                        "cds": {
+                          "type": "string"
+                        },
+                        "county_name": {
+                          "type": "string"
+                        },
+                        "district_name": {
+                          "type": "string"
+                        },
+                        "enroll12": {
+                          "type": "integer"
+                        },
+                        "readiness": {
+                          "properties": {
+                            "ge_1500_rate": {
+                              "missingOrNullPercentage": 15.73,
+                              "type": "number"
+                            },
+                            "num_ge_1500": {
+                              "missingOrNullPercentage": 35.96,
+                              "type": "integer"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "record_type": {
+                          "type": "string"
+                        },
+                        "school_name": {
+                          "$schemaRef": "sch_5aab1e7c0224"
+                        },
+                        "scores": {
+                          "properties": {
+                            "math": {
+                              "missingOrNullPercentage": 35.96,
+                              "type": "integer"
+                            },
+                            "reading": {
+                              "missingOrNullPercentage": 35.96,
+                              "type": "integer"
+                            },
+                            "score_presence_state": {
+                              "type": "string"
+                            },
+                            "writing": {
+                              "missingOrNullPercentage": 35.96,
+                              "type": "integer"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "tested": {
+                          "type": "integer"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "missingOrNullPercentage": 91.09,
+                    "type": "array"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          },
+          "equity_panels": {
+            "properties": {
+              "frpm_by_academic_year": {
+                "properties": {
+                  "2014-2015": {
+                    "missingOrNullPercentage": 44.64,
+                    "properties": {
+                      "county": {
+                        "type": "string"
+                      },
+                      "district": {
+                        "type": "string"
+                      },
+                      "grade_spans": {
+                        "items": {
+                          "properties": {
+                            "enrollment": {
+                              "missingOrNullPercentage": 0.18,
+                              "type": "number"
+                            },
+                            "grade_span": {
+                              "type": "string"
+                            },
+                            "high_grade": {
+                              "type": "string"
+                            },
+                            "low_grade": {
+                              "type": "string"
+                            },
+                            "meal_programs": {
+                              "properties": {
+                                "free_meal_count": {
+                                  "missingOrNullPercentage": 1.18,
+                                  "type": "number"
+                                },
+                                "free_pct": {
+                                  "missingOrNullPercentage": 1.18,
+                                  "type": "number"
+                                },
+                                "frpm_count": {
+                                  "missingOrNullPercentage": 0.9,
+                                  "type": "number"
+                                },
+                                "frpm_pct": {
+                                  "missingOrNullPercentage": 0.9,
+                                  "type": "number"
+                                },
+                                "frpm_presence_state": {
+                                  "type": "string"
+                                }
+                              },
+                              "type": "object"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "type": "array"
+                      },
+                      "presence_state": {
+                        "type": "string"
+                      },
+                      "school_snapshots": {
+                        "items": {
+                          "properties": {
+                            "calpads_certified": {
+                              "type": "boolean"
+                            },
+                            "district_type": {
+                              "type": "string"
+                            },
+                            "nslp_provision_status": {
+                              "properties": {
+                                "presence_state": {
+                                  "type": "string"
+                                },
+                                "value": {
+                                  "missingOrNullPercentage": 82.82,
+                                  "type": "string"
+                                }
+                              },
+                              "type": "object"
+                            },
+                            "school_name": {
+                              "type": "string"
+                            },
+                            "school_type": {
+                              "missingOrNullPercentage": 0.18,
+                              "type": "string"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "type": "array"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              },
+              "grade_span_history": {
+                "dynamic_key": true,
+                "dynamic_key_format_version": 1,
+                "dynamic_keys": [
+                  {
+                    "example_keys": [
+                      "1-3"
+                    ],
+                    "key_pattern": "GRADE_SPAN",
+                    "key_regex": "^(?:K|P|Adult|Ungraded|unknown_grade_span|\\d{1,2})(?:-(?:K|\\d{1,2}))?$",
+                    "observed_key_count": 29,
+                    "value_schema": {
+                      "items": {},
+                      "missingOrNullPercentage": 98.86,
+                      "type": "array"
+                    },
+                    "variant_id": "v1"
+                  },
+                  {
+                    "example_keys": [
+                      "1-12"
+                    ],
+                    "key_pattern": "GRADE_SPAN",
+                    "key_regex": "^(?:K|P|Adult|Ungraded|unknown_grade_span|\\d{1,2})(?:-(?:K|\\d{1,2}))?$",
+                    "observed_key_count": 17,
+                    "value_schema": {
+                      "items": {
+                        "$schemaRef": "sch_fadee5881d77"
+                      },
+                      "missingOrNullPercentage": 98.1,
+                      "type": "array"
+                    },
+                    "variant_id": "v2"
+                  }
+                ],
+                "properties": {
+                  "K-1": {
+                    "items": {
+                      "$schemaRef": "sch_fadee5881d77"
+                    },
+                    "missingOrNullPercentage": 99.41,
+                    "type": "array"
+                  },
+                  "K-11": {
+                    "items": {},
+                    "missingOrNullPercentage": 99.72,
+                    "type": "array"
+                  },
+                  "K-12": {
+                    "items": {
+                      "properties": {
+                        "academic_year": {
+                          "type": "string"
+                        },
+                        "enrollment_k12": {
+                          "type": "number"
+                        },
+                        "frpm_pct_k12": {
+                          "missingOrNullPercentage": 3.85,
+                          "type": "number"
+                        },
+                        "presence_state": {
+                          "type": "string"
+                        },
+                        "school_name": {
+                          "type": "string"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "missingOrNullPercentage": 95.47,
+                    "type": "array"
+                  },
+                  "K-2": {
+                    "items": {
+                      "$schemaRef": "sch_fadee5881d77"
+                    },
+                    "missingOrNullPercentage": 99.3,
+                    "type": "array"
+                  },
+                  "K-3": {
+                    "items": {
+                      "$schemaRef": "sch_fadee5881d77"
+                    },
+                    "missingOrNullPercentage": 99.51,
+                    "type": "array"
+                  },
+                  "K-4": {
+                    "items": {
+                      "$schemaRef": "sch_fadee5881d77"
+                    },
+                    "missingOrNullPercentage": 99.47,
+                    "type": "array"
+                  },
+                  "K-5": {
+                    "items": {
+                      "properties": {
+                        "academic_year": {
+                          "type": "string"
+                        },
+                        "enrollment_k12": {
+                          "type": "number"
+                        },
+                        "frpm_pct_k12": {
+                          "missingOrNullPercentage": 1.33,
+                          "type": "number"
+                        },
+                        "presence_state": {
+                          "type": "string"
+                        },
+                        "school_name": {
+                          "type": "string"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "missingOrNullPercentage": 83.22,
+                    "type": "array"
+                  },
+                  "K-6": {
+                    "items": {
+                      "$schemaRef": "sch_fadee5881d77"
+                    },
+                    "missingOrNullPercentage": 88.08,
+                    "type": "array"
+                  },
+                  "K-8": {
+                    "items": {
+                      "$schemaRef": "sch_fadee5881d77"
+                    },
+                    "missingOrNullPercentage": 93.19,
+                    "type": "array"
+                  },
+                  "P-5": {
+                    "$schemaRef": "sch_d6d03bde6dc6"
+                  },
+                  "P-6": {
+                    "$schemaRef": "sch_d6d03bde6dc6"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          },
+          "panel_views": {
+            "items": {
+              "properties": {
+                "metrics_by_grade_span": {
+                  "dynamic_key": true,
+                  "dynamic_key_format_version": 1,
+                  "dynamic_keys": [
+                    {
+                      "example_keys": [
+                        "1-8"
+                      ],
+                      "key_pattern": "GRADE_SPAN",
+                      "key_regex": "^(?:K|P|Adult|Ungraded|unknown_grade_span|\\d{1,2})(?:-(?:K|\\d{1,2}))?$",
+                      "observed_key_count": 26,
+                      "value_schema": {
+                        "missingOrNullPercentage": 98.37,
+                        "properties": {
+                          "frpm": {
+                            "missingOrNullPercentage": 50.0,
+                            "properties": {
+                              "enrollment_k12": {
+                                "type": "number"
+                              },
+                              "free_meal_count_k12": {
+                                "type": "number"
+                              },
+                              "frpm_count_k12": {
+                                "type": "number"
+                              },
+                              "frpm_pct_k12": {
+                                "missingOrNullPercentage": 38.88,
+                                "type": "number"
+                              },
+                              "presence_state": {
+                                "type": "string"
+                              },
+                              "school_count": {
+                                "type": "integer"
+                              }
+                            },
+                            "type": "object"
+                          },
+                          "panel_presence_state": {
+                            "$schemaRef": "sch_e1df0697d5c6"
+                          },
+                          "profile_presence_state": {
+                            "missingOrNullPercentage": 36.6,
+                            "type": "string"
+                          },
+                          "program_tags": {
+                            "items": {
+                              "type": "string"
+                            },
+                            "missingOrNullPercentage": 36.6,
+                            "type": "array"
+                          },
+                          "sat": {
+                            "missingOrNullPercentage": 50.0,
+                            "properties": {
+                              "ge_1500": {
+                                "type": "integer"
+                              },
+                              "ge_1500_rate": {
+                                "missingOrNullPercentage": 89.93,
+                                "type": [
+                                  "null",
+                                  "number"
+                                ]
+                              },
+                              "presence_state": {
+                                "type": "string"
+                              },
+                              "record_count": {
+                                "type": "integer"
+                              },
+                              "tested": {
+                                "type": "integer"
+                              }
+                            },
+                            "type": "object"
+                          },
+                          "status": {
+                            "missingOrNullPercentage": 36.6,
+                            "type": "string"
+                          }
+                        },
+                        "type": "object"
+                      },
+                      "variant_id": "v1"
+                    },
+                    {
+                      "example_keys": [
+                        "1-3"
+                      ],
+                      "key_pattern": "GRADE_SPAN",
+                      "key_regex": "^(?:K|P|Adult|Ungraded|unknown_grade_span|\\d{1,2})(?:-(?:K|\\d{1,2}))?$",
+                      "observed_key_count": 20,
+                      "value_schema": {
+                        "missingOrNullPercentage": 98.85,
+                        "properties": {
+                          "frpm": {
+                            "missingOrNullPercentage": 50.0,
+                            "properties": {
+                              "enrollment_k12": {
+                                "type": "integer"
+                              },
+                              "free_meal_count_k12": {
+                                "type": "integer"
+                              },
+                              "frpm_count_k12": {
+                                "type": "integer"
+                              },
+                              "frpm_pct_k12": {
+                                "missingOrNullPercentage": 100.0,
+                                "type": "null"
+                              },
+                              "presence_state": {
+                                "type": "string"
+                              },
+                              "school_count": {
+                                "type": "integer"
+                              }
+                            },
+                            "type": "object"
+                          },
+                          "panel_presence_state": {
+                            "$schemaRef": "sch_e1df0697d5c6"
+                          },
+                          "profile_presence_state": {
+                            "missingOrNullPercentage": 17.09,
+                            "type": "string"
+                          },
+                          "program_tags": {
+                            "items": {
+                              "type": "string"
+                            },
+                            "missingOrNullPercentage": 17.09,
+                            "type": "array"
+                          },
+                          "sat": {
+                            "missingOrNullPercentage": 50.0,
+                            "properties": {
+                              "ge_1500": {
+                                "type": "integer"
+                              },
+                              "ge_1500_rate": {
+                                "missingOrNullPercentage": 100.0,
+                                "type": "null"
+                              },
+                              "presence_state": {
+                                "type": "string"
+                              },
+                              "record_count": {
+                                "type": "integer"
+                              },
+                              "tested": {
+                                "type": "integer"
+                              }
+                            },
+                            "type": "object"
+                          },
+                          "status": {
+                            "missingOrNullPercentage": 17.09,
+                            "type": "string"
+                          }
+                        },
+                        "type": "object"
+                      },
+                      "variant_id": "v2"
+                    }
+                  ],
+                  "properties": {
+                    "K-1": {
+                      "missingOrNullPercentage": 99.41,
+                      "properties": {
+                        "frpm": {
+                          "$schemaRef": "sch_edfa03eb6c2a"
+                        },
+                        "panel_presence_state": {
+                          "$schemaRef": "sch_e1df0697d5c6"
+                        },
+                        "profile_presence_state": {
+                          "missingOrNullPercentage": 42.86,
+                          "type": "string"
+                        },
+                        "program_tags": {
+                          "items": {
+                            "type": "string"
+                          },
+                          "missingOrNullPercentage": 42.86,
+                          "type": "array"
+                        },
+                        "sat": {
+                          "$schemaRef": "sch_670a7dac3814"
+                        },
+                        "status": {
+                          "missingOrNullPercentage": 42.86,
+                          "type": "string"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "K-11": {
+                      "missingOrNullPercentage": 99.72,
+                      "properties": {
+                        "frpm": {
+                          "missingOrNullPercentage": 50.0,
+                          "properties": {
+                            "enrollment_k12": {
+                              "type": "integer"
+                            },
+                            "free_meal_count_k12": {
+                              "type": "integer"
+                            },
+                            "frpm_count_k12": {
+                              "type": "integer"
+                            },
+                            "frpm_pct_k12": {
+                              "$schemaRef": "sch_8738ab7a5560"
+                            },
+                            "presence_state": {
+                              "type": "string"
+                            },
+                            "school_count": {
+                              "type": "integer"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "panel_presence_state": {
+                          "$schemaRef": "sch_e1df0697d5c6"
+                        },
+                        "profile_presence_state": {
+                          "missingOrNullPercentage": 33.33,
+                          "type": "string"
+                        },
+                        "program_tags": {
+                          "items": {
+                            "type": "string"
+                          },
+                          "missingOrNullPercentage": 33.33,
+                          "type": "array"
+                        },
+                        "sat": {
+                          "$schemaRef": "sch_670a7dac3814"
+                        },
+                        "status": {
+                          "missingOrNullPercentage": 33.33,
+                          "type": "string"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "K-12": {
+                      "missingOrNullPercentage": 96.98,
+                      "properties": {
+                        "frpm": {
+                          "missingOrNullPercentage": 50.0,
+                          "properties": {
+                            "enrollment_k12": {
+                              "type": "number"
+                            },
+                            "free_meal_count_k12": {
+                              "type": "number"
+                            },
+                            "frpm_count_k12": {
+                              "type": "number"
+                            },
+                            "frpm_pct_k12": {
+                              "missingOrNullPercentage": 63.33,
+                              "type": "number"
+                            },
+                            "presence_state": {
+                              "type": "string"
+                            },
+                            "school_count": {
+                              "type": "integer"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "panel_presence_state": {
+                          "$schemaRef": "sch_e1df0697d5c6"
+                        },
+                        "profile_presence_state": {
+                          "missingOrNullPercentage": 49.15,
+                          "type": "string"
+                        },
+                        "program_tags": {
+                          "items": {
+                            "type": "string"
+                          },
+                          "missingOrNullPercentage": 49.15,
+                          "type": "array"
+                        },
+                        "sat": {
+                          "missingOrNullPercentage": 50.0,
+                          "properties": {
+                            "ge_1500": {
+                              "type": "integer"
+                            },
+                            "ge_1500_rate": {
+                              "missingOrNullPercentage": 86.67,
+                              "type": "number"
+                            },
+                            "presence_state": {
+                              "type": "string"
+                            },
+                            "record_count": {
+                              "type": "integer"
+                            },
+                            "tested": {
+                              "type": "integer"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "status": {
+                          "missingOrNullPercentage": 49.15,
+                          "type": "string"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "K-2": {
+                      "missingOrNullPercentage": 99.3,
+                      "properties": {
+                        "frpm": {
+                          "missingOrNullPercentage": 50.0,
+                          "properties": {
+                            "enrollment_k12": {
+                              "type": "number"
+                            },
+                            "free_meal_count_k12": {
+                              "type": "number"
+                            },
+                            "frpm_count_k12": {
+                              "type": "number"
+                            },
+                            "frpm_pct_k12": {
+                              "missingOrNullPercentage": 25.0,
+                              "type": "number"
+                            },
+                            "presence_state": {
+                              "type": "string"
+                            },
+                            "school_count": {
+                              "type": "integer"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "panel_presence_state": {
+                          "$schemaRef": "sch_e1df0697d5c6"
+                        },
+                        "profile_presence_state": {
+                          "missingOrNullPercentage": 42.86,
+                          "type": "string"
+                        },
+                        "program_tags": {
+                          "items": {
+                            "type": "string"
+                          },
+                          "missingOrNullPercentage": 42.86,
+                          "type": "array"
+                        },
+                        "sat": {
+                          "$schemaRef": "sch_670a7dac3814"
+                        },
+                        "status": {
+                          "missingOrNullPercentage": 42.86,
+                          "type": "string"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "K-3": {
+                      "missingOrNullPercentage": 99.39,
+                      "properties": {
+                        "frpm": {
+                          "missingOrNullPercentage": 50.0,
+                          "properties": {
+                            "enrollment_k12": {
+                              "type": "number"
+                            },
+                            "free_meal_count_k12": {
+                              "type": "number"
+                            },
+                            "frpm_count_k12": {
+                              "type": "number"
+                            },
+                            "frpm_pct_k12": {
+                              "missingOrNullPercentage": 40.0,
+                              "type": "number"
+                            },
+                            "presence_state": {
+                              "type": "string"
+                            },
+                            "school_count": {
+                              "type": "integer"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "panel_presence_state": {
+                          "$schemaRef": "sch_e1df0697d5c6"
+                        },
+                        "profile_presence_state": {
+                          "missingOrNullPercentage": 44.44,
+                          "type": "string"
+                        },
+                        "program_tags": {
+                          "items": {
+                            "type": "string"
+                          },
+                          "missingOrNullPercentage": 44.44,
+                          "type": "array"
+                        },
+                        "sat": {
+                          "$schemaRef": "sch_670a7dac3814"
+                        },
+                        "status": {
+                          "missingOrNullPercentage": 44.44,
+                          "type": "string"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "K-4": {
+                      "missingOrNullPercentage": 99.58,
+                      "properties": {
+                        "frpm": {
+                          "$schemaRef": "sch_edfa03eb6c2a"
+                        },
+                        "panel_presence_state": {
+                          "$schemaRef": "sch_e1df0697d5c6"
+                        },
+                        "profile_presence_state": {
+                          "missingOrNullPercentage": 42.86,
+                          "type": "string"
+                        },
+                        "program_tags": {
+                          "items": {
+                            "type": "string"
+                          },
+                          "missingOrNullPercentage": 42.86,
+                          "type": "array"
+                        },
+                        "sat": {
+                          "$schemaRef": "sch_670a7dac3814"
+                        },
+                        "status": {
+                          "missingOrNullPercentage": 42.86,
+                          "type": "string"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "K-5": {
+                      "missingOrNullPercentage": 82.91,
+                      "properties": {
+                        "frpm": {
+                          "missingOrNullPercentage": 50.0,
+                          "properties": {
+                            "enrollment_k12": {
+                              "type": "number"
+                            },
+                            "free_meal_count_k12": {
+                              "type": "number"
+                            },
+                            "frpm_count_k12": {
+                              "type": "number"
+                            },
+                            "frpm_pct_k12": {
+                              "missingOrNullPercentage": 9.47,
+                              "type": "number"
+                            },
+                            "presence_state": {
+                              "type": "string"
+                            },
+                            "school_count": {
+                              "type": "integer"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "panel_presence_state": {
+                          "$schemaRef": "sch_e1df0697d5c6"
+                        },
+                        "profile_presence_state": {
+                          "missingOrNullPercentage": 49.85,
+                          "type": "string"
+                        },
+                        "program_tags": {
+                          "items": {
+                            "type": "string"
+                          },
+                          "missingOrNullPercentage": 49.85,
+                          "type": "array"
+                        },
+                        "sat": {
+                          "$schemaRef": "sch_670a7dac3814"
+                        },
+                        "status": {
+                          "missingOrNullPercentage": 49.85,
+                          "type": "string"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "K-6": {
+                      "missingOrNullPercentage": 87.27,
+                      "properties": {
+                        "frpm": {
+                          "missingOrNullPercentage": 50.0,
+                          "properties": {
+                            "enrollment_k12": {
+                              "type": "number"
+                            },
+                            "free_meal_count_k12": {
+                              "type": "number"
+                            },
+                            "frpm_count_k12": {
+                              "type": "number"
+                            },
+                            "frpm_pct_k12": {
+                              "missingOrNullPercentage": 15.08,
+                              "type": "number"
+                            },
+                            "presence_state": {
+                              "type": "string"
+                            },
+                            "school_count": {
+                              "type": "integer"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "panel_presence_state": {
+                          "$schemaRef": "sch_e1df0697d5c6"
+                        },
+                        "profile_presence_state": {
+                          "missingOrNullPercentage": 49.8,
+                          "type": "string"
+                        },
+                        "program_tags": {
+                          "items": {
+                            "type": "string"
+                          },
+                          "missingOrNullPercentage": 49.8,
+                          "type": "array"
+                        },
+                        "sat": {
+                          "$schemaRef": "sch_670a7dac3814"
+                        },
+                        "status": {
+                          "missingOrNullPercentage": 49.8,
+                          "type": "string"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "K-7": {
+                      "missingOrNullPercentage": 99.79,
+                      "properties": {
+                        "frpm": {
+                          "missingOrNullPercentage": 50.0,
+                          "properties": {
+                            "enrollment_k12": {
+                              "type": "number"
+                            },
+                            "free_meal_count_k12": {
+                              "type": "number"
+                            },
+                            "frpm_count_k12": {
+                              "type": "number"
+                            },
+                            "frpm_pct_k12": {
+                              "type": "number"
+                            },
+                            "presence_state": {
+                              "type": "string"
+                            },
+                            "school_count": {
+                              "type": "integer"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "panel_presence_state": {
+                          "$schemaRef": "sch_e1df0697d5c6"
+                        },
+                        "profile_presence_state": {
+                          "missingOrNullPercentage": 33.33,
+                          "type": "string"
+                        },
+                        "program_tags": {
+                          "items": {
+                            "type": "string"
+                          },
+                          "missingOrNullPercentage": 33.33,
+                          "type": "array"
+                        },
+                        "sat": {
+                          "$schemaRef": "sch_670a7dac3814"
+                        },
+                        "status": {
+                          "missingOrNullPercentage": 33.33,
+                          "type": "string"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "K-8": {
+                      "missingOrNullPercentage": 93.5,
+                      "properties": {
+                        "frpm": {
+                          "missingOrNullPercentage": 50.0,
+                          "properties": {
+                            "enrollment_k12": {
+                              "type": "number"
+                            },
+                            "free_meal_count_k12": {
+                              "type": "number"
+                            },
+                            "frpm_count_k12": {
+                              "type": "number"
+                            },
+                            "frpm_pct_k12": {
+                              "missingOrNullPercentage": 21.88,
+                              "type": "number"
+                            },
+                            "presence_state": {
+                              "type": "string"
+                            },
+                            "school_count": {
+                              "type": "integer"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "panel_presence_state": {
+                          "$schemaRef": "sch_e1df0697d5c6"
+                        },
+                        "profile_presence_state": {
+                          "missingOrNullPercentage": 49.61,
+                          "type": "string"
+                        },
+                        "program_tags": {
+                          "items": {
+                            "type": "string"
+                          },
+                          "missingOrNullPercentage": 49.61,
+                          "type": "array"
+                        },
+                        "sat": {
+                          "$schemaRef": "sch_670a7dac3814"
+                        },
+                        "status": {
+                          "missingOrNullPercentage": 49.61,
+                          "type": "string"
+                        }
+                      },
+                      "type": "object"
+                    }
+                  },
+                  "type": "object"
+                },
+                "panel": {
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "type": "array"
+          },
+          "schema_state": {
+            "properties": {
+              "external_demographics_table": {
+                "type": "string"
+              },
+              "frpm_panel": {
+                "type": "string"
+              },
+              "phone": {
+                "type": "string"
+              },
+              "sat_panel": {
+                "type": "string"
+              },
+              "school_name": {
+                "type": "string"
+              },
+              "website": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "school_profile": {
+            "properties": {
+              "district_context": {
+                "properties": {
+                  "county": {
+                    "type": "string"
+                  },
+                  "county_key": {
+                    "type": "string"
+                  },
+                  "district": {
+                    "type": "string"
+                  },
+                  "district_key": {
+                    "type": "string"
+                  },
+                  "doc_code": {
+                    "type": "string"
+                  },
+                  "doc_type": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "grade_span": {
+                "properties": {
+                  "instructional_level": {
+                    "properties": {
+                      "code": {
+                        "missingOrNullPercentage": 7.7,
+                        "type": "string"
+                      },
+                      "name": {
+                        "missingOrNullPercentage": 7.7,
+                        "type": "string"
+                      },
+                      "presence_state": {
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "offered": {
+                    "missingOrNullPercentage": 21.0,
+                    "type": "string"
+                  },
+                  "presence_state": {
+                    "type": "string"
+                  },
+                  "served": {
+                    "missingOrNullPercentage": 32.2,
+                    "type": "string"
+                  },
+                  "span_key": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "identity": {
+                "properties": {
+                  "cds_code": {
+                    "type": "string"
+                  },
+                  "name": {
+                    "$schemaRef": "sch_5aab1e7c0224"
+                  },
+                  "nces": {
+                    "properties": {
+                      "district": {
+                        "properties": {
+                          "presence_state": {
+                            "type": "string"
+                          },
+                          "value": {
+                            "missingOrNullPercentage": 6.1,
+                            "type": "string"
+                          }
+                        },
+                        "type": "object"
+                      },
+                      "school": {
+                        "properties": {
+                          "presence_state": {
+                            "type": "string"
+                          },
+                          "value": {
+                            "missingOrNullPercentage": 27.8,
+                            "type": "string"
+                          }
+                        },
+                        "type": "object"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "status": {
+                    "properties": {
+                      "closed_date": {
+                        "properties": {
+                          "presence_state": {
+                            "type": "string"
+                          },
+                          "value": {
+                            "missingOrNullPercentage": 67.4,
+                            "type": "string"
+                          }
+                        },
+                        "type": "object"
+                      },
+                      "open_date": {
+                        "properties": {
+                          "presence_state": {
+                            "type": "string"
+                          },
+                          "value": {
+                            "missingOrNullPercentage": 7.7,
+                            "type": "string"
+                          }
+                        },
+                        "type": "object"
+                      },
+                      "type": {
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              },
+              "locale": {
+                "properties": {
+                  "contact": {
+                    "properties": {
+                      "extension": {
+                        "properties": {
+                          "presence_state": {
+                            "type": "string"
+                          },
+                          "value": {
+                            "missingOrNullPercentage": 97.1,
+                            "type": "string"
+                          }
+                        },
+                        "type": "object"
+                      },
+                      "phone": {
+                        "properties": {
+                          "presence_state": {
+                            "type": "string"
+                          },
+                          "value": {
+                            "missingOrNullPercentage": 34.4,
+                            "type": "string"
+                          }
+                        },
+                        "type": "object"
+                      },
+                      "website": {
+                        "properties": {
+                          "presence_state": {
+                            "type": "string"
+                          },
+                          "value": {
+                            "missingOrNullPercentage": 59.0,
+                            "type": "string"
+                          }
+                        },
+                        "type": "object"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "geo": {
+                    "properties": {
+                      "latitude": {
+                        "missingOrNullPercentage": 26.5,
+                        "type": "number"
+                      },
+                      "longitude": {
+                        "missingOrNullPercentage": 26.5,
+                        "type": "number"
+                      },
+                      "presence_state": {
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "mailing_address": {
+                    "$schemaRef": "sch_a81fe6b87d41"
+                  },
+                  "physical_address": {
+                    "$schemaRef": "sch_a81fe6b87d41"
+                  }
+                },
+                "type": "object"
+              },
+              "programs": {
+                "properties": {
+                  "charter": {
+                    "properties": {
+                      "flag": {
+                        "type": "boolean"
+                      },
+                      "funding_type": {
+                        "properties": {
+                          "presence_state": {
+                            "type": "string"
+                          },
+                          "value": {
+                            "missingOrNullPercentage": 90.7,
+                            "type": "string"
+                          }
+                        },
+                        "type": "object"
+                      },
+                      "number": {
+                        "properties": {
+                          "presence_state": {
+                            "type": "string"
+                          },
+                          "value": {
+                            "missingOrNullPercentage": 89.6,
+                            "type": "string"
+                          }
+                        },
+                        "type": "object"
+                      },
+                      "presence_state": {
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "educational_option": {
+                    "properties": {
+                      "code": {
+                        "missingOrNullPercentage": 31.4,
+                        "type": "string"
+                      },
+                      "name": {
+                        "missingOrNullPercentage": 31.4,
+                        "type": "string"
+                      },
+                      "presence_state": {
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "magnet": {
+                    "properties": {
+                      "flag": {
+                        "type": "boolean"
+                      },
+                      "presence_state": {
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "tags": {
+                    "items": {
+                      "type": "string"
+                    },
+                    "type": "array"
+                  },
+                  "virtual": {
+                    "properties": {
+                      "code": {
+                        "missingOrNullPercentage": 39.0,
+                        "type": "string"
+                      },
+                      "delivery_mode": {
+                        "type": "string"
+                      },
+                      "presence_state": {
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          }
+        },
+        "total_documents": 17686
+      }
+    },
+    "database_name": "california_schools",
+    "total_collections": 3
+  },
+  "definitions": {
+    "subtrees": {
+      "sch_9058529626b5": {
+        "properties": {
+          "district": {
+            "type": "string"
+          },
+          "district_key": {
+            "type": "string"
+          },
+          "ge_1500": {
+            "type": "integer"
+          },
+          "presence_state": {
+            "type": "string"
+          },
+          "tested": {
+            "type": "integer"
+          }
+        },
+        "type": "object"
+      },
+      "sch_8be75429b04c": {
+        "items": {
+          "$schemaRef": "sch_9058529626b5"
+        },
+        "missingOrNullPercentage": 1.72,
+        "type": "array"
+      },
+      "sch_8738ab7a5560": {
+        "missingOrNullPercentage": 100.0,
+        "type": null
+      },
+      "sch_5aab1e7c0224": {
+        "properties": {
+          "presence_state": {
+            "type": "string"
+          },
+          "value": {
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "sch_fadee5881d77": {
+        "properties": {
+          "academic_year": {
+            "type": "string"
+          },
+          "enrollment_k12": {
+            "type": "number"
+          },
+          "frpm_pct_k12": {
+            "type": "number"
+          },
+          "presence_state": {
+            "type": "string"
+          },
+          "school_name": {
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "sch_d6d03bde6dc6": {
+        "items": {
+          "$schemaRef": "sch_fadee5881d77"
+        },
+        "missingOrNullPercentage": 99.44,
+        "type": "array"
+      },
+      "sch_e1df0697d5c6": {
+        "missingOrNullPercentage": 50.0,
+        "type": "string"
+      },
+      "sch_edfa03eb6c2a": {
+        "missingOrNullPercentage": 50.0,
+        "properties": {
+          "enrollment_k12": {
+            "type": "number"
+          },
+          "free_meal_count_k12": {
+            "type": "number"
+          },
+          "frpm_count_k12": {
+            "type": "number"
+          },
+          "frpm_pct_k12": {
+            "missingOrNullPercentage": 50.0,
+            "type": "number"
+          },
+          "presence_state": {
+            "type": "string"
+          },
+          "school_count": {
+            "type": "integer"
+          }
+        },
+        "type": "object"
+      },
+      "sch_670a7dac3814": {
+        "missingOrNullPercentage": 50.0,
+        "properties": {
+          "ge_1500": {
+            "type": "integer"
+          },
+          "ge_1500_rate": {
+            "$schemaRef": "sch_8738ab7a5560"
+          },
+          "presence_state": {
+            "type": "string"
+          },
+          "record_count": {
+            "type": "integer"
+          },
+          "tested": {
+            "type": "integer"
+          }
+        },
+        "type": "object"
+      },
+      "sch_501d9f35034a": {
+        "missingOrNullPercentage": 1.2,
+        "type": "string"
+      },
+      "sch_a81fe6b87d41": {
+        "properties": {
+          "city": {
+            "$schemaRef": "sch_501d9f35034a"
+          },
+          "presence_state": {
+            "type": "string"
+          },
+          "state": {
+            "$schemaRef": "sch_501d9f35034a"
+          },
+          "street": {
+            "$schemaRef": "sch_501d9f35034a"
+          },
+          "street_abbreviation": {
+            "$schemaRef": "sch_501d9f35034a"
+          },
+          "zip": {
+            "$schemaRef": "sch_501d9f35034a"
+          }
+        },
+        "type": "object"
+      }
+    }
+  },
+  "omissions": {
+    "count": 4,
+    "by_collection": {
+      "county_equity_assessment_panels": 2,
+      "district_rollups": 2
+    }
+  },
+  "validation": {
+    "budget_met": true,
+    "output_estimated_tokens": 9745,
+    "token_budget": 12000
+  },
+  "metrics": {
+    "source_covering_compact_bytes": 182976,
+    "output_compact_bytes": 26173,
+    "source_covering_estimated_tokens": 59650,
+    "expanded_covering_estimated_tokens": 119741,
+    "root_estimated_tokens_after_projection": 11119,
+    "output_estimated_tokens": 9745,
+    "omitted_paths": 4,
+    "subtree_definitions": 11,
+    "dynamic_key_groups": 6,
+    "exact_key_groups": 0,
+    "schema_references": 42,
+    "component_references": 0,
+    "template_references": 0,
+    "schema_nodes": 475,
+    "explicit_properties": 418
+  }
+}

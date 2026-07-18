@@ -1,0 +1,1268 @@
+{
+  "format": "schema-compression-profiles/aggressive",
+  "format_version": 1,
+  "profile": "aggressive",
+  "database_name": "superhero",
+  "source_exact_sha256": "b533b9fdeac9e85a82985af739a1991305a5a87a33ff13221c9506b0ceb2f2b8",
+  "source_covering_sha256": "8537bf6be26fba13a2d3bfbe8c92eaefbbdf9b969520aa432a9e9b0b2441a0d4",
+  "token_budget": 12000,
+  "root": {
+    "collections": {
+      "ability_catalog": {
+        "field_count": 8,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": true,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "type": "string"
+          },
+          "attribute": {
+            "missingOrNullPercentage": 95.56,
+            "properties": {
+              "attribute_id": {
+                "type": "integer"
+              },
+              "name": {
+                "$schemaRef": "sch_5aab1e7c0224"
+              }
+            },
+            "type": "object"
+          },
+          "catalog_type": {
+            "type": "string"
+          },
+          "heroes_by_alignment": {
+            "missingOrNullPercentage": 3.47,
+            "properties": {
+              "bad": {
+                "missingOrNullPercentage": 15.57,
+                "properties": {
+                  "heroes": {
+                    "$schemaRef": "sch_7ca7def79aec"
+                  }
+                },
+                "type": "object"
+              },
+              "good": {
+                "missingOrNullPercentage": 5.99,
+                "properties": {
+                  "heroes": {
+                    "$schemaRef": "sch_7ca7def79aec"
+                  }
+                },
+                "type": "object"
+              },
+              "neutral": {
+                "missingOrNullPercentage": 39.52,
+                "properties": {
+                  "heroes": {
+                    "$schemaRef": "sch_7ca7def79aec"
+                  }
+                },
+                "type": "object"
+              },
+              "unknown_alignment": {
+                "missingOrNullPercentage": 63.47,
+                "properties": {
+                  "heroes": {
+                    "$schemaRef": "sch_04696a63d072"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          },
+          "power": {
+            "missingOrNullPercentage": 3.47,
+            "properties": {
+              "family": {
+                "type": "string"
+              },
+              "name": {
+                "$schemaRef": "sch_5aab1e7c0224"
+              },
+              "power_id": {
+                "type": "integer"
+              }
+            },
+            "type": "object"
+          },
+          "query_views": {
+            "items": {
+              "properties": {
+                "alignment_members_by_name": {
+                  "properties": {
+                    "bad": {
+                      "missingOrNullPercentage": 15.57,
+                      "properties": {
+                        "hero_count": {
+                          "type": "integer"
+                        },
+                        "heroes": {
+                          "$schemaRef": "sch_7ca7def79aec"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "good": {
+                      "missingOrNullPercentage": 5.99,
+                      "properties": {
+                        "hero_count": {
+                          "type": "integer"
+                        },
+                        "heroes": {
+                          "$schemaRef": "sch_7ca7def79aec"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "neutral": {
+                      "missingOrNullPercentage": 39.52,
+                      "properties": {
+                        "hero_count": {
+                          "type": "integer"
+                        },
+                        "heroes": {
+                          "$schemaRef": "sch_7ca7def79aec"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "unknown_alignment": {
+                      "missingOrNullPercentage": 63.47,
+                      "properties": {
+                        "hero_count": {
+                          "type": "integer"
+                        },
+                        "heroes": {
+                          "$schemaRef": "sch_04696a63d072"
+                        }
+                      },
+                      "type": "object"
+                    }
+                  },
+                  "type": "object"
+                },
+                "view_id": {
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "missingOrNullPercentage": 3.47,
+            "type": "array"
+          },
+          "schema_state": {
+            "properties": {
+              "catalog_entry": {
+                "type": "string"
+              },
+              "hero_memberships": {
+                "missingOrNullPercentage": 3.47,
+                "type": "string"
+              },
+              "hero_values": {
+                "missingOrNullPercentage": 95.56,
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "values_by_bucket": {
+            "missingOrNullPercentage": 95.56,
+            "properties": {
+              "capable": {
+                "$schemaRef": "sch_c71c51ec166b"
+              },
+              "elite": {
+                "$schemaRef": "sch_c71c51ec166b"
+              },
+              "legendary": {
+                "$schemaRef": "sch_c71c51ec166b"
+              },
+              "limited": {
+                "$schemaRef": "sch_c71c51ec166b"
+              }
+            },
+            "type": "object"
+          }
+        },
+        "total_documents": 173
+      },
+      "alignment_rosters": {
+        "field_count": 5,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": false,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "type": "string"
+          },
+          "alignment": {
+            "properties": {
+              "alignment_id": {
+                "type": "integer"
+              },
+              "name": {
+                "$schemaRef": "sch_5aab1e7c0224"
+              }
+            },
+            "type": "object"
+          },
+          "power_families_by_bucket": {
+            "dynamic_key": true,
+            "dynamic_key_format_version": 1,
+            "dynamic_keys": [
+              {
+                "example_keys": [
+                  "cosmic"
+                ],
+                "key_pattern": "CATEGORY",
+                "key_regex": "^.+$",
+                "observed_key_count": 7,
+                "value_schema": {
+                  "properties": {
+                    "members": {
+                      "items": {
+                        "properties": {
+                          "full_name_presence_state": {
+                            "type": "string"
+                          },
+                          "hero_id": {
+                            "type": "integer"
+                          },
+                          "hero_name": {
+                            "type": "string"
+                          },
+                          "power_id": {
+                            "type": "integer"
+                          },
+                          "power_name": {
+                            "type": "string"
+                          }
+                        },
+                        "type": "object"
+                      },
+                      "type": "array"
+                    }
+                  },
+                  "type": "object"
+                },
+                "variant_id": "v1"
+              }
+            ],
+            "type": "object"
+          },
+          "publishers_by_name": {
+            "dynamic_key": true,
+            "dynamic_key_format_version": 1,
+            "dynamic_keys": [
+              {
+                "example_keys": [
+                  "abc_studios"
+                ],
+                "key_pattern": "CATEGORY",
+                "key_regex": "^.+$",
+                "observed_key_count": 25,
+                "value_schema": {
+                  "missingOrNullPercentage": 47.33,
+                  "properties": {
+                    "heroes": {
+                      "items": {
+                        "properties": {
+                          "full_name_presence_state": {
+                            "type": "string"
+                          },
+                          "hero_id": {
+                            "type": "integer"
+                          },
+                          "hero_name": {
+                            "type": "string"
+                          },
+                          "presence_state": {
+                            "type": "string"
+                          },
+                          "publisher_id": {
+                            "type": "integer"
+                          },
+                          "publisher_name": {
+                            "type": "string"
+                          }
+                        },
+                        "type": "object"
+                      },
+                      "type": "array"
+                    }
+                  },
+                  "type": "object"
+                },
+                "variant_id": "v1"
+              }
+            ],
+            "type": "object"
+          },
+          "schema_state": {
+            "properties": {
+              "alignment": {
+                "type": "string"
+              },
+              "heroes": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          }
+        },
+        "total_documents": 4
+      },
+      "hero_dossiers": {
+        "field_count": 9,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": true,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "type": "string"
+          },
+          "ability_matrix": {
+            "properties": {
+              "attribute_presence_state": {
+                "type": "string"
+              },
+              "attribute_score_buckets": {
+                "properties": {
+                  "capable": {
+                    "items": {
+                      "$schemaRef": "sch_464e99fcda65"
+                    },
+                    "missingOrNullPercentage": 64.75,
+                    "type": "array"
+                  },
+                  "elite": {
+                    "items": {
+                      "$schemaRef": "sch_464e99fcda65"
+                    },
+                    "missingOrNullPercentage": 43.39,
+                    "type": "array"
+                  },
+                  "legendary": {
+                    "items": {
+                      "$schemaRef": "sch_464e99fcda65"
+                    },
+                    "missingOrNullPercentage": 61.5,
+                    "type": "array"
+                  },
+                  "limited": {
+                    "items": {
+                      "$schemaRef": "sch_464e99fcda65"
+                    },
+                    "missingOrNullPercentage": 47.39,
+                    "type": "array"
+                  }
+                },
+                "type": "object"
+              },
+              "attributes_by_name": {
+                "dynamic_key": true,
+                "dynamic_key_format_version": 1,
+                "dynamic_keys": [
+                  {
+                    "example_keys": [
+                      "combat"
+                    ],
+                    "key_pattern": "CATEGORY",
+                    "key_regex": "^.+$",
+                    "observed_key_count": 6,
+                    "value_schema": {
+                      "missingOrNullPercentage": 16.82,
+                      "properties": {
+                        "attribute_id": {
+                          "type": "integer"
+                        },
+                        "name": {
+                          "type": "string"
+                        },
+                        "observations": {
+                          "items": {
+                            "properties": {
+                              "hero_id": {
+                                "type": "integer"
+                              },
+                              "presence_state": {
+                                "type": "string"
+                              },
+                              "score": {
+                                "properties": {
+                                  "band": {
+                                    "type": "string"
+                                  },
+                                  "scale": {
+                                    "type": "string"
+                                  },
+                                  "value": {
+                                    "type": "integer"
+                                  }
+                                },
+                                "type": "object"
+                              },
+                              "value": {
+                                "type": "integer"
+                              }
+                            },
+                            "type": "object"
+                          },
+                          "type": "array"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "variant_id": "v1"
+                  }
+                ],
+                "type": "object"
+              }
+            },
+            "type": "object"
+          },
+          "appearance": {
+            "properties": {
+              "appearance_signature": {
+                "type": "string"
+              },
+              "color_refs_by_role": {
+                "properties": {
+                  "eye": {
+                    "$schemaRef": "sch_61acda4daa8d"
+                  },
+                  "hair": {
+                    "$schemaRef": "sch_61acda4daa8d"
+                  },
+                  "skin": {
+                    "$schemaRef": "sch_61acda4daa8d"
+                  }
+                },
+                "type": "object"
+              },
+              "gender": {
+                "properties": {
+                  "gender_id": {
+                    "type": "integer"
+                  },
+                  "name": {
+                    "$schemaRef": "sch_5aab1e7c0224"
+                  }
+                },
+                "type": "object"
+              },
+              "race": {
+                "properties": {
+                  "name": {
+                    "properties": {
+                      "presence_state": {
+                        "type": "string"
+                      },
+                      "value": {
+                        "missingOrNullPercentage": 0.53,
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "race_id": {
+                    "missingOrNullPercentage": 0.53,
+                    "type": "integer"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          },
+          "identity": {
+            "properties": {
+              "hero_id": {
+                "type": "integer"
+              },
+              "record_presence_state": {
+                "type": "string"
+              },
+              "source_db": {
+                "type": "string"
+              },
+              "source_table": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "powers": {
+            "properties": {
+              "power_count": {
+                "type": "integer"
+              },
+              "power_presence_state": {
+                "type": "string"
+              },
+              "powers_by_family": {
+                "dynamic_key": true,
+                "dynamic_key_format_version": 1,
+                "dynamic_keys": [
+                  {
+                    "example_keys": [
+                      "cosmic"
+                    ],
+                    "key_pattern": "CATEGORY",
+                    "key_regex": "^.+$",
+                    "observed_key_count": 7,
+                    "value_schema": {
+                      "$schemaRef": "sch_89d9fde52a8f"
+                    },
+                    "variant_id": "v1"
+                  }
+                ],
+                "type": "object"
+              }
+            },
+            "type": "object"
+          },
+          "profile": {
+            "properties": {
+              "body_scale": {
+                "properties": {
+                  "height_cm": {
+                    "properties": {
+                      "bucket": {
+                        "type": "string"
+                      },
+                      "presence_state": {
+                        "type": "string"
+                      },
+                      "value": {
+                        "missingOrNullPercentage": 7.73,
+                        "type": "integer"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "weight_kg": {
+                    "properties": {
+                      "bucket": {
+                        "type": "string"
+                      },
+                      "presence_state": {
+                        "type": "string"
+                      },
+                      "value": {
+                        "missingOrNullPercentage": 8.53,
+                        "type": "integer"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              },
+              "full_name": {
+                "properties": {
+                  "presence_state": {
+                    "type": "string"
+                  },
+                  "value": {
+                    "missingOrNullPercentage": 16.27,
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "hero_name": {
+                "$schemaRef": "sch_5aab1e7c0224"
+              }
+            },
+            "type": "object"
+          },
+          "query_views": {
+            "items": {
+              "properties": {
+                "attribute_bands_by_name": {
+                  "dynamic_key": true,
+                  "dynamic_key_format_version": 1,
+                  "dynamic_keys": [
+                    {
+                      "example_keys": [
+                        "combat"
+                      ],
+                      "key_pattern": "CATEGORY",
+                      "key_regex": "^.+$",
+                      "observed_key_count": 6,
+                      "value_schema": {
+                        "missingOrNullPercentage": 16.82,
+                        "properties": {
+                          "band": {
+                            "type": "string"
+                          },
+                          "presence_state": {
+                            "type": "string"
+                          },
+                          "value": {
+                            "type": "integer"
+                          }
+                        },
+                        "type": "object"
+                      },
+                      "variant_id": "v1"
+                    }
+                  ],
+                  "missingOrNullPercentage": 49.97,
+                  "type": "object"
+                },
+                "power_families_by_bucket": {
+                  "dynamic_key": true,
+                  "dynamic_key_format_version": 1,
+                  "dynamic_keys": [
+                    {
+                      "example_keys": [
+                        "cosmic"
+                      ],
+                      "key_pattern": "CATEGORY",
+                      "key_regex": "^.+$",
+                      "observed_key_count": 7,
+                      "value_schema": {
+                        "$schemaRef": "sch_89d9fde52a8f"
+                      },
+                      "variant_id": "v1"
+                    }
+                  ],
+                  "missingOrNullPercentage": 50.0,
+                  "type": "object"
+                },
+                "view_id": {
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "type": "array"
+          },
+          "schema_state": {
+            "properties": {
+              "alignment": {
+                "type": "string"
+              },
+              "attributes": {
+                "type": "string"
+              },
+              "full_name": {
+                "type": "string"
+              },
+              "height_cm": {
+                "type": "string"
+              },
+              "powers": {
+                "type": "string"
+              },
+              "profile": {
+                "type": "string"
+              },
+              "publisher": {
+                "type": "string"
+              },
+              "weight_kg": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "universe": {
+            "properties": {
+              "alignment": {
+                "properties": {
+                  "alignment_id": {
+                    "missingOrNullPercentage": 0.8,
+                    "type": "integer"
+                  },
+                  "bucket_key": {
+                    "type": "string"
+                  },
+                  "name": {
+                    "properties": {
+                      "presence_state": {
+                        "type": "string"
+                      },
+                      "value": {
+                        "missingOrNullPercentage": 0.8,
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              },
+              "publisher": {
+                "properties": {
+                  "bucket_key": {
+                    "type": "string"
+                  },
+                  "name": {
+                    "properties": {
+                      "presence_state": {
+                        "type": "string"
+                      },
+                      "value": {
+                        "missingOrNullPercentage": 0.4,
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "publisher_id": {
+                    "missingOrNullPercentage": 0.4,
+                    "type": "integer"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          }
+        },
+        "total_documents": 750
+      },
+      "publisher_universes": {
+        "field_count": 6,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": true,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "type": "string"
+          },
+          "alignment_buckets_by_name": {
+            "properties": {
+              "bad": {
+                "missingOrNullPercentage": 52.0,
+                "properties": {
+                  "heroes": {
+                    "$schemaRef": "sch_dfc74208b705"
+                  }
+                },
+                "type": "object"
+              },
+              "good": {
+                "missingOrNullPercentage": 4.0,
+                "properties": {
+                  "heroes": {
+                    "$schemaRef": "sch_dfc74208b705"
+                  }
+                },
+                "type": "object"
+              },
+              "neutral": {
+                "missingOrNullPercentage": 86.96,
+                "properties": {
+                  "heroes": {
+                    "$schemaRef": "sch_dfc74208b705"
+                  }
+                },
+                "type": "object"
+              },
+              "unknown_alignment": {
+                "missingOrNullPercentage": 73.33,
+                "properties": {
+                  "heroes": {
+                    "$schemaRef": "sch_dfc74208b705"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          },
+          "power_families_by_bucket": {
+            "dynamic_key": true,
+            "dynamic_key_format_version": 1,
+            "dynamic_keys": [
+              {
+                "example_keys": [
+                  "cosmic"
+                ],
+                "key_pattern": "CATEGORY",
+                "key_regex": "^.+$",
+                "observed_key_count": 7,
+                "value_schema": {
+                  "missingOrNullPercentage": 24.0,
+                  "properties": {
+                    "heroes": {
+                      "items": {
+                        "properties": {
+                          "full_name_presence_state": {
+                            "type": "string"
+                          },
+                          "hero_id": {
+                            "type": "integer"
+                          },
+                          "hero_name": {
+                            "type": "string"
+                          },
+                          "power_id": {
+                            "type": "integer"
+                          },
+                          "power_name": {
+                            "type": "string"
+                          },
+                          "presence_state": {
+                            "type": "string"
+                          }
+                        },
+                        "type": "object"
+                      },
+                      "type": "array"
+                    }
+                  },
+                  "type": "object"
+                },
+                "variant_id": "v1"
+              }
+            ],
+            "type": "object"
+          },
+          "publisher": {
+            "properties": {
+              "hero_count": {
+                "type": "integer"
+              },
+              "name": {
+                "$schemaRef": "sch_5aab1e7c0224"
+              },
+              "publisher_id": {
+                "type": "integer"
+              }
+            },
+            "type": "object"
+          },
+          "query_views": {
+            "items": {
+              "properties": {
+                "alignment_power_matrix_by_alignment": {
+                  "properties": {
+                    "bad": {
+                      "missingOrNullPercentage": 52.0,
+                      "properties": {
+                        "hero_count": {
+                          "type": "integer"
+                        },
+                        "power_families_by_bucket": {
+                          "dynamic_key": true,
+                          "dynamic_key_format_version": 1,
+                          "dynamic_keys": [
+                            {
+                              "example_keys": [
+                                "cosmic"
+                              ],
+                              "key_pattern": "CATEGORY",
+                              "key_regex": "^.+$",
+                              "observed_key_count": 7,
+                              "value_schema": {
+                                "missingOrNullPercentage": 18.57,
+                                "properties": {
+                                  "members": {
+                                    "$schemaRef": "sch_f1a41eb2d95b"
+                                  }
+                                },
+                                "type": "object"
+                              },
+                              "variant_id": "v1"
+                            }
+                          ],
+                          "type": "object"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "good": {
+                      "missingOrNullPercentage": 4.0,
+                      "properties": {
+                        "hero_count": {
+                          "type": "integer"
+                        },
+                        "power_families_by_bucket": {
+                          "dynamic_key": true,
+                          "dynamic_key_format_version": 1,
+                          "dynamic_keys": [
+                            {
+                              "example_keys": [
+                                "cosmic"
+                              ],
+                              "key_pattern": "CATEGORY",
+                              "key_regex": "^.+$",
+                              "observed_key_count": 7,
+                              "value_schema": {
+                                "missingOrNullPercentage": 27.98,
+                                "properties": {
+                                  "members": {
+                                    "$schemaRef": "sch_f1a41eb2d95b"
+                                  }
+                                },
+                                "type": "object"
+                              },
+                              "variant_id": "v1"
+                            }
+                          ],
+                          "type": "object"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "neutral": {
+                      "missingOrNullPercentage": 86.96,
+                      "properties": {
+                        "hero_count": {
+                          "type": "integer"
+                        },
+                        "power_families_by_bucket": {
+                          "dynamic_key": true,
+                          "dynamic_key_format_version": 1,
+                          "dynamic_keys": [
+                            {
+                              "example_keys": [
+                                "cosmic"
+                              ],
+                              "key_pattern": "CATEGORY",
+                              "key_regex": "^.+$",
+                              "observed_key_count": 7,
+                              "value_schema": {
+                                "properties": {
+                                  "members": {
+                                    "$schemaRef": "sch_f1a41eb2d95b"
+                                  }
+                                },
+                                "type": "object"
+                              },
+                              "variant_id": "v1"
+                            }
+                          ],
+                          "type": "object"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "unknown_alignment": {
+                      "missingOrNullPercentage": 73.33,
+                      "properties": {
+                        "hero_count": {
+                          "type": "integer"
+                        },
+                        "power_families_by_bucket": {
+                          "dynamic_key": true,
+                          "dynamic_key_format_version": 1,
+                          "dynamic_keys": [
+                            {
+                              "example_keys": [
+                                "cosmic"
+                              ],
+                              "key_pattern": "CATEGORY",
+                              "key_regex": "^.+$",
+                              "observed_key_count": 7,
+                              "value_schema": {
+                                "missingOrNullPercentage": 32.14,
+                                "properties": {
+                                  "members": {
+                                    "$schemaRef": "sch_f1a41eb2d95b"
+                                  }
+                                },
+                                "type": "object"
+                              },
+                              "variant_id": "v1"
+                            }
+                          ],
+                          "type": "object"
+                        }
+                      },
+                      "type": "object"
+                    }
+                  },
+                  "type": "object"
+                },
+                "view_id": {
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "type": "array"
+          },
+          "schema_state": {
+            "properties": {
+              "heroes": {
+                "type": "string"
+              },
+              "publisher_name": {
+                "type": "string"
+              },
+              "sample_hero_dossiers": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          }
+        },
+        "total_documents": 25
+      }
+    },
+    "database_name": "superhero",
+    "total_collections": 4
+  },
+  "definitions": {
+    "subtrees": {
+      "sch_5aab1e7c0224": {
+        "properties": {
+          "presence_state": {
+            "type": "string"
+          },
+          "value": {
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "sch_4102f4f364d3": {
+        "properties": {
+          "alignment": {
+            "type": "string"
+          },
+          "full_name_presence_state": {
+            "type": "string"
+          },
+          "hero_id": {
+            "type": "integer"
+          },
+          "hero_name": {
+            "type": "string"
+          },
+          "presence_state": {
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "sch_7ca7def79aec": {
+        "items": {
+          "$schemaRef": "sch_4102f4f364d3"
+        },
+        "type": "array"
+      },
+      "sch_1ea86b812f59": {
+        "properties": {
+          "alignment": {
+            "missingOrNullPercentage": 100.0,
+            "type": null
+          },
+          "full_name_presence_state": {
+            "type": "string"
+          },
+          "hero_id": {
+            "type": "integer"
+          },
+          "hero_name": {
+            "type": "string"
+          },
+          "presence_state": {
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "sch_04696a63d072": {
+        "items": {
+          "$schemaRef": "sch_1ea86b812f59"
+        },
+        "type": "array"
+      },
+      "sch_d2625b3fa572": {
+        "properties": {
+          "full_name_presence_state": {
+            "type": "string"
+          },
+          "hero_id": {
+            "type": "integer"
+          },
+          "hero_name": {
+            "type": "string"
+          },
+          "presence_state": {
+            "type": "string"
+          },
+          "value": {
+            "type": "integer"
+          }
+        },
+        "type": "object"
+      },
+      "sch_465e8c8e8852": {
+        "items": {
+          "$schemaRef": "sch_d2625b3fa572"
+        },
+        "type": "array"
+      },
+      "sch_c71c51ec166b": {
+        "properties": {
+          "heroes": {
+            "$schemaRef": "sch_465e8c8e8852"
+          }
+        },
+        "type": "object"
+      },
+      "sch_464e99fcda65": {
+        "properties": {
+          "attribute_key": {
+            "type": "string"
+          },
+          "attribute_name": {
+            "type": "string"
+          },
+          "presence_state": {
+            "type": "string"
+          },
+          "value": {
+            "type": "integer"
+          }
+        },
+        "type": "object"
+      },
+      "sch_20af0804f543": {
+        "properties": {
+          "colour": {
+            "type": "string"
+          },
+          "colour_id": {
+            "type": "integer"
+          },
+          "presence_state": {
+            "type": "string"
+          },
+          "source_table": {
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "sch_dbc62a9b9fef": {
+        "items": {
+          "$schemaRef": "sch_20af0804f543"
+        },
+        "type": "array"
+      },
+      "sch_61acda4daa8d": {
+        "properties": {
+          "presence_state": {
+            "type": "string"
+          },
+          "states": {
+            "$schemaRef": "sch_dbc62a9b9fef"
+          }
+        },
+        "type": "object"
+      },
+      "sch_7131f9a23e09": {
+        "items": {
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "power_id": {
+              "type": "integer"
+            },
+            "presence_state": {
+              "type": "string"
+            }
+          },
+          "type": "object"
+        },
+        "type": "array"
+      },
+      "sch_89d9fde52a8f": {
+        "missingOrNullPercentage": 57.29,
+        "properties": {
+          "power_count": {
+            "type": "integer"
+          },
+          "powers": {
+            "$schemaRef": "sch_7131f9a23e09"
+          }
+        },
+        "type": "object"
+      },
+      "sch_7c0c1896bd7a": {
+        "properties": {
+          "full_name_presence_state": {
+            "type": "string"
+          },
+          "hero_id": {
+            "type": "integer"
+          },
+          "hero_name": {
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "sch_dfc74208b705": {
+        "items": {
+          "$schemaRef": "sch_7c0c1896bd7a"
+        },
+        "type": "array"
+      },
+      "sch_f18cf26451f2": {
+        "properties": {
+          "hero_id": {
+            "type": "integer"
+          },
+          "hero_name": {
+            "type": "string"
+          },
+          "power_id": {
+            "type": "integer"
+          },
+          "power_name": {
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "sch_f1a41eb2d95b": {
+        "items": {
+          "$schemaRef": "sch_f18cf26451f2"
+        },
+        "type": "array"
+      }
+    }
+  },
+  "omissions": {
+    "count": 0,
+    "by_collection": {}
+  },
+  "validation": {
+    "budget_met": true,
+    "output_estimated_tokens": 5818,
+    "token_budget": 12000
+  },
+  "metrics": {
+    "source_covering_compact_bytes": 21868,
+    "output_compact_bytes": 15718,
+    "source_covering_estimated_tokens": 6725,
+    "expanded_covering_estimated_tokens": 9540,
+    "root_estimated_tokens_after_projection": 7272,
+    "output_estimated_tokens": 5818,
+    "omitted_paths": 0,
+    "subtree_definitions": 18,
+    "dynamic_key_groups": 11,
+    "exact_key_groups": 0,
+    "schema_references": 35,
+    "component_references": 0,
+    "template_references": 0,
+    "schema_nodes": 216,
+    "explicit_properties": 166
+  }
+}

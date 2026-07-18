@@ -1,0 +1,309 @@
+database superhero
+profile exact
+collection ability_catalog
+  _id -> @sch_55bd470a62fe
+  attribute:object [missing=95.56%]
+    attribute_id -> @sch_33cae01c0fe5
+    name -> @sch_987876124ad8
+  catalog_type -> @sch_55bd470a62fe
+  heroes_by_alignment:object [missing=3.47%]
+    bad:object [missing=15.57%]
+      heroes -> @sch_0935bb218e76
+    good:object [missing=5.99%]
+      heroes -> @sch_0935bb218e76
+    neutral:object [missing=39.52%]
+      heroes -> @sch_0935bb218e76
+    unknown_alignment:object [missing=63.47%]
+      heroes -> @sch_824d71953e5e
+  power:object [missing=3.47%;template=@tpl_3c6f18242b90]
+    family -> @sch_55bd470a62fe
+  query_views:array [missing=3.47%]
+    []:object
+      alignment_members_by_name:object
+        bad:object [missing=15.57%]
+          hero_count -> @sch_33cae01c0fe5
+          heroes -> @sch_0935bb218e76
+        good:object [missing=5.99%]
+          hero_count -> @sch_33cae01c0fe5
+          heroes -> @sch_0935bb218e76
+        neutral:object [missing=39.52%]
+          hero_count -> @sch_33cae01c0fe5
+          heroes -> @sch_0935bb218e76
+        unknown_alignment:object [missing=63.47%]
+          hero_count -> @sch_33cae01c0fe5
+          heroes -> @sch_824d71953e5e
+      view_id -> @sch_55bd470a62fe
+  schema_state:object
+    catalog_entry -> @sch_55bd470a62fe
+    hero_memberships:string [missing=3.47%]
+    hero_values:string [missing=95.56%]
+  values_by_bucket:object [missing=95.56%]
+    capable -> @sch_a9ad1780f4a8
+    elite -> @sch_a9ad1780f4a8
+    legendary -> @sch_a9ad1780f4a8
+    limited -> @sch_a9ad1780f4a8
+collection alignment_rosters
+  _id -> @sch_55bd470a62fe
+  alignment:object
+    alignment_id -> @sch_33cae01c0fe5
+    name -> @sch_987876124ad8
+  power_families_by_bucket:object
+    keys([cosmic,energy,mental,mobility,physical,specialized,tactical]):object
+      members:array
+        []:object [template=@tpl_cc63a5480c93]
+          full_name_presence_state -> @sch_55bd470a62fe
+  publishers_by_name:object
+    dc_comics -> @sch_bea0503367b2
+    j__r__r__tolkien:object [missing=50.0%]
+      heroes -> @sch_b4010366ccd7
+    marvel_comics -> @sch_bea0503367b2
+    unknown_publisher -> @sch_bea0503367b2
+    keys([dark_horse_comics,george_lucas,icon_comics,image_comics,nbc___heroes,shueisha,team_epic_tv,wildstorm]):object [missing=33.33%]
+      heroes -> @sch_b4010366ccd7
+    keys([abc_studios,hanna_barbera,harpercollins,idw_publishing,j__k__rowling,microsoft,rebellion,sony_pictures,+5]):object [missing=66.67%]
+      heroes -> @sch_b4010366ccd7
+  schema_state:object
+    alignment -> @sch_55bd470a62fe
+    heroes -> @sch_55bd470a62fe
+collection hero_dossiers
+  _id -> @sch_55bd470a62fe
+  ability_matrix:object
+    attribute_presence_state -> @sch_55bd470a62fe
+    attribute_score_buckets:object
+      capable:array [missing=64.75%]
+        [] -> @sch_115a415d8cf7
+      elite:array [missing=43.39%]
+        [] -> @sch_115a415d8cf7
+      legendary:array [missing=61.5%]
+        [] -> @sch_115a415d8cf7
+      limited:array [missing=47.39%]
+        [] -> @sch_115a415d8cf7
+    attributes_by_name:object
+      keys([combat,durability,intelligence,power,speed,strength]):object [missing=16.82%]
+        attribute_id -> @sch_33cae01c0fe5
+        name -> @sch_55bd470a62fe
+        observations:array
+          []:object
+            hero_id -> @sch_33cae01c0fe5
+            presence_state -> @sch_55bd470a62fe
+            score:object
+              band -> @sch_55bd470a62fe
+              scale -> @sch_55bd470a62fe
+              value -> @sch_33cae01c0fe5
+            value -> @sch_33cae01c0fe5
+  appearance:object
+    appearance_signature -> @sch_55bd470a62fe
+    color_refs_by_role:object
+      eye -> @sch_d36eba73befe
+      hair -> @sch_d36eba73befe
+      skin -> @sch_d36eba73befe
+    gender:object
+      gender_id -> @sch_33cae01c0fe5
+      name -> @sch_987876124ad8
+    race:object
+      name:object
+        presence_state -> @sch_55bd470a62fe
+        value:string [missing=0.53%]
+      race_id:integer [missing=0.53%]
+  identity:object
+    hero_id -> @sch_33cae01c0fe5
+    record_presence_state -> @sch_55bd470a62fe
+    source_db -> @sch_55bd470a62fe
+    source_table -> @sch_55bd470a62fe
+  powers:object
+    power_count -> @sch_33cae01c0fe5
+    power_presence_state -> @sch_55bd470a62fe
+    powers_by_family:object [template=@tpl_940a104a5cd8]
+  profile:object
+    body_scale:object
+      height_cm:object
+        bucket -> @sch_55bd470a62fe
+        presence_state -> @sch_55bd470a62fe
+        value:integer [missing=7.73%]
+      weight_kg:object
+        bucket -> @sch_55bd470a62fe
+        presence_state -> @sch_55bd470a62fe
+        value:integer [missing=8.53%]
+    full_name:object
+      presence_state -> @sch_55bd470a62fe
+      value:string [missing=16.27%]
+    hero_name -> @sch_987876124ad8
+  query_views:array
+    []:object
+      attribute_bands_by_name:object [missing=49.97%]
+        keys([combat,durability,intelligence,power,speed,strength]):object [missing=16.82%]
+          band -> @sch_55bd470a62fe
+          presence_state -> @sch_55bd470a62fe
+          value -> @sch_33cae01c0fe5
+      power_families_by_bucket:object [missing=50.0%;template=@tpl_940a104a5cd8]
+      view_id -> @sch_55bd470a62fe
+  schema_state:object
+    keys([alignment,attributes,full_name,height_cm,powers,profile,publisher,weight_kg]) -> @sch_55bd470a62fe
+  universe:object
+    alignment:object
+      alignment_id:integer [missing=0.8%]
+      bucket_key -> @sch_55bd470a62fe
+      name:object
+        presence_state -> @sch_55bd470a62fe
+        value:string [missing=0.8%]
+    publisher:object
+      bucket_key -> @sch_55bd470a62fe
+      name:object
+        presence_state -> @sch_55bd470a62fe
+        value:string [missing=0.4%]
+      publisher_id:integer [missing=0.4%]
+collection publisher_universes
+  _id -> @sch_55bd470a62fe
+  alignment_buckets_by_name:object
+    bad:object [missing=52.0%]
+      heroes -> @sch_da9f84adbb55
+    good:object [missing=4.0%]
+      heroes -> @sch_da9f84adbb55
+    neutral:object [missing=86.96%]
+      heroes -> @sch_da9f84adbb55
+    unknown_alignment:object [missing=73.33%]
+      heroes -> @sch_da9f84adbb55
+  power_families_by_bucket:object [template=@tpl_940a104a5cd8]
+  publisher:object
+    hero_count -> @sch_33cae01c0fe5
+    name -> @sch_987876124ad8
+    publisher_id -> @sch_33cae01c0fe5
+  query_views:array
+    []:object
+      alignment_power_matrix_by_alignment:object
+        bad:object [missing=52.0%]
+          hero_count -> @sch_33cae01c0fe5
+          power_families_by_bucket:object [template=@tpl_940a104a5cd8]
+        good:object [missing=4.0%]
+          hero_count -> @sch_33cae01c0fe5
+          power_families_by_bucket:object [template=@tpl_940a104a5cd8]
+        neutral:object [missing=86.96%]
+          hero_count -> @sch_33cae01c0fe5
+          power_families_by_bucket:object
+            keys([cosmic,energy,mental,mobility,physical,specialized,tactical]):object
+              members:array
+                []:object [template=@tpl_cc63a5480c93]
+        unknown_alignment:object [missing=73.33%]
+          hero_count -> @sch_33cae01c0fe5
+          power_families_by_bucket:object [template=@tpl_940a104a5cd8]
+      view_id -> @sch_55bd470a62fe
+  schema_state:object
+    heroes -> @sch_55bd470a62fe
+    publisher_name -> @sch_55bd470a62fe
+    sample_hero_dossiers -> @sch_55bd470a62fe
+definitions subtrees
+  @sch_55bd470a62fe:string
+  @sch_33cae01c0fe5:integer
+  @sch_987876124ad8:object
+    presence_state -> @sch_55bd470a62fe
+    value -> @sch_55bd470a62fe
+  @sch_0935bb218e76:array
+    []:object [template=@tpl_239c53fb6c72]
+  @sch_824d71953e5e:array
+    []:object [template=@tpl_239c53fb6c72]
+  @sch_8c600a909cd9:object [template=@tpl_239c53fb6c72]
+    value -> @sch_33cae01c0fe5
+  @sch_c3b322862ff3:array
+    [] -> @sch_8c600a909cd9
+  @sch_a9ad1780f4a8:object
+    heroes -> @sch_c3b322862ff3
+  @sch_fd76e849296e:object [components=@cmp_e0d645e55ed5]
+    hero_id -> @sch_33cae01c0fe5
+    presence_state -> @sch_55bd470a62fe
+    publisher_id -> @sch_33cae01c0fe5
+    publisher_name -> @sch_55bd470a62fe
+  @sch_b4010366ccd7:array
+    [] -> @sch_fd76e849296e
+  @sch_bea0503367b2:object
+    heroes -> @sch_b4010366ccd7
+  @sch_115a415d8cf7:object [components=@cmp_c63f52cf2565]
+    presence_state -> @sch_55bd470a62fe
+    value -> @sch_33cae01c0fe5
+  @sch_1317e15163bd:object [components=@cmp_3ad5db2c21d8]
+    presence_state -> @sch_55bd470a62fe
+    source_table -> @sch_55bd470a62fe
+  @sch_478e9623986c:array
+    [] -> @sch_1317e15163bd
+  @sch_d36eba73befe:object
+    presence_state -> @sch_55bd470a62fe
+    states -> @sch_478e9623986c
+  @sch_6ce4a39da0a5:object [components=@cmp_e0d645e55ed5]
+    hero_id -> @sch_33cae01c0fe5
+  @sch_da9f84adbb55:array
+    [] -> @sch_6ce4a39da0a5
+definitions templates
+  @tpl_cc63a5480c93:unknown
+    hero_id:integer
+    hero_name:string
+    power_id:integer
+    power_name:string
+  @tpl_940a104a5cd8:unknown
+    cosmic:object [missing=85.25%]
+      power_count:integer
+      powers:array
+        []:object
+          name:string
+          power_id:integer
+          presence_state:string
+    energy:object [missing=67.69%]
+      power_count:integer
+      powers:array
+        []:object
+          name:string
+          power_id:integer
+          presence_state:string
+    mental:object [missing=66.98%]
+      power_count:integer
+      powers:array
+        []:object
+          name:string
+          power_id:integer
+          presence_state:string
+    mobility:object [missing=51.47%]
+      power_count:integer
+      powers:array
+        []:object
+          name:string
+          power_id:integer
+          presence_state:string
+    physical:object [missing=38.32%]
+      power_count:integer
+      powers:array
+        []:object
+          name:string
+          power_id:integer
+          presence_state:string
+    specialized:object [missing=26.84%]
+      power_count:integer
+      powers:array
+        []:object
+          name:string
+          power_id:integer
+          presence_state:string
+    tactical:object [missing=64.49%]
+      power_count:integer
+      powers:array
+        []:object
+          name:string
+          power_id:integer
+          presence_state:string
+  @tpl_239c53fb6c72:unknown
+    alignment:string
+    full_name_presence_state:string
+    hero_id:integer
+    hero_name:string
+    presence_state:string
+  @tpl_3c6f18242b90:unknown
+    name:string
+    power_id:integer
+    presence_state:string
+definitions components
+  @cmp_e0d645e55ed5:unknown
+    full_name_presence_state:string
+    hero_name:string
+  @cmp_c63f52cf2565:unknown
+    attribute_key:string
+    attribute_name:string
+  @cmp_3ad5db2c21d8:unknown
+    colour:string
+    colour_id:integer

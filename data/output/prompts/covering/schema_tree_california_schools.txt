@@ -1,0 +1,3354 @@
+database california_schools
+profile covering
+collection county_equity_assessment_panels
+  _id -> @sch_55bd470a62fe
+  county -> @sch_55bd470a62fe
+  districts_by_district_key:object
+    <DELIMITED_KEY#v1>:object [missing=90.55%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary:object
+        ge_1500 -> @sch_33cae01c0fe5
+        ge_1500_rate:null|number [missing=52.37%]
+        presence_state -> @sch_55bd470a62fe
+        record_count -> @sch_33cae01c0fe5
+        tested -> @sch_33cae01c0fe5
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year:object
+        2014-2015:object [presence=99.8%]
+          enrollment_k12 -> @sch_390c5df8ba28
+          free_meal_count_k12 -> @sch_390c5df8ba28
+          frpm_count_k12 -> @sch_390c5df8ba28
+          frpm_pct_k12 -> @sch_390c5df8ba28
+          presence_state -> @sch_55bd470a62fe
+          school_count -> @sch_33cae01c0fe5
+      school_count -> @sch_33cae01c0fe5
+    <DELIMITED_KEY#v2>:object [missing=89.73%]
+      active_school_count -> @sch_33cae01c0fe5
+      assessment_summary:object
+        ge_1500 -> @sch_33cae01c0fe5
+        ge_1500_rate:null [missing=100.0%]
+        presence_state -> @sch_55bd470a62fe
+        record_count -> @sch_33cae01c0fe5
+        tested -> @sch_33cae01c0fe5
+      district -> @sch_55bd470a62fe
+      equity_by_academic_year:object
+      school_count -> @sch_33cae01c0fe5
+  panel_views:array
+    []:object
+      metrics_by_grade_span:object
+        1:object [missing=82.98%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        1-1:object [missing=95.35%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_6b8df98067a2
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        1-10 -> @sch_1ffe494d8004
+        1-12:object [missing=42.31%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_6dfebe366f91
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=3.33%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        1-2:object [missing=95.24%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        1-3:object [missing=84.78%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_0aee9f8ca059
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        1-4 -> @sch_8d8f1b1277a4
+        1-5:object [missing=81.03%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=81.82%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_709e798945a9
+          school_count -> @sch_33cae01c0fe5
+        1-6:object [missing=64.91%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_c3dedb7025c9
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        1-7:object [missing=91.07%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        1-8:object [missing=54.55%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=72.0%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        1-9:object [missing=98.11%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        1-Adult -> @sch_59037c1c964f
+        10:object [missing=68.42%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        10-11:object [missing=62.07%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_7745ce59a5f4
+          school_count -> @sch_33cae01c0fe5
+        10-12:object [missing=1.72%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=56.14%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_7edf78d37890
+          school_count -> @sch_33cae01c0fe5
+        11 -> @sch_b586fbe487bf
+        11-12 -> @sch_b0e7d40d132f
+        11-Adult:object [missing=88.89%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        12:object [missing=36.21%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=2.7%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        12-12:object [missing=97.3%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_6b8df98067a2
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        12-Adult:object [missing=86.49%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_6dfebe366f91
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        2:object [missing=85.71%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        2-10:object [missing=91.18%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        2-12:object [missing=73.58%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_555297911a4c
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        2-3:object [missing=85.71%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_5d023fad7d66
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        2-4:object [missing=81.82%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        2-5:object [missing=84.31%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_5bbe2a212f8c
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        2-6:object [missing=65.38%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_1f9b404f555e
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        2-7 -> @sch_99c28a97e3dd
+        2-8:object [missing=77.19%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=61.54%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_9eab7ebf7c96
+          school_count -> @sch_33cae01c0fe5
+        3:object [missing=84.62%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        3-12 -> @sch_b586fbe487bf
+        3-13:object [missing=95.65%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_6b8df98067a2
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        3-4:object [missing=85.71%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_a1d8b7aed3be
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=14.29%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        3-5:object [missing=58.93%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=34.78%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        3-6:object [missing=63.46%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_30b23f0b069e
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        3-7 -> @sch_517c67309760
+        3-8:object [missing=81.03%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_85b8d755f9be
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        4 -> @sch_8d8f1b1277a4
+        4-10:object [missing=95.35%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        4-11 -> @sch_99c28a97e3dd
+        4-12:object [missing=69.09%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_b4868533686c
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        4-5:object [missing=62.07%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=54.55%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_7745ce59a5f4
+          school_count -> @sch_33cae01c0fe5
+        4-6:object [missing=61.4%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=36.36%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        4-7:object [missing=94.59%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        4-8:object [missing=50.0%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=17.24%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        5:object [missing=80.39%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        5-10 -> @sch_5268a5188fb6
+        5-11 -> @sch_517c67309760
+        5-12:object [missing=68.97%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_513e2960a2ce
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        5-6:object [missing=65.38%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_cc7e1bd87d0a
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        5-7:object [missing=84.21%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        5-8:object [missing=32.76%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=17.95%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        5-9:object [missing=96.15%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        6 -> @sch_1ffe494d8004
+        6-10:object [missing=84.62%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_5bbe2a212f8c
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        6-11:object [missing=81.13%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_8d546cdbac0c
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        6-12:object [missing=37.93%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_654b660f4241
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        6-6 -> @sch_59037c1c964f
+        6-7:object [missing=76.47%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_b9d5391e896a
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        6-8:object [missing=6.9%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=3.7%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        6-9:object [missing=75.86%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_0aee9f8ca059
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        7:object [missing=76.79%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        7-10:object [missing=68.42%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_cc7e1bd87d0a
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        7-11 -> @sch_b586fbe487bf
+        7-12:object [missing=5.17%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=5.45%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_0358eb4d8dd1
+          school_count -> @sch_33cae01c0fe5
+        7-8:object [missing=13.79%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=26.0%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        7-9:object [missing=61.11%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_f990b6d678a7
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        7-Adult -> @sch_77a61397f483
+        8:object [missing=46.55%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        8-10:object [missing=80.7%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        8-11:object [missing=78.95%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        8-12 -> @sch_b0e7d40d132f
+        8-8:object [missing=96.15%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_6b8df98067a2
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        8-9:object [missing=79.55%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        9:object [missing=75.44%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        9-10:object [missing=46.55%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=90.32%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        9-11:object [missing=48.28%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_3e201af8960a
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        9-12:object
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=1.72%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_563252731767
+          school_count -> @sch_33cae01c0fe5
+        9-Adult:object [missing=81.48%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_6dfebe366f91
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        9-Post Secondary:object [missing=98.04%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        Adult:object [missing=10.34%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        Adult-Adult:object [missing=91.67%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_6b8df98067a2
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        K:object [missing=46.43%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        K-1:object [missing=58.62%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_5bbe2a212f8c
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        K-10:object [missing=93.02%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        K-11:object [missing=79.07%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_1f9b404f555e
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        K-12:object
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=8.62%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_563252731767
+          school_count -> @sch_33cae01c0fe5
+        K-2:object [missing=46.43%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_4b4c11b8ac4b
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        K-3:object [missing=36.21%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=24.32%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        K-4:object [missing=36.21%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=35.14%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        K-5:object [missing=10.34%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=5.77%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        K-6:object [missing=5.17%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=1.82%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        K-7:object [missing=27.59%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=64.29%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        K-8:object [missing=5.17%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_6b8df98067a2
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_0358eb4d8dd1
+          school_count -> @sch_33cae01c0fe5
+        K-9:object [missing=87.93%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_0aee9f8ca059
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        K-Adult:object [missing=75.0%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_6b8df98067a2
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        K-K:object [missing=86.05%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_6b8df98067a2
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        P:object [missing=34.48%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        P-1:object [missing=92.31%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_6b8df98067a2
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        P-12:object [missing=79.25%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_6b8df98067a2
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        P-2 -> @sch_77a61397f483
+        P-3:object [missing=97.06%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_6b8df98067a2
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        P-5:object [missing=84.48%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=11.11%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        P-6:object [missing=80.77%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_6b8df98067a2
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        P-7:object [missing=93.33%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_6b8df98067a2
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        P-8:object [missing=77.59%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_6b8df98067a2
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        P-Adult:object [missing=84.48%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_6b8df98067a2
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        P-K:object [missing=86.11%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_b910082fd983
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        P-P:object [missing=81.82%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_6b8df98067a2
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        P-Post Secondary -> @sch_5268a5188fb6
+        Ungraded:object [missing=1.72%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_7edf78d37890
+          school_count -> @sch_33cae01c0fe5
+        unknown_grade_span:object
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_563252731767
+          school_count -> @sch_33cae01c0fe5
+      panel -> @sch_55bd470a62fe
+  sat_frpm_readiness_by_record_type:object
+    D -> @sch_4f2babf5c13f
+    S -> @sch_4f2babf5c13f
+  schema_state:object
+    county_locale_panel -> @sch_55bd470a62fe
+    districts -> @sch_55bd470a62fe
+    sat -> @sch_55bd470a62fe
+    student_level_demographics -> @sch_55bd470a62fe
+collection district_rollups
+  _id -> @sch_55bd470a62fe
+  assessment_by_record_type:object
+    D:array [missing=64.2%]
+      []:object
+        cds -> @sch_55bd470a62fe
+        county_name -> @sch_55bd470a62fe
+        district_name -> @sch_55bd470a62fe
+        enroll12 -> @sch_33cae01c0fe5
+        readiness:object
+          ge_1500_rate:number [missing=6.98%]
+          num_ge_1500:integer [missing=19.55%]
+        record_type -> @sch_55bd470a62fe
+        school_name -> @sch_e8da5c49f930
+        scores:object
+          math:integer [missing=19.55%]
+          reading:integer [missing=19.55%]
+          score_presence_state -> @sch_55bd470a62fe
+          writing:integer [missing=19.55%]
+        tested -> @sch_33cae01c0fe5
+    S:array [missing=65.5%]
+      []:object
+        cds -> @sch_55bd470a62fe
+        county_name -> @sch_55bd470a62fe
+        district_name -> @sch_55bd470a62fe
+        enroll12 -> @sch_33cae01c0fe5
+        readiness:object
+          ge_1500_rate:number [missing=11.78%]
+          num_ge_1500:integer [missing=31.92%]
+        record_type -> @sch_55bd470a62fe
+        school_name -> @sch_987876124ad8
+        scores:object
+          math:integer [missing=31.92%]
+          reading:integer [missing=31.92%]
+          score_presence_state -> @sch_55bd470a62fe
+          writing:integer [missing=31.92%]
+        tested -> @sch_33cae01c0fe5
+  district_identity:object
+    county -> @sch_55bd470a62fe
+    district -> @sch_55bd470a62fe
+    district_key -> @sch_55bd470a62fe
+    source_state -> @sch_55bd470a62fe
+  equity_by_academic_year:object
+    2014-2015:object [missing=29.2%]
+      enrollment_k12 -> @sch_390c5df8ba28
+      free_meal_count_k12 -> @sch_390c5df8ba28
+      frpm_count_k12 -> @sch_390c5df8ba28
+      frpm_pct_k12 -> @sch_390c5df8ba28
+      presence_state -> @sch_55bd470a62fe
+      school_count -> @sch_33cae01c0fe5
+  panel_views:array
+    []:object
+      metrics_by_grade_span:object
+        1:object [missing=99.26%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_f88a6998757d
+          school_count -> @sch_33cae01c0fe5
+        1-1:object [missing=99.83%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_6b8df98067a2
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_57d41cbce8ce
+          school_count -> @sch_33cae01c0fe5
+        1-10:object [missing=98.96%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        1-12:object [missing=96.45%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=82.35%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_742e9e411876
+          school_count -> @sch_33cae01c0fe5
+        1-2:object [missing=99.14%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        1-3:object [missing=99.48%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_4886615f22b6
+          school_count -> @sch_33cae01c0fe5
+        1-4:object [missing=99.78%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_57d41cbce8ce
+          school_count -> @sch_33cae01c0fe5
+        1-5:object [missing=98.62%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=69.23%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=38.46%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        1-6:object [missing=98.1%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=52.94%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_742e9e411876
+          school_count -> @sch_33cae01c0fe5
+        1-7:object [missing=99.84%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_57d41cbce8ce
+          school_count -> @sch_33cae01c0fe5
+        1-8:object [missing=97.53%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=82.61%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=47.83%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        1-Adult:object [missing=99.62%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_6b8df98067a2
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_57d41cbce8ce
+          school_count -> @sch_33cae01c0fe5
+        10:object [missing=98.78%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=18.18%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        10-11:object [missing=97.95%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        10-12:object [missing=80.28%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=87.31%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=12.69%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        11:object [missing=98.88%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_709e798945a9
+          school_count -> @sch_33cae01c0fe5
+        11-12:object [missing=90.32%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=93.68%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=12.63%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        11-Adult:object [missing=99.7%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        12:object [missing=95.8%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=7.5%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        12-12:object [missing=99.89%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_6b8df98067a2
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        12-Adult:object [missing=99.72%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        2:object [missing=99.75%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_57d41cbce8ce
+          school_count -> @sch_33cae01c0fe5
+        2-10:object [missing=99.09%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_49de10f3c1f3
+          school_count -> @sch_33cae01c0fe5
+        2-12:object [missing=98.57%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_555297911a4c
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=7.14%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        2-3:object [missing=99.47%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_b910082fd983
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=20.0%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        2-4:object [missing=95.0%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_57d41cbce8ce
+          school_count -> @sch_33cae01c0fe5
+        2-5:object [missing=99.11%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_5bbe2a212f8c
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_eda8da141854
+          school_count -> @sch_33cae01c0fe5
+        2-6:object [missing=98.1%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_49fc327a4b00
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_49de10f3c1f3
+          school_count -> @sch_33cae01c0fe5
+        2-7:object [missing=99.78%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_49de10f3c1f3
+          school_count -> @sch_33cae01c0fe5
+        2-8:object [missing=99.15%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_5bbe2a212f8c
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_49de10f3c1f3
+          school_count -> @sch_33cae01c0fe5
+        3:object [missing=99.17%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_eda8da141854
+          school_count -> @sch_33cae01c0fe5
+        3-12:object [missing=98.16%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_de568dcda6be
+          school_count -> @sch_33cae01c0fe5
+        3-13:object [missing=99.58%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_6b8df98067a2
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_57d41cbce8ce
+          school_count -> @sch_33cae01c0fe5
+        3-4:object [missing=99.67%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_513e2960a2ce
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate -> @sch_6c65b4604b23
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        3-5:object [missing=97.04%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_c3dedb7025c9
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_f88a6998757d
+          school_count -> @sch_33cae01c0fe5
+        3-6:object [missing=97.93%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=84.21%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=42.11%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        3-7:object [missing=99.72%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_49de10f3c1f3
+          school_count -> @sch_33cae01c0fe5
+        3-8:object [missing=98.89%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=55.56%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=55.56%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        4:object [missing=99.25%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_49de10f3c1f3
+          school_count -> @sch_33cae01c0fe5
+        4-11:object [missing=99.66%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_d56312471224
+          school_count -> @sch_33cae01c0fe5
+        4-12:object [missing=98.4%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_0ccf56e9cc12
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_beb4c4ad69bc
+          school_count -> @sch_33cae01c0fe5
+        4-5:object [missing=98.2%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=61.11%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=38.89%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        4-6:object [missing=96.88%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_eee272f9de62
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=27.59%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        4-7:object [missing=99.63%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_49de10f3c1f3
+          school_count -> @sch_33cae01c0fe5
+        4-8:object [missing=96.74%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=37.5%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=59.38%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        5:object [missing=99.05%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=44.44%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        5-10:object [missing=99.73%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_6b8df98067a2
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        5-11:object [missing=99.79%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        5-12:object [missing=98.38%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=68.75%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=31.25%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        5-6:object [missing=97.78%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=95.24%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_d56312471224
+          school_count -> @sch_33cae01c0fe5
+        5-7:object [missing=99.71%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_49de10f3c1f3
+          school_count -> @sch_33cae01c0fe5
+        5-8:object [missing=92.64%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=35.71%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=61.43%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        5-9:object [missing=99.18%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        6:object [missing=98.1%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=36.84%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        6-10:object [missing=99.08%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_5bbe2a212f8c
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_beb4c4ad69bc
+          school_count -> @sch_33cae01c0fe5
+        6-11:object [missing=99.36%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_49fc327a4b00
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_de568dcda6be
+          school_count -> @sch_33cae01c0fe5
+        6-12:object [missing=93.57%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=42.19%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=17.19%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        6-6:object [missing=99.78%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_6b8df98067a2
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_57d41cbce8ce
+          school_count -> @sch_33cae01c0fe5
+        6-7:object [missing=98.62%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=46.15%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        6-8:object [missing=71.1%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=18.34%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=39.79%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        6-9:object [missing=98.6%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_555297911a4c
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=21.43%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        7:object [missing=98.72%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_49de10f3c1f3
+          school_count -> @sch_33cae01c0fe5
+        7-10:object [missing=97.76%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=80.95%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=19.05%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        7-11:object [missing=98.73%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=8.33%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        7-12:object [missing=82.78%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=31.98%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=14.53%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        7-8:object [missing=82.48%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=37.71%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=41.71%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        7-9:object [missing=97.77%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_f990b6d678a7
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=9.52%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        8:object [missing=96.83%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=61.29%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        8-10:object [missing=98.82%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_709e798945a9
+          school_count -> @sch_33cae01c0fe5
+        8-11:object [missing=98.45%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_4886615f22b6
+          school_count -> @sch_33cae01c0fe5
+        8-12:object [missing=92.1%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_c0fcb20b88c1
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=26.92%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        8-9:object [missing=98.95%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        9:object [missing=98.67%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_9eab7ebf7c96
+          school_count -> @sch_33cae01c0fe5
+        9-10:object [missing=96.93%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_3e201af8960a
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=23.33%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        9-11:object [missing=96.6%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=94.12%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=14.71%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        9-12:object [missing=62.6%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=20.05%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=20.05%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        9-Adult:object [missing=99.49%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_6dfebe366f91
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_4886615f22b6
+          school_count -> @sch_33cae01c0fe5
+        9-Post Secondary:object [missing=99.42%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_57d41cbce8ce
+          school_count -> @sch_33cae01c0fe5
+        Adult:object [missing=81.3%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=2.14%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        Adult-Adult -> @sch_0ec5c95fc503
+        K:object [missing=94.0%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=38.33%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        K-1:object [missing=96.92%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=68.97%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=34.48%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        K-10:object [missing=99.41%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_d56312471224
+          school_count -> @sch_33cae01c0fe5
+        K-11:object [missing=99.04%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_4716af2f5b15
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_eda8da141854
+          school_count -> @sch_33cae01c0fe5
+        K-12:object [missing=77.38%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=25.66%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=24.78%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        K-2:object [missing=96.07%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=56.76%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=51.35%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        K-3:object [missing=93.42%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=48.44%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=54.69%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        K-4:object [missing=94.74%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=38.0%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=58.0%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        K-5:object [missing=73.2%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=14.93%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=41.04%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        K-6:object [missing=75.6%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=30.33%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=47.13%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        K-7:object [missing=93.35%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=72.73%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=46.97%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        K-8:object [missing=58.02%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=15.99%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=64.92%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        K-9:object [missing=99.42%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_0ccf56e9cc12
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_49de10f3c1f3
+          school_count -> @sch_33cae01c0fe5
+        K-Adult:object [missing=98.68%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_6b8df98067a2
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        K-K:object [missing=99.57%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_6b8df98067a2
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_49de10f3c1f3
+          school_count -> @sch_33cae01c0fe5
+        P:object [missing=90.94%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=41.11%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        P-1:object [missing=99.89%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_6b8df98067a2
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_57d41cbce8ce
+          school_count -> @sch_33cae01c0fe5
+        P-12:object [missing=99.09%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_6b8df98067a2
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_d56312471224
+          school_count -> @sch_33cae01c0fe5
+        P-2:object [missing=99.48%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_6b8df98067a2
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        P-5:object [missing=98.36%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=6.25%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_eda8da141854
+          school_count -> @sch_33cae01c0fe5
+        P-6:object [missing=98.64%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_6b8df98067a2
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=53.85%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        P-7:object [missing=99.8%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_6b8df98067a2
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_57d41cbce8ce
+          school_count -> @sch_33cae01c0fe5
+        P-8:object [missing=98.85%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_6b8df98067a2
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=63.64%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        P-Adult:object [missing=98.77%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm:object
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=10.0%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_ec6126f72b3d
+          school_count -> @sch_33cae01c0fe5
+        P-K:object [missing=99.37%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_4b4c11b8ac4b
+          presence_state -> @sch_55bd470a62fe
+          sat -> @sch_d56312471224
+          school_count -> @sch_33cae01c0fe5
+        P-P -> @sch_0ec5c95fc503
+        Ungraded:object [missing=63.16%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=50.82%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+        unknown_grade_span:object [missing=3.9%]
+          active_school_count -> @sch_33cae01c0fe5
+          frpm -> @sch_66d1b2cfb38d
+          presence_state -> @sch_55bd470a62fe
+          sat:object
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=65.35%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          school_count -> @sch_33cae01c0fe5
+      panel -> @sch_55bd470a62fe
+  program_mix:object
+    charter_count -> @sch_33cae01c0fe5
+    closed_count -> @sch_33cae01c0fe5
+    magnet_count -> @sch_33cae01c0fe5
+    presence_state -> @sch_55bd470a62fe
+    virtual_count -> @sch_33cae01c0fe5
+  schema_state:object
+    frpm -> @sch_55bd470a62fe
+    sat -> @sch_55bd470a62fe
+    schools -> @sch_55bd470a62fe
+    student_level_demographics -> @sch_55bd470a62fe
+  schools_by_grade_span:object
+    1:array [missing=99.26%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm -> @sch_5bbe2a212f8c
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    1-10:array [missing=98.96%]
+      [] -> @sch_4906171c9a02
+    1-12:array [missing=96.87%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm:object
+          enrollment_k12 -> @sch_390c5df8ba28
+          free_meal_count_k12 -> @sch_390c5df8ba28
+          frpm_count_k12 -> @sch_390c5df8ba28
+          frpm_pct_k12:number [missing=29.41%]
+          presence_state -> @sch_55bd470a62fe
+          school_count -> @sch_33cae01c0fe5
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    1-2:array [missing=99.14%]
+      [] -> @sch_4906171c9a02
+    1-3:array [missing=99.48%]
+      [] -> @sch_4906171c9a02
+    1-4:array [missing=99.78%]
+      [] -> @sch_d7d461695065
+    1-5:array [missing=98.72%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm:object
+          enrollment_k12 -> @sch_390c5df8ba28
+          free_meal_count_k12 -> @sch_390c5df8ba28
+          frpm_count_k12 -> @sch_390c5df8ba28
+          frpm_pct_k12:number [missing=35.29%]
+          presence_state -> @sch_55bd470a62fe
+          school_count -> @sch_33cae01c0fe5
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    1-6:array [missing=98.55%]
+      [] -> @sch_a26c5c3f4c5c
+    1-7:array [missing=99.84%]
+      [] -> @sch_4906171c9a02
+    1-8:array [missing=97.64%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm:object
+          enrollment_k12 -> @sch_390c5df8ba28
+          free_meal_count_k12 -> @sch_390c5df8ba28
+          frpm_count_k12 -> @sch_390c5df8ba28
+          frpm_pct_k12:number [missing=31.82%]
+          presence_state -> @sch_55bd470a62fe
+          school_count -> @sch_33cae01c0fe5
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    10:array [missing=98.78%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm -> @sch_c0fcb20b88c1
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    10-11:array [missing=97.95%]
+      [] -> @sch_f843eac2efe3
+    10-12:array [missing=80.88%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm:object
+          enrollment_k12 -> @sch_390c5df8ba28
+          free_meal_count_k12 -> @sch_390c5df8ba28
+          frpm_count_k12 -> @sch_390c5df8ba28
+          frpm_pct_k12:number [missing=23.29%]
+          presence_state -> @sch_55bd470a62fe
+          school_count -> @sch_33cae01c0fe5
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    11:array [missing=98.88%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm -> @sch_49fc327a4b00
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    11-12:array [missing=90.52%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm:object
+          enrollment_k12 -> @sch_390c5df8ba28
+          free_meal_count_k12 -> @sch_390c5df8ba28
+          frpm_count_k12 -> @sch_390c5df8ba28
+          frpm_pct_k12:number [missing=32.69%]
+          presence_state -> @sch_55bd470a62fe
+          school_count -> @sch_33cae01c0fe5
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    11-Adult:array [missing=99.7%]
+      [] -> @sch_4906171c9a02
+    12:array [missing=95.8%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm:object
+          enrollment_k12 -> @sch_390c5df8ba28
+          free_meal_count_k12 -> @sch_390c5df8ba28
+          frpm_count_k12 -> @sch_390c5df8ba28
+          frpm_pct_k12:number [missing=73.47%]
+          presence_state -> @sch_55bd470a62fe
+          school_count -> @sch_33cae01c0fe5
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    12-Adult -> @sch_7f80232fc626
+    2:array [missing=99.75%]
+      [] -> @sch_4906171c9a02
+    2-10:array [missing=99.09%]
+      [] -> @sch_bfe419035bf3
+    2-12:array [missing=98.57%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm -> @sch_5d023fad7d66
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    2-3:array [missing=99.47%]
+      [] -> @sch_529d71a084f1
+    2-4:array [missing=95.0%]
+      [] -> @sch_4906171c9a02
+    2-5:array [missing=99.11%]
+      [] -> @sch_529d71a084f1
+    2-6:array [missing=98.1%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm -> @sch_30b23f0b069e
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    2-7:array [missing=99.78%]
+      [] -> @sch_4906171c9a02
+    2-8:array [missing=99.26%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm -> @sch_f990b6d678a7
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    3:array [missing=99.17%]
+      [] -> @sch_2b0da2d6bbd9
+    3-12:array [missing=98.16%]
+      [] -> @sch_d7d461695065
+    3-4:array [missing=99.67%]
+      [] -> @sch_d7d461695065
+    3-5:array [missing=97.25%]
+      [] -> @sch_2d31b99094b5
+    3-6:array [missing=98.04%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm:object
+          enrollment_k12 -> @sch_390c5df8ba28
+          free_meal_count_k12 -> @sch_390c5df8ba28
+          frpm_count_k12 -> @sch_390c5df8ba28
+          frpm_pct_k12:number [missing=73.68%]
+          presence_state -> @sch_55bd470a62fe
+          school_count -> @sch_33cae01c0fe5
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    3-7 -> @sch_7f80232fc626
+    3-8:array [missing=98.99%]
+      [] -> @sch_3f310dce9cfd
+    4:array [missing=99.25%]
+      [] -> @sch_4906171c9a02
+    4-11:array [missing=99.66%]
+      [] -> @sch_4906171c9a02
+    4-12:array [missing=98.6%]
+      [] -> @sch_7fabcc910e59
+    4-5:array [missing=98.2%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm:object
+          enrollment_k12 -> @sch_390c5df8ba28
+          free_meal_count_k12 -> @sch_390c5df8ba28
+          frpm_count_k12 -> @sch_390c5df8ba28
+          frpm_pct_k12:number [missing=61.9%]
+          presence_state -> @sch_55bd470a62fe
+          school_count -> @sch_33cae01c0fe5
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    4-6:array [missing=97.09%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm -> @sch_eee272f9de62
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    4-7:array [missing=99.63%]
+      [] -> @sch_2d31b99094b5
+    4-8:array [missing=97.36%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm:object
+          enrollment_k12 -> @sch_390c5df8ba28
+          free_meal_count_k12 -> @sch_390c5df8ba28
+          frpm_count_k12 -> @sch_390c5df8ba28
+          frpm_pct_k12:number [missing=36.67%]
+          presence_state -> @sch_55bd470a62fe
+          school_count -> @sch_33cae01c0fe5
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    5:array [missing=99.05%]
+      [] -> @sch_99c018687d7d
+    5-11:array [missing=99.79%]
+      [] -> @sch_bfe419035bf3
+    5-12:array [missing=98.63%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm:object
+          enrollment_k12 -> @sch_390c5df8ba28
+          free_meal_count_k12 -> @sch_390c5df8ba28
+          frpm_count_k12 -> @sch_390c5df8ba28
+          frpm_pct_k12:number [missing=73.33%]
+          presence_state -> @sch_55bd470a62fe
+          school_count -> @sch_33cae01c0fe5
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    5-6:array [missing=97.78%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm:object
+          enrollment_k12 -> @sch_390c5df8ba28
+          free_meal_count_k12 -> @sch_390c5df8ba28
+          frpm_count_k12 -> @sch_390c5df8ba28
+          frpm_pct_k12:number [missing=76.0%]
+          presence_state -> @sch_55bd470a62fe
+          school_count -> @sch_33cae01c0fe5
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    5-7:array [missing=99.71%]
+      [] -> @sch_7fabcc910e59
+    5-8:array [missing=93.17%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm:object
+          enrollment_k12 -> @sch_390c5df8ba28
+          free_meal_count_k12 -> @sch_390c5df8ba28
+          frpm_count_k12 -> @sch_390c5df8ba28
+          frpm_pct_k12:number [missing=23.08%]
+          presence_state -> @sch_55bd470a62fe
+          school_count -> @sch_33cae01c0fe5
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    5-9:array [missing=99.18%]
+      [] -> @sch_4906171c9a02
+    6:array [missing=98.1%]
+      [] -> @sch_99c018687d7d
+    6-10:array [missing=99.43%]
+      [] -> @sch_4906171c9a02
+    6-11:array [missing=99.47%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm -> @sch_654b660f4241
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    6-12:array [missing=95.08%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm:object
+          enrollment_k12 -> @sch_390c5df8ba28
+          free_meal_count_k12 -> @sch_390c5df8ba28
+          frpm_count_k12 -> @sch_390c5df8ba28
+          frpm_pct_k12:number [missing=41.1%]
+          presence_state -> @sch_55bd470a62fe
+          school_count -> @sch_33cae01c0fe5
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    6-7:array [missing=98.62%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm -> @sch_b4868533686c
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    6-8:array [missing=72.07%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm:object
+          enrollment_k12 -> @sch_390c5df8ba28
+          free_meal_count_k12 -> @sch_390c5df8ba28
+          frpm_count_k12 -> @sch_390c5df8ba28
+          frpm_pct_k12:number [missing=18.64%]
+          presence_state -> @sch_55bd470a62fe
+          school_count -> @sch_33cae01c0fe5
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    6-9:array [missing=98.7%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm:object
+          enrollment_k12 -> @sch_390c5df8ba28
+          free_meal_count_k12 -> @sch_390c5df8ba28
+          frpm_count_k12 -> @sch_390c5df8ba28
+          frpm_pct_k12:number [missing=53.33%]
+          presence_state -> @sch_55bd470a62fe
+          school_count -> @sch_33cae01c0fe5
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    7:array [missing=98.72%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm -> @sch_b9d5391e896a
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    7-10:array [missing=97.73%]
+      [] -> @sch_2b0da2d6bbd9
+    7-11:array [missing=98.73%]
+      [] -> @sch_2d31b99094b5
+    7-12:array [missing=86.59%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm:object
+          enrollment_k12 -> @sch_390c5df8ba28
+          free_meal_count_k12 -> @sch_390c5df8ba28
+          frpm_count_k12 -> @sch_390c5df8ba28
+          frpm_pct_k12:number [missing=50.48%]
+          presence_state -> @sch_55bd470a62fe
+          school_count -> @sch_33cae01c0fe5
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    7-8:array [missing=83.28%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm:object
+          enrollment_k12 -> @sch_390c5df8ba28
+          free_meal_count_k12 -> @sch_390c5df8ba28
+          frpm_count_k12 -> @sch_390c5df8ba28
+          frpm_pct_k12:number [missing=27.33%]
+          presence_state -> @sch_55bd470a62fe
+          school_count -> @sch_33cae01c0fe5
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    7-9:array [missing=98.19%]
+      [] -> @sch_f843eac2efe3
+    8:array [missing=96.83%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm:object
+          enrollment_k12 -> @sch_390c5df8ba28
+          free_meal_count_k12 -> @sch_390c5df8ba28
+          frpm_count_k12 -> @sch_390c5df8ba28
+          frpm_pct_k12:number [missing=72.5%]
+          presence_state -> @sch_55bd470a62fe
+          school_count -> @sch_33cae01c0fe5
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    8-10:array [missing=98.82%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm -> @sch_85b8d755f9be
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    8-11:array [missing=98.45%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm -> @sch_4716af2f5b15
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    8-12:array [missing=92.4%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm:object
+          enrollment_k12 -> @sch_390c5df8ba28
+          free_meal_count_k12 -> @sch_390c5df8ba28
+          frpm_count_k12 -> @sch_390c5df8ba28
+          frpm_pct_k12:number [missing=49.11%]
+          presence_state -> @sch_55bd470a62fe
+          school_count -> @sch_33cae01c0fe5
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    8-9:array [missing=98.95%]
+      [] -> @sch_99c018687d7d
+    9:array [missing=98.67%]
+      [] -> @sch_4906171c9a02
+    9-10:array [missing=96.93%]
+      [] -> @sch_d7d461695065
+    9-11:array [missing=96.6%]
+      [] -> @sch_a26c5c3f4c5c
+    9-12:array [missing=63.4%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm:object
+          enrollment_k12 -> @sch_390c5df8ba28
+          free_meal_count_k12 -> @sch_390c5df8ba28
+          frpm_count_k12 -> @sch_390c5df8ba28
+          frpm_pct_k12:number [missing=27.23%]
+          presence_state -> @sch_55bd470a62fe
+          school_count -> @sch_33cae01c0fe5
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    9-Adult:array [missing=99.69%]
+      [] -> @sch_4906171c9a02
+    9-Post Secondary:array [missing=99.42%]
+      [] -> @sch_4906171c9a02
+    Adult:array [missing=81.3%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm:object
+          enrollment_k12 -> @sch_390c5df8ba28
+          free_meal_count_k12 -> @sch_390c5df8ba28
+          frpm_count_k12 -> @sch_390c5df8ba28
+          frpm_pct_k12:number [missing=99.07%]
+          presence_state -> @sch_55bd470a62fe
+          school_count -> @sch_33cae01c0fe5
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    K:array [missing=94.0%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm:object
+          enrollment_k12 -> @sch_390c5df8ba28
+          free_meal_count_k12 -> @sch_390c5df8ba28
+          frpm_count_k12 -> @sch_390c5df8ba28
+          frpm_pct_k12:number [missing=80.52%]
+          presence_state -> @sch_55bd470a62fe
+          school_count -> @sch_33cae01c0fe5
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    K-1:array [missing=97.03%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm:object
+          enrollment_k12 -> @sch_390c5df8ba28
+          free_meal_count_k12 -> @sch_390c5df8ba28
+          frpm_count_k12 -> @sch_390c5df8ba28
+          frpm_pct_k12:number [missing=64.71%]
+          presence_state -> @sch_55bd470a62fe
+          school_count -> @sch_33cae01c0fe5
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    K-10:array [missing=99.41%]
+      [] -> @sch_7fabcc910e59
+    K-11:array [missing=99.16%]
+      [] -> @sch_3f310dce9cfd
+    K-12:array [missing=81.38%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm:object
+          enrollment_k12 -> @sch_390c5df8ba28
+          free_meal_count_k12 -> @sch_390c5df8ba28
+          frpm_count_k12 -> @sch_390c5df8ba28
+          frpm_pct_k12:number [missing=42.81%]
+          presence_state -> @sch_55bd470a62fe
+          school_count -> @sch_33cae01c0fe5
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    K-2:array [missing=96.28%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm:object
+          enrollment_k12 -> @sch_390c5df8ba28
+          free_meal_count_k12 -> @sch_390c5df8ba28
+          frpm_count_k12 -> @sch_390c5df8ba28
+          frpm_pct_k12:number [missing=38.1%]
+          presence_state -> @sch_55bd470a62fe
+          school_count -> @sch_33cae01c0fe5
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    K-3:array [missing=93.83%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm -> @sch_b910082fd983
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    K-4:array [missing=95.16%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm:object
+          enrollment_k12 -> @sch_390c5df8ba28
+          free_meal_count_k12 -> @sch_390c5df8ba28
+          frpm_count_k12 -> @sch_390c5df8ba28
+          frpm_pct_k12:number [missing=22.81%]
+          presence_state -> @sch_55bd470a62fe
+          school_count -> @sch_33cae01c0fe5
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    K-5:array [missing=73.67%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm:object
+          enrollment_k12 -> @sch_390c5df8ba28
+          free_meal_count_k12 -> @sch_390c5df8ba28
+          frpm_count_k12 -> @sch_390c5df8ba28
+          frpm_pct_k12:number [missing=12.09%]
+          presence_state -> @sch_55bd470a62fe
+          school_count -> @sch_33cae01c0fe5
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    K-6:array [missing=76.9%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm:object
+          enrollment_k12 -> @sch_390c5df8ba28
+          free_meal_count_k12 -> @sch_390c5df8ba28
+          frpm_count_k12 -> @sch_390c5df8ba28
+          frpm_pct_k12:number [missing=23.16%]
+          presence_state -> @sch_55bd470a62fe
+          school_count -> @sch_33cae01c0fe5
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    K-7:array [missing=94.56%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm:object
+          enrollment_k12 -> @sch_390c5df8ba28
+          free_meal_count_k12 -> @sch_390c5df8ba28
+          frpm_count_k12 -> @sch_390c5df8ba28
+          frpm_pct_k12:number [missing=29.03%]
+          presence_state -> @sch_55bd470a62fe
+          school_count -> @sch_33cae01c0fe5
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    K-8:array [missing=61.02%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm:object
+          enrollment_k12 -> @sch_390c5df8ba28
+          free_meal_count_k12 -> @sch_390c5df8ba28
+          frpm_count_k12 -> @sch_390c5df8ba28
+          frpm_pct_k12:number [missing=18.89%]
+          presence_state -> @sch_55bd470a62fe
+          school_count -> @sch_33cae01c0fe5
+        program_tags -> @sch_e51b33f821ec
+        school -> @sch_55bd470a62fe
+        status -> @sch_55bd470a62fe
+    K-9:array [missing=99.57%]
+      [] -> @sch_d7d461695065
+    P:array [missing=90.94%]
+      [] -> @sch_4906171c9a02
+    P-1:array [missing=99.89%]
+      [] -> @sch_4906171c9a02
+    P-5:array [missing=99.88%]
+      [] -> @sch_4906171c9a02
+    P-Adult:array [missing=99.86%]
+      [] -> @sch_4906171c9a02
+    P-K:array [missing=99.55%]
+      [] -> @sch_4906171c9a02
+    Ungraded:array [missing=63.16%]
+      [] -> @sch_4906171c9a02
+    unknown_grade_span:array [missing=3.9%]
+      []:object
+        cds_code -> @sch_55bd470a62fe
+        frpm:object
+          enrollment_k12 -> @sch_390c5df8ba28
+          free_meal_count_k12 -> @sch_390c5df8ba28
+          frpm_count_k12 -> @sch_390c5df8ba28
+          frpm_pct_k12:number [missing=96.67%]
+          presence_state -> @sch_55bd470a62fe
+          school_count -> @sch_33cae01c0fe5
+        program_tags:array
+          []:unknown
+        school -> @sch_8738ab7a5560
+        status -> @sch_55bd470a62fe
+collection school_profiles
+  _id -> @sch_55bd470a62fe
+  _provenance:object
+    source_keys:object
+      CDSCode -> @sch_55bd470a62fe
+      county -> @sch_55bd470a62fe
+      district -> @sch_55bd470a62fe
+    source_tables -> @sch_e51b33f821ec
+  assessment_panels:object
+    readiness_summary:object
+      ge_1500 -> @sch_33cae01c0fe5
+      ge_1500_rate:number [missing=90.0%]
+      presence_state -> @sch_55bd470a62fe
+      record_count -> @sch_33cae01c0fe5
+      tested -> @sch_33cae01c0fe5
+    sat_by_record_type:object
+      D:array [missing=97.1%]
+        []:object
+          cds -> @sch_55bd470a62fe
+          county_name -> @sch_55bd470a62fe
+          district_name -> @sch_55bd470a62fe
+          enroll12 -> @sch_33cae01c0fe5
+          readiness:object
+            ge_1500_rate:number [missing=10.71%]
+            num_ge_1500:integer [missing=17.86%]
+          record_type -> @sch_55bd470a62fe
+          school_name -> @sch_e8da5c49f930
+          scores:object
+            math:integer [missing=17.86%]
+            reading:integer [missing=17.86%]
+            score_presence_state -> @sch_55bd470a62fe
+            writing:integer [missing=17.86%]
+          tested -> @sch_33cae01c0fe5
+      S:array [missing=91.09%]
+        []:object
+          cds -> @sch_55bd470a62fe
+          county_name -> @sch_55bd470a62fe
+          district_name -> @sch_55bd470a62fe
+          enroll12 -> @sch_33cae01c0fe5
+          readiness:object
+            ge_1500_rate:number [missing=15.73%]
+            num_ge_1500:integer [missing=35.96%]
+          record_type -> @sch_55bd470a62fe
+          school_name -> @sch_987876124ad8
+          scores:object
+            math:integer [missing=35.96%]
+            reading:integer [missing=35.96%]
+            score_presence_state -> @sch_55bd470a62fe
+            writing:integer [missing=35.96%]
+          tested -> @sch_33cae01c0fe5
+  equity_panels:object
+    frpm_by_academic_year:object
+      2014-2015:object [missing=44.64%]
+        county -> @sch_55bd470a62fe
+        district -> @sch_55bd470a62fe
+        grade_spans:array
+          []:object
+            enrollment:number [missing=0.18%]
+            grade_span -> @sch_55bd470a62fe
+            high_grade -> @sch_55bd470a62fe
+            low_grade -> @sch_55bd470a62fe
+            meal_programs:object
+              free_meal_count:number [missing=1.18%]
+              free_pct:number [missing=1.18%]
+              frpm_count:number [missing=0.9%]
+              frpm_pct:number [missing=0.9%]
+              frpm_presence_state -> @sch_55bd470a62fe
+        presence_state -> @sch_55bd470a62fe
+        school_snapshots:array
+          []:object
+            calpads_certified:boolean
+            district_type -> @sch_55bd470a62fe
+            nslp_provision_status:object
+              presence_state -> @sch_55bd470a62fe
+              value:string [missing=82.82%]
+            school_name -> @sch_55bd470a62fe
+            school_type:string [missing=0.18%]
+    grade_span_history:object
+      K-1:array [missing=99.41%]
+        [] -> @sch_d97de848da24
+      K-11:array [missing=99.72%]
+        []:unknown
+      K-12:array [missing=95.47%]
+        []:object
+          academic_year -> @sch_55bd470a62fe
+          enrollment_k12 -> @sch_390c5df8ba28
+          frpm_pct_k12:number [missing=3.85%]
+          presence_state -> @sch_55bd470a62fe
+          school_name -> @sch_55bd470a62fe
+      K-2:array [missing=99.3%]
+        [] -> @sch_d97de848da24
+      K-3:array [missing=99.51%]
+        [] -> @sch_d97de848da24
+      K-4:array [missing=99.47%]
+        [] -> @sch_d97de848da24
+      K-5:array [missing=83.22%]
+        []:object
+          academic_year -> @sch_55bd470a62fe
+          enrollment_k12 -> @sch_390c5df8ba28
+          frpm_pct_k12:number [missing=1.33%]
+          presence_state -> @sch_55bd470a62fe
+          school_name -> @sch_55bd470a62fe
+      K-6:array [missing=88.08%]
+        [] -> @sch_d97de848da24
+      K-8:array [missing=93.19%]
+        [] -> @sch_d97de848da24
+      P-5 -> @sch_282852d96de5
+      P-6 -> @sch_282852d96de5
+      <GRADE_SPAN#v1>:array [missing=98.86%]
+        []:unknown
+      <GRADE_SPAN#v2>:array [missing=98.1%]
+        [] -> @sch_d97de848da24
+  panel_views:array
+    []:object
+      metrics_by_grade_span:object
+        K-1:object [missing=99.41%]
+          frpm -> @sch_891a4f37c00b
+          panel_presence_state -> @sch_e1df0697d5c6
+          profile_presence_state:string [missing=42.86%]
+          program_tags:array [missing=42.86%]
+            []:string
+          sat -> @sch_74e06ee26118
+          status:string [missing=42.86%]
+        K-11:object [missing=99.72%]
+          frpm:object [missing=50.0%]
+            enrollment_k12 -> @sch_33cae01c0fe5
+            free_meal_count_k12 -> @sch_33cae01c0fe5
+            frpm_count_k12 -> @sch_33cae01c0fe5
+            frpm_pct_k12 -> @sch_8738ab7a5560
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          panel_presence_state -> @sch_e1df0697d5c6
+          profile_presence_state:string [missing=33.33%]
+          program_tags:array [missing=33.33%]
+            []:string
+          sat -> @sch_74e06ee26118
+          status:string [missing=33.33%]
+        K-12:object [missing=96.98%]
+          frpm:object [missing=50.0%]
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=63.33%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          panel_presence_state -> @sch_e1df0697d5c6
+          profile_presence_state:string [missing=49.15%]
+          program_tags:array [missing=49.15%]
+            []:string
+          sat:object [missing=50.0%]
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:number [missing=86.67%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          status:string [missing=49.15%]
+        K-2:object [missing=99.3%]
+          frpm:object [missing=50.0%]
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=25.0%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          panel_presence_state -> @sch_e1df0697d5c6
+          profile_presence_state:string [missing=42.86%]
+          program_tags:array [missing=42.86%]
+            []:string
+          sat -> @sch_74e06ee26118
+          status:string [missing=42.86%]
+        K-3:object [missing=99.39%]
+          frpm:object [missing=50.0%]
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=40.0%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          panel_presence_state -> @sch_e1df0697d5c6
+          profile_presence_state:string [missing=44.44%]
+          program_tags:array [missing=44.44%]
+            []:string
+          sat -> @sch_74e06ee26118
+          status:string [missing=44.44%]
+        K-4:object [missing=99.58%]
+          frpm -> @sch_891a4f37c00b
+          panel_presence_state -> @sch_e1df0697d5c6
+          profile_presence_state:string [missing=42.86%]
+          program_tags:array [missing=42.86%]
+            []:string
+          sat -> @sch_74e06ee26118
+          status:string [missing=42.86%]
+        K-5:object [missing=82.91%]
+          frpm:object [missing=50.0%]
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=9.47%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          panel_presence_state -> @sch_e1df0697d5c6
+          profile_presence_state:string [missing=49.85%]
+          program_tags:array [missing=49.85%]
+            []:string
+          sat -> @sch_74e06ee26118
+          status:string [missing=49.85%]
+        K-6:object [missing=87.27%]
+          frpm:object [missing=50.0%]
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=15.08%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          panel_presence_state -> @sch_e1df0697d5c6
+          profile_presence_state:string [missing=49.8%]
+          program_tags:array [missing=49.8%]
+            []:string
+          sat -> @sch_74e06ee26118
+          status:string [missing=49.8%]
+        K-7:object [missing=99.79%]
+          frpm:object [missing=50.0%]
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12 -> @sch_390c5df8ba28
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          panel_presence_state -> @sch_e1df0697d5c6
+          profile_presence_state:string [missing=33.33%]
+          program_tags:array [missing=33.33%]
+            []:string
+          sat -> @sch_74e06ee26118
+          status:string [missing=33.33%]
+        K-8:object [missing=93.5%]
+          frpm:object [missing=50.0%]
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=21.88%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          panel_presence_state -> @sch_e1df0697d5c6
+          profile_presence_state:string [missing=49.61%]
+          program_tags:array [missing=49.61%]
+            []:string
+          sat -> @sch_74e06ee26118
+          status:string [missing=49.61%]
+        <GRADE_SPAN#v1>:object [missing=98.37%]
+          frpm:object [missing=50.0%]
+            enrollment_k12 -> @sch_390c5df8ba28
+            free_meal_count_k12 -> @sch_390c5df8ba28
+            frpm_count_k12 -> @sch_390c5df8ba28
+            frpm_pct_k12:number [missing=38.88%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          panel_presence_state -> @sch_e1df0697d5c6
+          profile_presence_state:string [missing=36.6%]
+          program_tags:array [missing=36.6%]
+            []:string
+          sat:object [missing=50.0%]
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:null|number [missing=89.93%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          status:string [missing=36.6%]
+        <GRADE_SPAN#v2>:object [missing=98.85%]
+          frpm:object [missing=50.0%]
+            enrollment_k12 -> @sch_33cae01c0fe5
+            free_meal_count_k12 -> @sch_33cae01c0fe5
+            frpm_count_k12 -> @sch_33cae01c0fe5
+            frpm_pct_k12:null [missing=100.0%]
+            presence_state -> @sch_55bd470a62fe
+            school_count -> @sch_33cae01c0fe5
+          panel_presence_state -> @sch_e1df0697d5c6
+          profile_presence_state:string [missing=17.09%]
+          program_tags:array [missing=17.09%]
+            []:string
+          sat:object [missing=50.0%]
+            ge_1500 -> @sch_33cae01c0fe5
+            ge_1500_rate:null [missing=100.0%]
+            presence_state -> @sch_55bd470a62fe
+            record_count -> @sch_33cae01c0fe5
+            tested -> @sch_33cae01c0fe5
+          status:string [missing=17.09%]
+      panel -> @sch_55bd470a62fe
+  schema_state:object
+    external_demographics_table -> @sch_55bd470a62fe
+    frpm_panel -> @sch_55bd470a62fe
+    phone -> @sch_55bd470a62fe
+    sat_panel -> @sch_55bd470a62fe
+    school_name -> @sch_55bd470a62fe
+    website -> @sch_55bd470a62fe
+  school_profile:object
+    district_context:object
+      county -> @sch_55bd470a62fe
+      county_key -> @sch_55bd470a62fe
+      district -> @sch_55bd470a62fe
+      district_key -> @sch_55bd470a62fe
+      doc_code -> @sch_55bd470a62fe
+      doc_type -> @sch_55bd470a62fe
+    grade_span:object
+      instructional_level:object
+        code:string [missing=7.7%]
+        name:string [missing=7.7%]
+        presence_state -> @sch_55bd470a62fe
+      offered:string [missing=21.0%]
+      presence_state -> @sch_55bd470a62fe
+      served:string [missing=32.2%]
+      span_key -> @sch_55bd470a62fe
+    identity:object
+      cds_code -> @sch_55bd470a62fe
+      name -> @sch_987876124ad8
+      nces:object
+        district:object
+          presence_state -> @sch_55bd470a62fe
+          value:string [missing=6.1%]
+        school:object
+          presence_state -> @sch_55bd470a62fe
+          value:string [missing=27.8%]
+      status:object
+        closed_date:object
+          presence_state -> @sch_55bd470a62fe
+          value:string [missing=67.4%]
+        open_date:object
+          presence_state -> @sch_55bd470a62fe
+          value:string [missing=7.7%]
+        type -> @sch_55bd470a62fe
+    locale:object
+      contact:object
+        extension:object
+          presence_state -> @sch_55bd470a62fe
+          value:string [missing=97.1%]
+        phone:object
+          presence_state -> @sch_55bd470a62fe
+          value:string [missing=34.4%]
+        website:object
+          presence_state -> @sch_55bd470a62fe
+          value:string [missing=59.0%]
+      geo:object
+        latitude:number [missing=26.5%]
+        longitude:number [missing=26.5%]
+        presence_state -> @sch_55bd470a62fe
+      mailing_address -> @sch_404e0162cbf6
+      physical_address -> @sch_404e0162cbf6
+    programs:object
+      charter:object
+        flag:boolean
+        funding_type:object
+          presence_state -> @sch_55bd470a62fe
+          value:string [missing=90.7%]
+        number:object
+          presence_state -> @sch_55bd470a62fe
+          value:string [missing=89.6%]
+        presence_state -> @sch_55bd470a62fe
+      educational_option:object
+        code:string [missing=31.4%]
+        name:string [missing=31.4%]
+        presence_state -> @sch_55bd470a62fe
+      magnet:object
+        flag:boolean
+        presence_state -> @sch_55bd470a62fe
+      tags -> @sch_e51b33f821ec
+      virtual:object
+        code:string [missing=39.0%]
+        delivery_mode -> @sch_55bd470a62fe
+        presence_state -> @sch_55bd470a62fe
+definitions subtrees
+  @sch_55bd470a62fe:string
+  @sch_33cae01c0fe5:integer
+  @sch_390c5df8ba28:number
+  @sch_8738ab7a5560:null [missing=100.0%]
+  @sch_66d1b2cfb38d:object
+    enrollment_k12 -> @sch_33cae01c0fe5
+    free_meal_count_k12 -> @sch_33cae01c0fe5
+    frpm_count_k12 -> @sch_33cae01c0fe5
+    frpm_pct_k12 -> @sch_8738ab7a5560
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_ec6126f72b3d:object
+    ge_1500 -> @sch_33cae01c0fe5
+    ge_1500_rate -> @sch_390c5df8ba28
+    presence_state -> @sch_55bd470a62fe
+    record_count -> @sch_33cae01c0fe5
+    tested -> @sch_33cae01c0fe5
+  @sch_6b8df98067a2:object
+    enrollment_k12 -> @sch_390c5df8ba28
+    free_meal_count_k12 -> @sch_390c5df8ba28
+    frpm_count_k12 -> @sch_390c5df8ba28
+    frpm_pct_k12 -> @sch_390c5df8ba28
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_1ffe494d8004:object [missing=66.67%]
+    active_school_count -> @sch_33cae01c0fe5
+    frpm -> @sch_66d1b2cfb38d
+    presence_state -> @sch_55bd470a62fe
+    sat -> @sch_ec6126f72b3d
+    school_count -> @sch_33cae01c0fe5
+  @sch_6dfebe366f91:object
+    enrollment_k12 -> @sch_390c5df8ba28
+    free_meal_count_k12 -> @sch_390c5df8ba28
+    frpm_count_k12 -> @sch_390c5df8ba28
+    frpm_pct_k12:number [missing=60.0%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_0aee9f8ca059:object
+    enrollment_k12 -> @sch_390c5df8ba28
+    free_meal_count_k12 -> @sch_390c5df8ba28
+    frpm_count_k12 -> @sch_390c5df8ba28
+    frpm_pct_k12:number [missing=85.71%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_8d8f1b1277a4:object [missing=87.1%]
+    active_school_count -> @sch_33cae01c0fe5
+    frpm -> @sch_66d1b2cfb38d
+    presence_state -> @sch_55bd470a62fe
+    sat -> @sch_ec6126f72b3d
+    school_count -> @sch_33cae01c0fe5
+  @sch_709e798945a9:object
+    ge_1500 -> @sch_33cae01c0fe5
+    ge_1500_rate:number [missing=9.09%]
+    presence_state -> @sch_55bd470a62fe
+    record_count -> @sch_33cae01c0fe5
+    tested -> @sch_33cae01c0fe5
+  @sch_d332b4f75726:number [missing=50.0%]
+  @sch_c3dedb7025c9:object
+    enrollment_k12 -> @sch_390c5df8ba28
+    free_meal_count_k12 -> @sch_390c5df8ba28
+    frpm_count_k12 -> @sch_390c5df8ba28
+    frpm_pct_k12 -> @sch_d332b4f75726
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_59037c1c964f:object [missing=90.91%]
+    active_school_count -> @sch_33cae01c0fe5
+    frpm -> @sch_6b8df98067a2
+    presence_state -> @sch_55bd470a62fe
+    sat -> @sch_ec6126f72b3d
+    school_count -> @sch_33cae01c0fe5
+  @sch_7745ce59a5f4:object
+    ge_1500 -> @sch_33cae01c0fe5
+    ge_1500_rate:number [missing=4.55%]
+    presence_state -> @sch_55bd470a62fe
+    record_count -> @sch_33cae01c0fe5
+    tested -> @sch_33cae01c0fe5
+  @sch_7edf78d37890:object
+    ge_1500 -> @sch_33cae01c0fe5
+    ge_1500_rate:number [missing=1.75%]
+    presence_state -> @sch_55bd470a62fe
+    record_count -> @sch_33cae01c0fe5
+    tested -> @sch_33cae01c0fe5
+  @sch_b586fbe487bf:object [missing=75.0%]
+    active_school_count -> @sch_33cae01c0fe5
+    frpm -> @sch_66d1b2cfb38d
+    presence_state -> @sch_55bd470a62fe
+    sat -> @sch_ec6126f72b3d
+    school_count -> @sch_33cae01c0fe5
+  @sch_d719e1fe628b:object
+    enrollment_k12 -> @sch_390c5df8ba28
+    free_meal_count_k12 -> @sch_390c5df8ba28
+    frpm_count_k12 -> @sch_390c5df8ba28
+    frpm_pct_k12:number [missing=85.11%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_b0e7d40d132f:object [missing=18.97%]
+    active_school_count -> @sch_33cae01c0fe5
+    frpm -> @sch_d719e1fe628b
+    presence_state -> @sch_55bd470a62fe
+    sat -> @sch_ec6126f72b3d
+    school_count -> @sch_33cae01c0fe5
+  @sch_555297911a4c:object
+    enrollment_k12 -> @sch_390c5df8ba28
+    free_meal_count_k12 -> @sch_390c5df8ba28
+    frpm_count_k12 -> @sch_390c5df8ba28
+    frpm_pct_k12:number [missing=92.86%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_5d023fad7d66:object
+    enrollment_k12 -> @sch_390c5df8ba28
+    free_meal_count_k12 -> @sch_390c5df8ba28
+    frpm_count_k12 -> @sch_390c5df8ba28
+    frpm_pct_k12:number [missing=42.86%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_5bbe2a212f8c:object
+    enrollment_k12 -> @sch_390c5df8ba28
+    free_meal_count_k12 -> @sch_390c5df8ba28
+    frpm_count_k12 -> @sch_390c5df8ba28
+    frpm_pct_k12:number [missing=62.5%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_1f9b404f555e:object
+    enrollment_k12 -> @sch_390c5df8ba28
+    free_meal_count_k12 -> @sch_390c5df8ba28
+    frpm_count_k12 -> @sch_390c5df8ba28
+    frpm_pct_k12:number [missing=88.89%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_99c28a97e3dd:object [missing=93.88%]
+    active_school_count -> @sch_33cae01c0fe5
+    frpm -> @sch_66d1b2cfb38d
+    presence_state -> @sch_55bd470a62fe
+    sat -> @sch_ec6126f72b3d
+    school_count -> @sch_33cae01c0fe5
+  @sch_9eab7ebf7c96:object
+    ge_1500 -> @sch_33cae01c0fe5
+    ge_1500_rate:number [missing=7.69%]
+    presence_state -> @sch_55bd470a62fe
+    record_count -> @sch_33cae01c0fe5
+    tested -> @sch_33cae01c0fe5
+  @sch_a1d8b7aed3be:object
+    enrollment_k12 -> @sch_390c5df8ba28
+    free_meal_count_k12 -> @sch_390c5df8ba28
+    frpm_count_k12 -> @sch_390c5df8ba28
+    frpm_pct_k12:number [missing=71.43%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_30b23f0b069e:object
+    enrollment_k12 -> @sch_390c5df8ba28
+    free_meal_count_k12 -> @sch_390c5df8ba28
+    frpm_count_k12 -> @sch_390c5df8ba28
+    frpm_pct_k12:number [missing=63.16%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_517c67309760:object [missing=94.23%]
+    active_school_count -> @sch_33cae01c0fe5
+    frpm -> @sch_66d1b2cfb38d
+    presence_state -> @sch_55bd470a62fe
+    sat -> @sch_ec6126f72b3d
+    school_count -> @sch_33cae01c0fe5
+  @sch_85b8d755f9be:object
+    enrollment_k12 -> @sch_390c5df8ba28
+    free_meal_count_k12 -> @sch_390c5df8ba28
+    frpm_count_k12 -> @sch_390c5df8ba28
+    frpm_pct_k12:number [missing=63.64%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_b4868533686c:object
+    enrollment_k12 -> @sch_390c5df8ba28
+    free_meal_count_k12 -> @sch_390c5df8ba28
+    frpm_count_k12 -> @sch_390c5df8ba28
+    frpm_pct_k12:number [missing=70.59%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_5268a5188fb6:object [missing=97.22%]
+    active_school_count -> @sch_33cae01c0fe5
+    frpm -> @sch_6b8df98067a2
+    presence_state -> @sch_55bd470a62fe
+    sat -> @sch_ec6126f72b3d
+    school_count -> @sch_33cae01c0fe5
+  @sch_6c65b4604b23:number [missing=66.67%]
+  @sch_513e2960a2ce:object
+    enrollment_k12 -> @sch_390c5df8ba28
+    free_meal_count_k12 -> @sch_390c5df8ba28
+    frpm_count_k12 -> @sch_390c5df8ba28
+    frpm_pct_k12 -> @sch_6c65b4604b23
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_cc7e1bd87d0a:object
+    enrollment_k12 -> @sch_390c5df8ba28
+    free_meal_count_k12 -> @sch_390c5df8ba28
+    frpm_count_k12 -> @sch_390c5df8ba28
+    frpm_pct_k12:number [missing=77.78%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_8d546cdbac0c:object
+    enrollment_k12 -> @sch_390c5df8ba28
+    free_meal_count_k12 -> @sch_390c5df8ba28
+    frpm_count_k12 -> @sch_390c5df8ba28
+    frpm_pct_k12:number [missing=80.0%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_654b660f4241:object
+    enrollment_k12 -> @sch_390c5df8ba28
+    free_meal_count_k12 -> @sch_390c5df8ba28
+    frpm_count_k12 -> @sch_390c5df8ba28
+    frpm_pct_k12:number [missing=16.67%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_b9d5391e896a:object
+    enrollment_k12 -> @sch_390c5df8ba28
+    free_meal_count_k12 -> @sch_390c5df8ba28
+    frpm_count_k12 -> @sch_390c5df8ba28
+    frpm_pct_k12:number [missing=91.67%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_0358eb4d8dd1:object
+    ge_1500 -> @sch_33cae01c0fe5
+    ge_1500_rate:number [missing=1.82%]
+    presence_state -> @sch_55bd470a62fe
+    record_count -> @sch_33cae01c0fe5
+    tested -> @sch_33cae01c0fe5
+  @sch_f990b6d678a7:object
+    enrollment_k12 -> @sch_390c5df8ba28
+    free_meal_count_k12 -> @sch_390c5df8ba28
+    frpm_count_k12 -> @sch_390c5df8ba28
+    frpm_pct_k12:number [missing=57.14%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_77a61397f483:object [missing=88.89%]
+    active_school_count -> @sch_33cae01c0fe5
+    frpm -> @sch_6b8df98067a2
+    presence_state -> @sch_55bd470a62fe
+    sat -> @sch_ec6126f72b3d
+    school_count -> @sch_33cae01c0fe5
+  @sch_3e201af8960a:object
+    enrollment_k12 -> @sch_390c5df8ba28
+    free_meal_count_k12 -> @sch_390c5df8ba28
+    frpm_count_k12 -> @sch_390c5df8ba28
+    frpm_pct_k12:number [missing=93.33%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_563252731767:object
+    ge_1500 -> @sch_33cae01c0fe5
+    ge_1500_rate:number [missing=1.72%]
+    presence_state -> @sch_55bd470a62fe
+    record_count -> @sch_33cae01c0fe5
+    tested -> @sch_33cae01c0fe5
+  @sch_5bfa4ee56faf:number [missing=33.33%]
+  @sch_4b4c11b8ac4b:object
+    enrollment_k12 -> @sch_390c5df8ba28
+    free_meal_count_k12 -> @sch_390c5df8ba28
+    frpm_count_k12 -> @sch_390c5df8ba28
+    frpm_pct_k12 -> @sch_5bfa4ee56faf
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_b910082fd983:object
+    enrollment_k12 -> @sch_390c5df8ba28
+    free_meal_count_k12 -> @sch_390c5df8ba28
+    frpm_count_k12 -> @sch_390c5df8ba28
+    frpm_pct_k12:number [missing=40.0%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_fc957deb7402:object
+    district -> @sch_55bd470a62fe
+    district_key -> @sch_55bd470a62fe
+    ge_1500 -> @sch_33cae01c0fe5
+    presence_state -> @sch_55bd470a62fe
+    tested -> @sch_33cae01c0fe5
+  @sch_4f2babf5c13f:array [missing=1.72%]
+    [] -> @sch_fc957deb7402
+  @sch_e8da5c49f930:object
+    presence_state -> @sch_55bd470a62fe
+    value -> @sch_8738ab7a5560
+  @sch_987876124ad8:object
+    presence_state -> @sch_55bd470a62fe
+    value -> @sch_55bd470a62fe
+  @sch_f88a6998757d:object
+    ge_1500 -> @sch_33cae01c0fe5
+    ge_1500_rate:number [missing=42.86%]
+    presence_state -> @sch_55bd470a62fe
+    record_count -> @sch_33cae01c0fe5
+    tested -> @sch_33cae01c0fe5
+  @sch_57d41cbce8ce:object
+    ge_1500 -> @sch_33cae01c0fe5
+    ge_1500_rate -> @sch_8738ab7a5560
+    presence_state -> @sch_55bd470a62fe
+    record_count -> @sch_33cae01c0fe5
+    tested -> @sch_33cae01c0fe5
+  @sch_742e9e411876:object
+    ge_1500 -> @sch_33cae01c0fe5
+    ge_1500_rate:number [missing=23.53%]
+    presence_state -> @sch_55bd470a62fe
+    record_count -> @sch_33cae01c0fe5
+    tested -> @sch_33cae01c0fe5
+  @sch_4886615f22b6:object
+    ge_1500 -> @sch_33cae01c0fe5
+    ge_1500_rate:number [missing=40.0%]
+    presence_state -> @sch_55bd470a62fe
+    record_count -> @sch_33cae01c0fe5
+    tested -> @sch_33cae01c0fe5
+  @sch_49de10f3c1f3:object
+    ge_1500 -> @sch_33cae01c0fe5
+    ge_1500_rate -> @sch_d332b4f75726
+    presence_state -> @sch_55bd470a62fe
+    record_count -> @sch_33cae01c0fe5
+    tested -> @sch_33cae01c0fe5
+  @sch_eda8da141854:object
+    ge_1500 -> @sch_33cae01c0fe5
+    ge_1500_rate:number [missing=37.5%]
+    presence_state -> @sch_55bd470a62fe
+    record_count -> @sch_33cae01c0fe5
+    tested -> @sch_33cae01c0fe5
+  @sch_49fc327a4b00:object
+    enrollment_k12 -> @sch_390c5df8ba28
+    free_meal_count_k12 -> @sch_390c5df8ba28
+    frpm_count_k12 -> @sch_390c5df8ba28
+    frpm_pct_k12:number [missing=83.33%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_de568dcda6be:object
+    ge_1500 -> @sch_33cae01c0fe5
+    ge_1500_rate:number [missing=16.67%]
+    presence_state -> @sch_55bd470a62fe
+    record_count -> @sch_33cae01c0fe5
+    tested -> @sch_33cae01c0fe5
+  @sch_d56312471224:object
+    ge_1500 -> @sch_33cae01c0fe5
+    ge_1500_rate -> @sch_5bfa4ee56faf
+    presence_state -> @sch_55bd470a62fe
+    record_count -> @sch_33cae01c0fe5
+    tested -> @sch_33cae01c0fe5
+  @sch_0ccf56e9cc12:object
+    enrollment_k12 -> @sch_390c5df8ba28
+    free_meal_count_k12 -> @sch_390c5df8ba28
+    frpm_count_k12 -> @sch_390c5df8ba28
+    frpm_pct_k12:number [missing=75.0%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_beb4c4ad69bc:object
+    ge_1500 -> @sch_33cae01c0fe5
+    ge_1500_rate:number [missing=12.5%]
+    presence_state -> @sch_55bd470a62fe
+    record_count -> @sch_33cae01c0fe5
+    tested -> @sch_33cae01c0fe5
+  @sch_eee272f9de62:object
+    enrollment_k12 -> @sch_390c5df8ba28
+    free_meal_count_k12 -> @sch_390c5df8ba28
+    frpm_count_k12 -> @sch_390c5df8ba28
+    frpm_pct_k12:number [missing=51.72%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_c0fcb20b88c1:object
+    enrollment_k12 -> @sch_390c5df8ba28
+    free_meal_count_k12 -> @sch_390c5df8ba28
+    frpm_count_k12 -> @sch_390c5df8ba28
+    frpm_pct_k12:number [missing=92.31%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_0ec5c95fc503:object [missing=99.79%]
+    active_school_count -> @sch_33cae01c0fe5
+    frpm -> @sch_6b8df98067a2
+    presence_state -> @sch_55bd470a62fe
+    sat -> @sch_ec6126f72b3d
+    school_count -> @sch_33cae01c0fe5
+  @sch_4716af2f5b15:object
+    enrollment_k12 -> @sch_390c5df8ba28
+    free_meal_count_k12 -> @sch_390c5df8ba28
+    frpm_count_k12 -> @sch_390c5df8ba28
+    frpm_pct_k12:number [missing=87.5%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_e51b33f821ec:array
+    []:string
+  @sch_4906171c9a02:object
+    cds_code -> @sch_55bd470a62fe
+    frpm -> @sch_66d1b2cfb38d
+    program_tags -> @sch_e51b33f821ec
+    school -> @sch_55bd470a62fe
+    status -> @sch_55bd470a62fe
+  @sch_d7d461695065:object
+    cds_code -> @sch_55bd470a62fe
+    frpm -> @sch_513e2960a2ce
+    program_tags -> @sch_e51b33f821ec
+    school -> @sch_55bd470a62fe
+    status -> @sch_55bd470a62fe
+  @sch_a26c5c3f4c5c:object
+    cds_code -> @sch_55bd470a62fe
+    frpm -> @sch_6dfebe366f91
+    program_tags -> @sch_e51b33f821ec
+    school -> @sch_55bd470a62fe
+    status -> @sch_55bd470a62fe
+  @sch_c34049098fe6:object
+    enrollment_k12 -> @sch_390c5df8ba28
+    free_meal_count_k12 -> @sch_390c5df8ba28
+    frpm_count_k12 -> @sch_390c5df8ba28
+    frpm_pct_k12:number [missing=65.0%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_f843eac2efe3:object
+    cds_code -> @sch_55bd470a62fe
+    frpm -> @sch_c34049098fe6
+    program_tags -> @sch_e51b33f821ec
+    school -> @sch_55bd470a62fe
+    status -> @sch_55bd470a62fe
+  @sch_7f80232fc626:array [missing=99.72%]
+    [] -> @sch_4906171c9a02
+  @sch_bfe419035bf3:object
+    cds_code -> @sch_55bd470a62fe
+    frpm -> @sch_6b8df98067a2
+    program_tags -> @sch_e51b33f821ec
+    school -> @sch_55bd470a62fe
+    status -> @sch_55bd470a62fe
+  @sch_5deb47930344:object
+    enrollment_k12 -> @sch_390c5df8ba28
+    free_meal_count_k12 -> @sch_390c5df8ba28
+    frpm_count_k12 -> @sch_390c5df8ba28
+    frpm_pct_k12:number [missing=20.0%]
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_529d71a084f1:object
+    cds_code -> @sch_55bd470a62fe
+    frpm -> @sch_5deb47930344
+    program_tags -> @sch_e51b33f821ec
+    school -> @sch_55bd470a62fe
+    status -> @sch_55bd470a62fe
+  @sch_2b0da2d6bbd9:object
+    cds_code -> @sch_55bd470a62fe
+    frpm -> @sch_0ccf56e9cc12
+    program_tags -> @sch_e51b33f821ec
+    school -> @sch_55bd470a62fe
+    status -> @sch_55bd470a62fe
+  @sch_2d31b99094b5:object
+    cds_code -> @sch_55bd470a62fe
+    frpm -> @sch_c3dedb7025c9
+    program_tags -> @sch_e51b33f821ec
+    school -> @sch_55bd470a62fe
+    status -> @sch_55bd470a62fe
+  @sch_3f310dce9cfd:object
+    cds_code -> @sch_55bd470a62fe
+    frpm -> @sch_a1d8b7aed3be
+    program_tags -> @sch_e51b33f821ec
+    school -> @sch_55bd470a62fe
+    status -> @sch_55bd470a62fe
+  @sch_7fabcc910e59:object
+    cds_code -> @sch_55bd470a62fe
+    frpm -> @sch_4b4c11b8ac4b
+    program_tags -> @sch_e51b33f821ec
+    school -> @sch_55bd470a62fe
+    status -> @sch_55bd470a62fe
+  @sch_99c018687d7d:object
+    cds_code -> @sch_55bd470a62fe
+    frpm -> @sch_8d546cdbac0c
+    program_tags -> @sch_e51b33f821ec
+    school -> @sch_55bd470a62fe
+    status -> @sch_55bd470a62fe
+  @sch_d97de848da24:object
+    academic_year -> @sch_55bd470a62fe
+    enrollment_k12 -> @sch_390c5df8ba28
+    frpm_pct_k12 -> @sch_390c5df8ba28
+    presence_state -> @sch_55bd470a62fe
+    school_name -> @sch_55bd470a62fe
+  @sch_282852d96de5:array [missing=99.44%]
+    [] -> @sch_d97de848da24
+  @sch_891a4f37c00b:object [missing=50.0%]
+    enrollment_k12 -> @sch_390c5df8ba28
+    free_meal_count_k12 -> @sch_390c5df8ba28
+    frpm_count_k12 -> @sch_390c5df8ba28
+    frpm_pct_k12 -> @sch_d332b4f75726
+    presence_state -> @sch_55bd470a62fe
+    school_count -> @sch_33cae01c0fe5
+  @sch_e1df0697d5c6:string [missing=50.0%]
+  @sch_74e06ee26118:object [missing=50.0%]
+    ge_1500 -> @sch_33cae01c0fe5
+    ge_1500_rate -> @sch_8738ab7a5560
+    presence_state -> @sch_55bd470a62fe
+    record_count -> @sch_33cae01c0fe5
+    tested -> @sch_33cae01c0fe5
+  @sch_501d9f35034a:string [missing=1.2%]
+  @sch_404e0162cbf6:object
+    city -> @sch_501d9f35034a
+    presence_state -> @sch_55bd470a62fe
+    state -> @sch_501d9f35034a
+    street -> @sch_501d9f35034a
+    street_abbreviation -> @sch_501d9f35034a
+    zip -> @sch_501d9f35034a

@@ -1,0 +1,293 @@
+database formula_1
+profile covering
+collection f1_actor_profiles
+  _id -> @sch_55bd470a62fe
+  career_by_year:object [missing=25.1%]
+    <YYYY#v1>:object [missing=94.42%]
+      finishes_by_position_order:object
+        <INTEGER#v1>:object [missing=71.5%]
+          points -> @sch_390c5df8ba28
+          race_id -> @sch_33cae01c0fe5
+      points -> @sch_390c5df8ba28
+      race_count -> @sch_33cae01c0fe5
+  circuit:object [missing=93.53%]
+    circuit_id -> @sch_33cae01c0fe5
+    country -> @sch_55bd470a62fe
+    location -> @sch_a1fdf9ec43f8
+    name -> @sch_55bd470a62fe
+    ref -> @sch_55bd470a62fe
+    url -> @sch_55bd470a62fe
+  constructor:object [missing=80.9%]
+    constructor_id -> @sch_33cae01c0fe5
+    name -> @sch_55bd470a62fe
+    nationality -> @sch_55bd470a62fe
+    ref -> @sch_55bd470a62fe
+  driver:object [missing=25.1%]
+    code:string [missing=90.52%]
+    dob:object
+      state -> @sch_55bd470a62fe
+      value:string [missing=0.13%]
+    driver_id -> @sch_33cae01c0fe5
+    name -> @sch_cf17110ecfe9
+    nationality -> @sch_55bd470a62fe
+    number:integer [missing=95.99%]
+    ref -> @sch_55bd470a62fe
+  entity_type -> @sch_55bd470a62fe
+  races_by_year:object [missing=93.53%]
+    <YYYY#v1>:array [missing=78.85%]
+      []:object
+        date -> @sch_55bd470a62fe
+        name -> @sch_55bd470a62fe
+        race_id -> @sch_33cae01c0fe5
+        round -> @sch_33cae01c0fe5
+  schema_state:object
+    career_results:string [missing=25.1%]
+    circuit_altitude:string [missing=93.53%]
+    race_history:string [missing=93.53%]
+    season_results:string [missing=80.9%]
+  seasons_by_year:object [missing=80.9%]
+    <YYYY#v1>:object [missing=92.09%]
+      points -> @sch_390c5df8ba28
+      race_count -> @sch_33cae01c0fe5
+collection race_weekends_v2
+  _id -> @sch_55bd470a62fe
+  _provenance:object
+    source_keys:object
+      circuitId -> @sch_33cae01c0fe5
+      raceId -> @sch_33cae01c0fe5
+    source_tables:array
+      []:string
+  calendar:object
+    date -> @sch_55bd470a62fe
+    race_name -> @sch_55bd470a62fe
+    round -> @sch_33cae01c0fe5
+    season_year -> @sch_33cae01c0fe5
+    time:object
+      state -> @sch_55bd470a62fe
+      value:string [missing=75.68%]
+    url -> @sch_55bd470a62fe
+  circuit:object
+    circuit_id -> @sch_33cae01c0fe5
+    country -> @sch_55bd470a62fe
+    location -> @sch_a1fdf9ec43f8
+    name -> @sch_55bd470a62fe
+    ref -> @sch_55bd470a62fe
+    url -> @sch_55bd470a62fe
+  race_id -> @sch_33cae01c0fe5
+  schema_state:object
+    driver_standings -> @sch_55bd470a62fe
+    external_weather_feed -> @sch_55bd470a62fe
+    lap_times -> @sch_55bd470a62fe
+    pit_stops -> @sch_55bd470a62fe
+    qualifying -> @sch_55bd470a62fe
+    race_results -> @sch_55bd470a62fe
+    race_time -> @sch_55bd470a62fe
+  sessions:object
+    qualifying:object
+      elimination_windows:object
+        q1_slowest_five:object
+          entries:array
+            []:object
+              driver:object
+                code:string [missing=22.57%]
+                dob -> @sch_37f76b6d0b43
+                driver_id -> @sch_33cae01c0fe5
+                name -> @sch_cf17110ecfe9
+                nationality -> @sch_55bd470a62fe
+                number:integer [missing=67.46%]
+                ref -> @sch_55bd470a62fe
+              position -> @sch_33cae01c0fe5
+              q1:string [missing=5.64%]
+          schema_state -> @sch_55bd470a62fe
+      entries:array
+        []:object
+          car_number -> @sch_33cae01c0fe5
+          constructor -> @sch_acb14f664dcd
+          driver:object
+            code:string [missing=10.28%]
+            dob -> @sch_37f76b6d0b43
+            driver_id -> @sch_33cae01c0fe5
+            name -> @sch_cf17110ecfe9
+            nationality -> @sch_55bd470a62fe
+            number:integer [missing=42.38%]
+            ref -> @sch_55bd470a62fe
+          position -> @sch_33cae01c0fe5
+          qualify_id -> @sch_33cae01c0fe5
+          times_by_phase:object
+            q1:object
+              state -> @sch_55bd470a62fe
+              value:string [missing=0.31%]
+            q2:object
+              state -> @sch_55bd470a62fe
+              value:string [missing=32.92%]
+            q3:object
+              state -> @sch_55bd470a62fe
+              value:string [missing=34.8%]
+      schema_state -> @sch_55bd470a62fe
+    race:object
+      constructor_points_by_team:object
+        <CATEGORY#v1>:object [missing=93.23%]
+          constructor -> @sch_acb14f664dcd
+          points -> @sch_390c5df8ba28
+          status:object
+            state -> @sch_55bd470a62fe
+            value:null|string [missing=99.99%]
+      entries:array
+        []:object
+          constructor -> @sch_acb14f664dcd
+          driver:object
+            code:string [missing=64.18%]
+            dob -> @sch_37f76b6d0b43
+            driver_id -> @sch_33cae01c0fe5
+            name -> @sch_cf17110ecfe9
+            nationality -> @sch_55bd470a62fe
+            number:integer [missing=80.19%]
+            ref -> @sch_55bd470a62fe
+          finish:object
+            classified_state -> @sch_55bd470a62fe
+            laps_completed -> @sch_33cae01c0fe5
+            points -> @sch_390c5df8ba28
+            position:integer [missing=0.02%]
+            position_order -> @sch_33cae01c0fe5
+            position_text -> @sch_55bd470a62fe
+            status -> @sch_55bd470a62fe
+          grid -> @sch_33cae01c0fe5
+          pace_profile:object
+            laps_by_number:object
+              <INTEGER#v1>:object [missing=69.33%]
+                milliseconds -> @sch_33cae01c0fe5
+                position -> @sch_33cae01c0fe5
+                state -> @sch_55bd470a62fe
+                time -> @sch_55bd470a62fe
+            schema_state:object
+              lap_times -> @sch_55bd470a62fe
+              pit_stops -> @sch_55bd470a62fe
+              sector_splits -> @sch_55bd470a62fe
+          pit_stops:array
+            []:object
+              duration:object
+                milliseconds -> @sch_33cae01c0fe5
+                raw -> @sch_55bd470a62fe
+                state -> @sch_55bd470a62fe
+              lap -> @sch_33cae01c0fe5
+              stop -> @sch_33cae01c0fe5
+              time -> @sch_37f76b6d0b43
+          result_id -> @sch_33cae01c0fe5
+          timing:object
+            fastest_lap:object
+              lap:integer [missing=74.49%]
+              rank:integer [missing=74.37%]
+              speed:string [missing=74.49%]
+              time:string [missing=74.49%]
+            milliseconds:integer [missing=17.07%]
+            total_time:object
+              state -> @sch_55bd470a62fe
+              value:string [missing=17.05%]
+      laps_by_number:object
+        <INTEGER#v1>:object [missing=69.5%]
+          running_order:array
+            []:object
+              constructor:object
+                constructor_id:integer
+                name -> @sch_3b2af616fb4f
+                nationality -> @sch_3b2af616fb4f
+                ref -> @sch_3b2af616fb4f
+              driver:object
+                code:string [missing=11.81%]
+                dob:object
+                  state -> @sch_55bd470a62fe
+                  value -> @sch_55bd470a62fe
+                driver_id -> @sch_33cae01c0fe5
+                name:object
+                  display -> @sch_55bd470a62fe
+                  forename -> @sch_55bd470a62fe
+                  surname -> @sch_55bd470a62fe
+                nationality -> @sch_3b2af616fb4f
+                number:integer [missing=51.73%]
+                ref -> @sch_3b2af616fb4f
+              position -> @sch_33cae01c0fe5
+              timing:object
+                lap_time -> @sch_55bd470a62fe
+                milliseconds -> @sch_33cae01c0fe5
+                time_state -> @sch_55bd470a62fe
+          schema_state -> @sch_55bd470a62fe
+      results_by_status:object
+        <CATEGORY#v1>:object [missing=91.65%]
+          count -> @sch_33cae01c0fe5
+          entries:array
+            []:object
+              constructor -> @sch_acb14f664dcd
+              driver:object
+                code:null|string [missing=71.89%]
+                dob:object
+                  state -> @sch_55bd470a62fe
+                  value:string
+                driver_id -> @sch_33cae01c0fe5
+                name -> @sch_cf17110ecfe9
+                nationality -> @sch_55bd470a62fe
+                number:integer|null [missing=87.75%]
+                ref -> @sch_55bd470a62fe
+              finish:object
+                classified_state -> @sch_55bd470a62fe
+                laps_completed -> @sch_33cae01c0fe5
+                points -> @sch_390c5df8ba28
+                position:integer|null [missing=71.27%]
+                position_order -> @sch_33cae01c0fe5
+                position_text -> @sch_55bd470a62fe
+                status -> @sch_55bd470a62fe
+              result_id -> @sch_33cae01c0fe5
+          laps_total -> @sch_33cae01c0fe5
+          points_total -> @sch_390c5df8ba28
+          schema_state -> @sch_55bd470a62fe
+      schema_state -> @sch_55bd470a62fe
+  standings_after:object
+    constructors_by_position:object
+      <INTEGER#v1>:object [missing=44.43%]
+        constructor -> @sch_acb14f664dcd
+        points -> @sch_390c5df8ba28
+        position_text -> @sch_55bd470a62fe
+        wins -> @sch_33cae01c0fe5
+    drivers_by_position:object
+      <INTEGER#v1>:object [missing=69.66%]
+        driver:object
+          code:null|string [missing=92.76%]
+          dob:object
+            state -> @sch_55bd470a62fe
+            value:string [missing=0.06%]
+          driver_id -> @sch_33cae01c0fe5
+          name -> @sch_cf17110ecfe9
+          nationality -> @sch_55bd470a62fe
+          number:integer|null [missing=96.76%]
+          ref -> @sch_55bd470a62fe
+        points -> @sch_390c5df8ba28
+        position_text -> @sch_55bd470a62fe
+        wins -> @sch_33cae01c0fe5
+definitions subtrees
+  @sch_55bd470a62fe:string
+  @sch_390c5df8ba28:number
+  @sch_33cae01c0fe5:integer
+  @sch_e548cad90ece:object
+    state -> @sch_55bd470a62fe
+    value:null [missing=100.0%]
+  @sch_389158b7d205:object
+    lat -> @sch_390c5df8ba28
+    lng -> @sch_390c5df8ba28
+    state -> @sch_55bd470a62fe
+  @sch_a1fdf9ec43f8:object
+    altitude -> @sch_e548cad90ece
+    city -> @sch_55bd470a62fe
+    coordinates -> @sch_389158b7d205
+    country -> @sch_55bd470a62fe
+  @sch_cf17110ecfe9:object
+    display -> @sch_55bd470a62fe
+    forename -> @sch_55bd470a62fe
+    surname -> @sch_55bd470a62fe
+  @sch_37f76b6d0b43:object
+    state -> @sch_55bd470a62fe
+    value -> @sch_55bd470a62fe
+  @sch_acb14f664dcd:object
+    constructor_id -> @sch_33cae01c0fe5
+    name -> @sch_55bd470a62fe
+    nationality -> @sch_55bd470a62fe
+    ref -> @sch_55bd470a62fe
+  @sch_3b2af616fb4f:string

@@ -1,0 +1,244 @@
+database codebase_community
+profile aggressive
+collection community_threads
+  _id:objectId
+  answers:object
+    items:array
+      []:object
+        accepted_state:string
+        answer_id:integer
+        comments_by_year:object
+          <YYYY#v1>:object [missing=88.42%]
+            count:integer
+            max_score:integer
+            positive_count:integer
+            year:string
+        created_at:string
+        lifecycle:object
+          community_owned_state:string
+          last_activity_at:string
+          last_edit_at:string [missing=62.9%]
+        owner:object
+          display_name:string [missing=0.09%]
+          presence_state:string
+          reputation_bucket:string
+          user_id:integer [missing=1.56%]
+        quality_bucket:string
+        score:integer
+        votes_by_type:object
+          <INTEGER#v1>:object [missing=95.66%]
+            bounty_total:integer
+            count:integer
+            evidence -> @sch_8f690e29ddde
+            first_vote_date:string
+            known_voter_state:string
+            last_vote_date:string
+            vote_type_id:integer
+    summary:object
+      accepted_answer_state:string
+      declared_count:integer
+      materialized_count:integer
+  comments:object
+    by_year:object
+      <YYYY#v1>:object [missing=86.58%]
+        count:integer
+        max_score:integer
+        positive_count:integer
+        year:string
+    highlighted:array
+      []:object
+        author_state:string
+        comment_id:integer
+        created_at:string
+        display_name:string [missing=98.43%]
+        score:integer
+        user_id:integer [missing=1.57%]
+    summary_state:string
+  identity:object
+    accepted_answer_id:integer [missing=66.0%]
+    question_id:integer
+    source_post_type_id:integer
+    thread_id:string
+  link_graph:object
+    accepted_answer_snapshot:object
+      answer_id:integer [missing=66.1%]
+      created_at:string [missing=66.1%]
+      owner_user_id:integer [missing=66.4%]
+      score:integer [missing=66.1%]
+      state:string
+    by_type:object
+      1:array [missing=82.8%]
+        []:object
+          created_at:string
+          related_post_id:integer
+      3:array [missing=97.6%]
+        []:object
+          created_at:string
+          related_post_id:integer
+    state:string
+  observability:object
+    accepted_answer_state:string
+    closed_state:string
+    tag_state:string
+  owner:object
+    display_name:string
+    presence_state:string
+    reputation_bucket:string
+    user_id:integer [missing=1.7%]
+  question:object
+    created_at:string
+    favorite_count:integer
+    last_activity_at:string
+    lifecycle:object
+      closed_at:string [missing=95.9%]
+      community_owned_at:string [missing=99.0%]
+      last_edit_at:string [missing=35.4%]
+      last_editor:object
+        display_name:string [missing=99.1%]
+        presence_state:string
+        user_id:integer [missing=36.2%]
+    post_id:integer
+    score:integer
+    status_bucket:string
+    title:string
+    view_count:integer
+  revision_timeline:object
+    by_year:object
+      <YYYY#v1>:object [missing=78.57%]
+        editor_presence_state:string
+        events:array
+          []:object
+            count:integer
+            history_type_id:integer
+            latest_event_at:string
+        year:string
+    state:string
+  taxonomy:object
+    raw_tags:array
+      []:string
+    tags_by_name:object
+      <CATEGORY#v1>:object [missing=99.19%]
+        declared_count:integer
+        tag_name:string
+        threads:array
+          []:object
+            accepted_answer_state:string
+            question_id:integer
+            status_bucket:string
+            thread_id:string
+            year:string
+        wiki_state:string
+  votes:object
+    by_type:object
+      <INTEGER#v1>:object [missing=96.88%]
+        bounty_total:integer
+        count:integer
+        evidence -> @sch_8f690e29ddde
+        first_vote_date:string
+        known_voter_state:string
+        last_vote_date:string
+        vote_type_id:integer
+    state:string
+collection tag_topic_ecosystems
+  _id:objectId
+  identity:object
+    tag_id:integer
+    tag_name:string
+  threads_by_status_by_year:object
+    accepted_closed:object [missing=80.2%]
+      <YYYY#v1>:object [missing=67.74%]
+        threads -> @sch_77dc08f5b0ec
+    accepted_open:object [missing=9.8%]
+      <YYYY#v1>:object [missing=43.85%]
+        threads -> @sch_77dc08f5b0ec
+    unanswered_closed:object [missing=49.8%]
+      <YYYY#v1>:object [missing=59.17%]
+        threads -> @sch_77dc08f5b0ec
+    unanswered_open:object [missing=3.2%]
+      <YYYY#v1>:object [missing=33.71%]
+        threads -> @sch_77dc08f5b0ec
+  topic:object
+    count_bucket:string
+    declared_count:integer
+    excerpt_state:string
+    wiki_state:string
+  wiki_posts:object
+    excerpt:object
+      last_activity_at:string [missing=42.2%]
+      post_id:integer [missing=42.2%]
+      score:integer [missing=42.2%]
+      state:string
+    wiki:object
+      last_activity_at:string [missing=42.1%]
+      post_id:integer [missing=42.1%]
+      score:integer [missing=42.1%]
+      state:string
+collection user_reputation_profiles
+  _id:objectId
+  activity:object
+    by_year:object
+      <YYYY#v1>:object [missing=84.77%]
+        answer:object [missing=63.3%]
+          count:integer
+          presence_state:string
+          score_total:integer
+        comment:object [missing=35.83%]
+          count:integer
+          presence_state:string
+          score_total:integer
+        other_post:object [missing=90.1%]
+          count:integer
+          presence_state:string
+          score_total:integer
+        question_accepted:object [missing=64.41%]
+          count:integer
+          presence_state:string
+          score_total:integer
+        question_closed:object [missing=93.92%;presence=80.0%]
+          count:integer
+          presence_state:string
+          score_total:integer
+        question_open:object [missing=45.46%]
+          count:integer
+          presence_state:string
+          score_total:integer
+  badge_ecosystem:object
+    by_name:object
+      <CATEGORY#v1>:object [missing=96.9%]
+        badge_name:string
+        count:integer
+        first_awarded_at:string
+        last_awarded_at:string
+    state:string
+  identity:object
+    account_id:integer
+    display_name:string
+    user_id:integer
+  profile:object
+    age:integer [missing=77.9%]
+    age_state:string
+    created_at:string
+    last_access_at:string
+    location:string [missing=69.4%]
+    location_state:string
+  reputation:object
+    bucket:string
+    down_votes:integer
+    score:integer
+    up_votes:integer
+    views:integer
+definitions subtrees
+  @sch_8f690e29ddde:object
+    source:object
+      columns:array
+        []:string
+      table:string
+  @sch_3ed85eda3ab5:object
+    answer_count:integer
+    question_id:integer
+    score:integer
+    status_bucket:string
+    title:string
+    year:string
+  @sch_77dc08f5b0ec:array
+    [] -> @sch_3ed85eda3ab5

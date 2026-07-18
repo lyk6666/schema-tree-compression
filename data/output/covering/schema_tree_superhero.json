@@ -1,0 +1,1418 @@
+{
+  "format": "schema-compression-profiles/covering",
+  "format_version": 1,
+  "profile": "covering",
+  "database_name": "superhero",
+  "source_exact_sha256": "b533b9fdeac9e85a82985af739a1991305a5a87a33ff13221c9506b0ceb2f2b8",
+  "source_canonical_sha256": "e6ed3b8a4b85657cfb0d0a9360a1696d81dd1d5f5df9372d1a2a127da64f87a6",
+  "root": {
+    "collections": {
+      "ability_catalog": {
+        "field_count": 8,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": true,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "attribute": {
+            "missingOrNullPercentage": 95.56,
+            "properties": {
+              "attribute_id": {
+                "$schemaRef": "sch_33cae01c0fe5"
+              },
+              "name": {
+                "$schemaRef": "sch_987876124ad8"
+              }
+            },
+            "type": "object"
+          },
+          "catalog_type": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "heroes_by_alignment": {
+            "missingOrNullPercentage": 3.47,
+            "properties": {
+              "bad": {
+                "missingOrNullPercentage": 15.57,
+                "properties": {
+                  "heroes": {
+                    "$schemaRef": "sch_f050eda04d52"
+                  }
+                },
+                "type": "object"
+              },
+              "good": {
+                "missingOrNullPercentage": 5.99,
+                "properties": {
+                  "heroes": {
+                    "$schemaRef": "sch_f050eda04d52"
+                  }
+                },
+                "type": "object"
+              },
+              "neutral": {
+                "missingOrNullPercentage": 39.52,
+                "properties": {
+                  "heroes": {
+                    "$schemaRef": "sch_f050eda04d52"
+                  }
+                },
+                "type": "object"
+              },
+              "unknown_alignment": {
+                "missingOrNullPercentage": 63.47,
+                "properties": {
+                  "heroes": {
+                    "$schemaRef": "sch_d78feb083e18"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          },
+          "power": {
+            "missingOrNullPercentage": 3.47,
+            "properties": {
+              "family": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "name": {
+                "$schemaRef": "sch_987876124ad8"
+              },
+              "power_id": {
+                "$schemaRef": "sch_33cae01c0fe5"
+              }
+            },
+            "type": "object"
+          },
+          "query_views": {
+            "items": {
+              "properties": {
+                "alignment_members_by_name": {
+                  "missingOrNullPercentage": 0.0,
+                  "properties": {
+                    "bad": {
+                      "missingOrNullPercentage": 15.57,
+                      "properties": {
+                        "hero_count": {
+                          "$schemaRef": "sch_33cae01c0fe5"
+                        },
+                        "heroes": {
+                          "$schemaRef": "sch_f050eda04d52"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "good": {
+                      "missingOrNullPercentage": 5.99,
+                      "properties": {
+                        "hero_count": {
+                          "$schemaRef": "sch_33cae01c0fe5"
+                        },
+                        "heroes": {
+                          "$schemaRef": "sch_f050eda04d52"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "neutral": {
+                      "missingOrNullPercentage": 39.52,
+                      "properties": {
+                        "hero_count": {
+                          "$schemaRef": "sch_33cae01c0fe5"
+                        },
+                        "heroes": {
+                          "$schemaRef": "sch_f050eda04d52"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "unknown_alignment": {
+                      "missingOrNullPercentage": 63.47,
+                      "properties": {
+                        "hero_count": {
+                          "$schemaRef": "sch_33cae01c0fe5"
+                        },
+                        "heroes": {
+                          "$schemaRef": "sch_d78feb083e18"
+                        }
+                      },
+                      "type": "object"
+                    }
+                  },
+                  "type": "object"
+                },
+                "view_id": {
+                  "$schemaRef": "sch_55bd470a62fe"
+                }
+              },
+              "type": "object"
+            },
+            "missingOrNullPercentage": 3.47,
+            "type": "array"
+          },
+          "schema_state": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "catalog_entry": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "hero_memberships": {
+                "missingOrNullPercentage": 3.47,
+                "type": "string"
+              },
+              "hero_values": {
+                "missingOrNullPercentage": 95.56,
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "values_by_bucket": {
+            "missingOrNullPercentage": 95.56,
+            "properties": {
+              "capable": {
+                "$schemaRef": "sch_33906140d18a"
+              },
+              "elite": {
+                "$schemaRef": "sch_33906140d18a"
+              },
+              "legendary": {
+                "$schemaRef": "sch_33906140d18a"
+              },
+              "limited": {
+                "$schemaRef": "sch_33906140d18a"
+              }
+            },
+            "type": "object"
+          }
+        },
+        "total_documents": 173
+      },
+      "alignment_rosters": {
+        "field_count": 5,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": false,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "alignment": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "alignment_id": {
+                "$schemaRef": "sch_33cae01c0fe5"
+              },
+              "name": {
+                "$schemaRef": "sch_987876124ad8"
+              }
+            },
+            "type": "object"
+          },
+          "power_families_by_bucket": {
+            "missingOrNullPercentage": 0.0,
+            "type": "object",
+            "dynamic_key": true,
+            "dynamic_key_format_version": 1,
+            "dynamic_keys": [
+              {
+                "key_pattern": "CATEGORY",
+                "key_regex": "^.+$",
+                "variant_id": "v1",
+                "example_keys": [
+                  "cosmic",
+                  "mobility",
+                  "tactical"
+                ],
+                "observed_key_count": 7,
+                "pattern_coverage_percentage": 100.0,
+                "structural_coverage_percentage": 100.0,
+                "structural_similarity": 1.0,
+                "source_key_hash": "ec05adee6bb47f06ba04163fee7d6ab6d2fbb3e724a5f5fbddb50d674037d5cb",
+                "value_schema": {
+                  "type": "object",
+                  "properties": {
+                    "members": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "full_name_presence_state": {
+                            "$schemaRef": "sch_55bd470a62fe"
+                          },
+                          "hero_id": {
+                            "$schemaRef": "sch_33cae01c0fe5"
+                          },
+                          "hero_name": {
+                            "$schemaRef": "sch_55bd470a62fe"
+                          },
+                          "power_id": {
+                            "$schemaRef": "sch_33cae01c0fe5"
+                          },
+                          "power_name": {
+                            "$schemaRef": "sch_55bd470a62fe"
+                          }
+                        }
+                      },
+                      "missingOrNullPercentage": 0.0
+                    }
+                  },
+                  "missingOrNullPercentage": 0.0
+                }
+              }
+            ]
+          },
+          "publishers_by_name": {
+            "missingOrNullPercentage": 0.0,
+            "type": "object",
+            "dynamic_key": true,
+            "dynamic_key_format_version": 1,
+            "dynamic_keys": [
+              {
+                "key_pattern": "CATEGORY",
+                "key_regex": "^.+$",
+                "variant_id": "v1",
+                "example_keys": [
+                  "abc_studios",
+                  "microsoft",
+                  "wildstorm"
+                ],
+                "observed_key_count": 25,
+                "pattern_coverage_percentage": 100.0,
+                "structural_coverage_percentage": 100.0,
+                "structural_similarity": 1.0,
+                "source_key_hash": "a228695153f041d3db000786fb150f8ee4d11f1d326d5e1cd804d06c2bb463aa",
+                "value_schema": {
+                  "type": "object",
+                  "properties": {
+                    "heroes": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "full_name_presence_state": {
+                            "$schemaRef": "sch_55bd470a62fe"
+                          },
+                          "hero_id": {
+                            "$schemaRef": "sch_33cae01c0fe5"
+                          },
+                          "hero_name": {
+                            "$schemaRef": "sch_55bd470a62fe"
+                          },
+                          "presence_state": {
+                            "$schemaRef": "sch_55bd470a62fe"
+                          },
+                          "publisher_id": {
+                            "$schemaRef": "sch_33cae01c0fe5"
+                          },
+                          "publisher_name": {
+                            "$schemaRef": "sch_55bd470a62fe"
+                          }
+                        }
+                      },
+                      "missingOrNullPercentage": 0.0
+                    }
+                  },
+                  "missingOrNullPercentage": 47.33,
+                  "missingOrNullPercentageRange": [
+                    0.0,
+                    66.67
+                  ]
+                }
+              }
+            ]
+          },
+          "schema_state": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "alignment": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "heroes": {
+                "$schemaRef": "sch_55bd470a62fe"
+              }
+            },
+            "type": "object"
+          }
+        },
+        "total_documents": 4
+      },
+      "hero_dossiers": {
+        "field_count": 9,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": true,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "ability_matrix": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "attribute_presence_state": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "attribute_score_buckets": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "capable": {
+                    "items": {
+                      "$schemaRef": "sch_296f43702e80"
+                    },
+                    "missingOrNullPercentage": 64.75,
+                    "type": "array"
+                  },
+                  "elite": {
+                    "items": {
+                      "$schemaRef": "sch_296f43702e80"
+                    },
+                    "missingOrNullPercentage": 43.39,
+                    "type": "array"
+                  },
+                  "legendary": {
+                    "items": {
+                      "$schemaRef": "sch_296f43702e80"
+                    },
+                    "missingOrNullPercentage": 61.5,
+                    "type": "array"
+                  },
+                  "limited": {
+                    "items": {
+                      "$schemaRef": "sch_296f43702e80"
+                    },
+                    "missingOrNullPercentage": 47.39,
+                    "type": "array"
+                  }
+                },
+                "type": "object"
+              },
+              "attributes_by_name": {
+                "missingOrNullPercentage": 0.0,
+                "type": "object",
+                "dynamic_key": true,
+                "dynamic_key_format_version": 1,
+                "dynamic_keys": [
+                  {
+                    "key_pattern": "CATEGORY",
+                    "key_regex": "^.+$",
+                    "variant_id": "v1",
+                    "example_keys": [
+                      "combat",
+                      "intelligence",
+                      "strength"
+                    ],
+                    "observed_key_count": 6,
+                    "pattern_coverage_percentage": 100.0,
+                    "structural_coverage_percentage": 100.0,
+                    "structural_similarity": 1.0,
+                    "source_key_hash": "c911fae2fd78d552b9641d2d0b66c45d91a514a7b64da94afd4d1d82c656c6df",
+                    "value_schema": {
+                      "type": "object",
+                      "properties": {
+                        "attribute_id": {
+                          "$schemaRef": "sch_33cae01c0fe5"
+                        },
+                        "name": {
+                          "$schemaRef": "sch_55bd470a62fe"
+                        },
+                        "observations": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "hero_id": {
+                                "$schemaRef": "sch_33cae01c0fe5"
+                              },
+                              "presence_state": {
+                                "$schemaRef": "sch_55bd470a62fe"
+                              },
+                              "score": {
+                                "type": "object",
+                                "properties": {
+                                  "band": {
+                                    "$schemaRef": "sch_55bd470a62fe"
+                                  },
+                                  "scale": {
+                                    "$schemaRef": "sch_55bd470a62fe"
+                                  },
+                                  "value": {
+                                    "$schemaRef": "sch_33cae01c0fe5"
+                                  }
+                                },
+                                "missingOrNullPercentage": 0.0
+                              },
+                              "value": {
+                                "$schemaRef": "sch_33cae01c0fe5"
+                              }
+                            }
+                          },
+                          "missingOrNullPercentage": 0.0
+                        }
+                      },
+                      "missingOrNullPercentage": 16.82
+                    }
+                  }
+                ]
+              }
+            },
+            "type": "object"
+          },
+          "appearance": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "appearance_signature": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "color_refs_by_role": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "eye": {
+                    "$schemaRef": "sch_761578077b18"
+                  },
+                  "hair": {
+                    "$schemaRef": "sch_761578077b18"
+                  },
+                  "skin": {
+                    "$schemaRef": "sch_761578077b18"
+                  }
+                },
+                "type": "object"
+              },
+              "gender": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "gender_id": {
+                    "$schemaRef": "sch_33cae01c0fe5"
+                  },
+                  "name": {
+                    "$schemaRef": "sch_987876124ad8"
+                  }
+                },
+                "type": "object"
+              },
+              "race": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "name": {
+                    "missingOrNullPercentage": 0.0,
+                    "properties": {
+                      "presence_state": {
+                        "$schemaRef": "sch_55bd470a62fe"
+                      },
+                      "value": {
+                        "missingOrNullPercentage": 0.53,
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "race_id": {
+                    "missingOrNullPercentage": 0.53,
+                    "type": "integer"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          },
+          "identity": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "hero_id": {
+                "$schemaRef": "sch_33cae01c0fe5"
+              },
+              "record_presence_state": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "source_db": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "source_table": {
+                "$schemaRef": "sch_55bd470a62fe"
+              }
+            },
+            "type": "object"
+          },
+          "powers": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "power_count": {
+                "$schemaRef": "sch_33cae01c0fe5"
+              },
+              "power_presence_state": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "powers_by_family": {
+                "missingOrNullPercentage": 0.0,
+                "type": "object",
+                "dynamic_key": true,
+                "dynamic_key_format_version": 1,
+                "dynamic_keys": [
+                  {
+                    "key_pattern": "CATEGORY",
+                    "key_regex": "^.+$",
+                    "variant_id": "v1",
+                    "example_keys": [
+                      "cosmic",
+                      "mobility",
+                      "tactical"
+                    ],
+                    "observed_key_count": 7,
+                    "pattern_coverage_percentage": 100.0,
+                    "structural_coverage_percentage": 100.0,
+                    "structural_similarity": 1.0,
+                    "source_key_hash": "ec05adee6bb47f06ba04163fee7d6ab6d2fbb3e724a5f5fbddb50d674037d5cb",
+                    "value_schema": {
+                      "$schemaRef": "sch_08b292c7a074"
+                    }
+                  }
+                ]
+              }
+            },
+            "type": "object"
+          },
+          "profile": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "body_scale": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "height_cm": {
+                    "missingOrNullPercentage": 0.0,
+                    "properties": {
+                      "bucket": {
+                        "$schemaRef": "sch_55bd470a62fe"
+                      },
+                      "presence_state": {
+                        "$schemaRef": "sch_55bd470a62fe"
+                      },
+                      "value": {
+                        "missingOrNullPercentage": 7.73,
+                        "type": "integer"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "weight_kg": {
+                    "missingOrNullPercentage": 0.0,
+                    "properties": {
+                      "bucket": {
+                        "$schemaRef": "sch_55bd470a62fe"
+                      },
+                      "presence_state": {
+                        "$schemaRef": "sch_55bd470a62fe"
+                      },
+                      "value": {
+                        "missingOrNullPercentage": 8.53,
+                        "type": "integer"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              },
+              "full_name": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "presence_state": {
+                    "$schemaRef": "sch_55bd470a62fe"
+                  },
+                  "value": {
+                    "missingOrNullPercentage": 16.27,
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "hero_name": {
+                "$schemaRef": "sch_987876124ad8"
+              }
+            },
+            "type": "object"
+          },
+          "query_views": {
+            "items": {
+              "properties": {
+                "attribute_bands_by_name": {
+                  "missingOrNullPercentage": 49.97,
+                  "type": "object",
+                  "dynamic_key": true,
+                  "dynamic_key_format_version": 1,
+                  "dynamic_keys": [
+                    {
+                      "key_pattern": "CATEGORY",
+                      "key_regex": "^.+$",
+                      "variant_id": "v1",
+                      "example_keys": [
+                        "combat",
+                        "intelligence",
+                        "strength"
+                      ],
+                      "observed_key_count": 6,
+                      "pattern_coverage_percentage": 100.0,
+                      "structural_coverage_percentage": 100.0,
+                      "structural_similarity": 1.0,
+                      "source_key_hash": "c911fae2fd78d552b9641d2d0b66c45d91a514a7b64da94afd4d1d82c656c6df",
+                      "value_schema": {
+                        "type": "object",
+                        "properties": {
+                          "band": {
+                            "$schemaRef": "sch_55bd470a62fe"
+                          },
+                          "presence_state": {
+                            "$schemaRef": "sch_55bd470a62fe"
+                          },
+                          "value": {
+                            "$schemaRef": "sch_33cae01c0fe5"
+                          }
+                        },
+                        "missingOrNullPercentage": 16.82
+                      }
+                    }
+                  ]
+                },
+                "power_families_by_bucket": {
+                  "missingOrNullPercentage": 50.0,
+                  "type": "object",
+                  "dynamic_key": true,
+                  "dynamic_key_format_version": 1,
+                  "dynamic_keys": [
+                    {
+                      "key_pattern": "CATEGORY",
+                      "key_regex": "^.+$",
+                      "variant_id": "v1",
+                      "example_keys": [
+                        "cosmic",
+                        "mobility",
+                        "tactical"
+                      ],
+                      "observed_key_count": 7,
+                      "pattern_coverage_percentage": 100.0,
+                      "structural_coverage_percentage": 100.0,
+                      "structural_similarity": 1.0,
+                      "source_key_hash": "ec05adee6bb47f06ba04163fee7d6ab6d2fbb3e724a5f5fbddb50d674037d5cb",
+                      "value_schema": {
+                        "$schemaRef": "sch_08b292c7a074"
+                      }
+                    }
+                  ]
+                },
+                "view_id": {
+                  "$schemaRef": "sch_55bd470a62fe"
+                }
+              },
+              "type": "object"
+            },
+            "missingOrNullPercentage": 0.0,
+            "type": "array"
+          },
+          "schema_state": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "alignment": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "attributes": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "full_name": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "height_cm": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "powers": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "profile": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "publisher": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "weight_kg": {
+                "$schemaRef": "sch_55bd470a62fe"
+              }
+            },
+            "type": "object"
+          },
+          "universe": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "alignment": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "alignment_id": {
+                    "missingOrNullPercentage": 0.8,
+                    "type": "integer"
+                  },
+                  "bucket_key": {
+                    "$schemaRef": "sch_55bd470a62fe"
+                  },
+                  "name": {
+                    "missingOrNullPercentage": 0.0,
+                    "properties": {
+                      "presence_state": {
+                        "$schemaRef": "sch_55bd470a62fe"
+                      },
+                      "value": {
+                        "missingOrNullPercentage": 0.8,
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              },
+              "publisher": {
+                "missingOrNullPercentage": 0.0,
+                "properties": {
+                  "bucket_key": {
+                    "$schemaRef": "sch_55bd470a62fe"
+                  },
+                  "name": {
+                    "missingOrNullPercentage": 0.0,
+                    "properties": {
+                      "presence_state": {
+                        "$schemaRef": "sch_55bd470a62fe"
+                      },
+                      "value": {
+                        "missingOrNullPercentage": 0.4,
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "publisher_id": {
+                    "missingOrNullPercentage": 0.4,
+                    "type": "integer"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          }
+        },
+        "total_documents": 750
+      },
+      "publisher_universes": {
+        "field_count": 6,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": true,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "alignment_buckets_by_name": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "bad": {
+                "missingOrNullPercentage": 52.0,
+                "properties": {
+                  "heroes": {
+                    "$schemaRef": "sch_4a2f1350709e"
+                  }
+                },
+                "type": "object"
+              },
+              "good": {
+                "missingOrNullPercentage": 4.0,
+                "properties": {
+                  "heroes": {
+                    "$schemaRef": "sch_4a2f1350709e"
+                  }
+                },
+                "type": "object"
+              },
+              "neutral": {
+                "missingOrNullPercentage": 86.96,
+                "properties": {
+                  "heroes": {
+                    "$schemaRef": "sch_4a2f1350709e"
+                  }
+                },
+                "type": "object"
+              },
+              "unknown_alignment": {
+                "missingOrNullPercentage": 73.33,
+                "properties": {
+                  "heroes": {
+                    "$schemaRef": "sch_4a2f1350709e"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          },
+          "power_families_by_bucket": {
+            "missingOrNullPercentage": 0.0,
+            "type": "object",
+            "dynamic_key": true,
+            "dynamic_key_format_version": 1,
+            "dynamic_keys": [
+              {
+                "key_pattern": "CATEGORY",
+                "key_regex": "^.+$",
+                "variant_id": "v1",
+                "example_keys": [
+                  "cosmic",
+                  "mobility",
+                  "tactical"
+                ],
+                "observed_key_count": 7,
+                "pattern_coverage_percentage": 100.0,
+                "structural_coverage_percentage": 100.0,
+                "structural_similarity": 1.0,
+                "source_key_hash": "ec05adee6bb47f06ba04163fee7d6ab6d2fbb3e724a5f5fbddb50d674037d5cb",
+                "value_schema": {
+                  "type": "object",
+                  "properties": {
+                    "heroes": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "full_name_presence_state": {
+                            "$schemaRef": "sch_55bd470a62fe"
+                          },
+                          "hero_id": {
+                            "$schemaRef": "sch_33cae01c0fe5"
+                          },
+                          "hero_name": {
+                            "$schemaRef": "sch_55bd470a62fe"
+                          },
+                          "power_id": {
+                            "$schemaRef": "sch_33cae01c0fe5"
+                          },
+                          "power_name": {
+                            "$schemaRef": "sch_55bd470a62fe"
+                          },
+                          "presence_state": {
+                            "$schemaRef": "sch_55bd470a62fe"
+                          }
+                        }
+                      },
+                      "missingOrNullPercentage": 0.0
+                    }
+                  },
+                  "missingOrNullPercentage": 24.0,
+                  "missingOrNullPercentageRange": [
+                    4.0,
+                    44.0
+                  ]
+                }
+              }
+            ]
+          },
+          "publisher": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "hero_count": {
+                "$schemaRef": "sch_33cae01c0fe5"
+              },
+              "name": {
+                "$schemaRef": "sch_987876124ad8"
+              },
+              "publisher_id": {
+                "$schemaRef": "sch_33cae01c0fe5"
+              }
+            },
+            "type": "object"
+          },
+          "query_views": {
+            "items": {
+              "properties": {
+                "alignment_power_matrix_by_alignment": {
+                  "missingOrNullPercentage": 0.0,
+                  "properties": {
+                    "bad": {
+                      "missingOrNullPercentage": 52.0,
+                      "properties": {
+                        "hero_count": {
+                          "$schemaRef": "sch_33cae01c0fe5"
+                        },
+                        "power_families_by_bucket": {
+                          "missingOrNullPercentage": 0.0,
+                          "type": "object",
+                          "dynamic_key": true,
+                          "dynamic_key_format_version": 1,
+                          "dynamic_keys": [
+                            {
+                              "key_pattern": "CATEGORY",
+                              "key_regex": "^.+$",
+                              "variant_id": "v1",
+                              "example_keys": [
+                                "cosmic",
+                                "mobility",
+                                "tactical"
+                              ],
+                              "observed_key_count": 7,
+                              "pattern_coverage_percentage": 100.0,
+                              "structural_coverage_percentage": 100.0,
+                              "structural_similarity": 1.0,
+                              "source_key_hash": "ec05adee6bb47f06ba04163fee7d6ab6d2fbb3e724a5f5fbddb50d674037d5cb",
+                              "value_schema": {
+                                "type": "object",
+                                "properties": {
+                                  "members": {
+                                    "$schemaRef": "sch_6e7cea284a3e"
+                                  }
+                                },
+                                "missingOrNullPercentage": 18.57,
+                                "missingOrNullPercentageRange": [
+                                  0.0,
+                                  33.33
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "good": {
+                      "missingOrNullPercentage": 4.0,
+                      "properties": {
+                        "hero_count": {
+                          "$schemaRef": "sch_33cae01c0fe5"
+                        },
+                        "power_families_by_bucket": {
+                          "missingOrNullPercentage": 0.0,
+                          "type": "object",
+                          "dynamic_key": true,
+                          "dynamic_key_format_version": 1,
+                          "dynamic_keys": [
+                            {
+                              "key_pattern": "CATEGORY",
+                              "key_regex": "^.+$",
+                              "variant_id": "v1",
+                              "example_keys": [
+                                "cosmic",
+                                "mobility",
+                                "tactical"
+                              ],
+                              "observed_key_count": 7,
+                              "pattern_coverage_percentage": 100.0,
+                              "structural_coverage_percentage": 100.0,
+                              "structural_similarity": 1.0,
+                              "source_key_hash": "ec05adee6bb47f06ba04163fee7d6ab6d2fbb3e724a5f5fbddb50d674037d5cb",
+                              "value_schema": {
+                                "type": "object",
+                                "properties": {
+                                  "members": {
+                                    "$schemaRef": "sch_6e7cea284a3e"
+                                  }
+                                },
+                                "missingOrNullPercentage": 27.98,
+                                "missingOrNullPercentageRange": [
+                                  4.17,
+                                  54.17
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "neutral": {
+                      "missingOrNullPercentage": 86.96,
+                      "properties": {
+                        "hero_count": {
+                          "$schemaRef": "sch_33cae01c0fe5"
+                        },
+                        "power_families_by_bucket": {
+                          "missingOrNullPercentage": 0.0,
+                          "type": "object",
+                          "dynamic_key": true,
+                          "dynamic_key_format_version": 1,
+                          "dynamic_keys": [
+                            {
+                              "key_pattern": "CATEGORY",
+                              "key_regex": "^.+$",
+                              "variant_id": "v1",
+                              "example_keys": [
+                                "cosmic",
+                                "mobility",
+                                "tactical"
+                              ],
+                              "observed_key_count": 7,
+                              "pattern_coverage_percentage": 100.0,
+                              "structural_coverage_percentage": 100.0,
+                              "structural_similarity": 1.0,
+                              "source_key_hash": "ec05adee6bb47f06ba04163fee7d6ab6d2fbb3e724a5f5fbddb50d674037d5cb",
+                              "value_schema": {
+                                "type": "object",
+                                "properties": {
+                                  "members": {
+                                    "$schemaRef": "sch_6e7cea284a3e"
+                                  }
+                                },
+                                "missingOrNullPercentage": 0.0
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "unknown_alignment": {
+                      "missingOrNullPercentage": 73.33,
+                      "properties": {
+                        "hero_count": {
+                          "$schemaRef": "sch_33cae01c0fe5"
+                        },
+                        "power_families_by_bucket": {
+                          "missingOrNullPercentage": 0.0,
+                          "type": "object",
+                          "dynamic_key": true,
+                          "dynamic_key_format_version": 1,
+                          "dynamic_keys": [
+                            {
+                              "key_pattern": "CATEGORY",
+                              "key_regex": "^.+$",
+                              "variant_id": "v1",
+                              "example_keys": [
+                                "cosmic",
+                                "mobility",
+                                "tactical"
+                              ],
+                              "observed_key_count": 7,
+                              "pattern_coverage_percentage": 100.0,
+                              "structural_coverage_percentage": 100.0,
+                              "structural_similarity": 1.0,
+                              "source_key_hash": "ec05adee6bb47f06ba04163fee7d6ab6d2fbb3e724a5f5fbddb50d674037d5cb",
+                              "value_schema": {
+                                "type": "object",
+                                "properties": {
+                                  "members": {
+                                    "$schemaRef": "sch_6e7cea284a3e"
+                                  }
+                                },
+                                "missingOrNullPercentage": 32.14,
+                                "missingOrNullPercentageRange": [
+                                  0.0,
+                                  50.0
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      "type": "object"
+                    }
+                  },
+                  "type": "object"
+                },
+                "view_id": {
+                  "$schemaRef": "sch_55bd470a62fe"
+                }
+              },
+              "type": "object"
+            },
+            "missingOrNullPercentage": 0.0,
+            "type": "array"
+          },
+          "schema_state": {
+            "missingOrNullPercentage": 0.0,
+            "properties": {
+              "heroes": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "publisher_name": {
+                "$schemaRef": "sch_55bd470a62fe"
+              },
+              "sample_hero_dossiers": {
+                "$schemaRef": "sch_55bd470a62fe"
+              }
+            },
+            "type": "object"
+          }
+        },
+        "total_documents": 25
+      }
+    },
+    "database_name": "superhero",
+    "total_collections": 4
+  },
+  "definitions": {
+    "subtrees": {
+      "sch_55bd470a62fe": {
+        "missingOrNullPercentage": 0.0,
+        "type": "string"
+      },
+      "sch_33cae01c0fe5": {
+        "missingOrNullPercentage": 0.0,
+        "type": "integer"
+      },
+      "sch_987876124ad8": {
+        "missingOrNullPercentage": 0.0,
+        "properties": {
+          "presence_state": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "value": {
+            "$schemaRef": "sch_55bd470a62fe"
+          }
+        },
+        "type": "object"
+      },
+      "sch_da0fa761d4f9": {
+        "properties": {
+          "alignment": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "full_name_presence_state": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "hero_id": {
+            "$schemaRef": "sch_33cae01c0fe5"
+          },
+          "hero_name": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "presence_state": {
+            "$schemaRef": "sch_55bd470a62fe"
+          }
+        },
+        "type": "object"
+      },
+      "sch_f050eda04d52": {
+        "items": {
+          "$schemaRef": "sch_da0fa761d4f9"
+        },
+        "missingOrNullPercentage": 0.0,
+        "type": "array"
+      },
+      "sch_2f677d042130": {
+        "properties": {
+          "alignment": {
+            "missingOrNullPercentage": 100.0,
+            "type": null
+          },
+          "full_name_presence_state": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "hero_id": {
+            "$schemaRef": "sch_33cae01c0fe5"
+          },
+          "hero_name": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "presence_state": {
+            "$schemaRef": "sch_55bd470a62fe"
+          }
+        },
+        "type": "object"
+      },
+      "sch_d78feb083e18": {
+        "items": {
+          "$schemaRef": "sch_2f677d042130"
+        },
+        "missingOrNullPercentage": 0.0,
+        "type": "array"
+      },
+      "sch_4850b83fa04a": {
+        "properties": {
+          "full_name_presence_state": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "hero_id": {
+            "$schemaRef": "sch_33cae01c0fe5"
+          },
+          "hero_name": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "presence_state": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "value": {
+            "$schemaRef": "sch_33cae01c0fe5"
+          }
+        },
+        "type": "object"
+      },
+      "sch_d57ffc57a6f0": {
+        "items": {
+          "$schemaRef": "sch_4850b83fa04a"
+        },
+        "missingOrNullPercentage": 0.0,
+        "type": "array"
+      },
+      "sch_33906140d18a": {
+        "missingOrNullPercentage": 0.0,
+        "properties": {
+          "heroes": {
+            "$schemaRef": "sch_d57ffc57a6f0"
+          }
+        },
+        "type": "object"
+      },
+      "sch_296f43702e80": {
+        "properties": {
+          "attribute_key": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "attribute_name": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "presence_state": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "value": {
+            "$schemaRef": "sch_33cae01c0fe5"
+          }
+        },
+        "type": "object"
+      },
+      "sch_13e0501d22c9": {
+        "properties": {
+          "colour": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "colour_id": {
+            "$schemaRef": "sch_33cae01c0fe5"
+          },
+          "presence_state": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "source_table": {
+            "$schemaRef": "sch_55bd470a62fe"
+          }
+        },
+        "type": "object"
+      },
+      "sch_436931d89ace": {
+        "items": {
+          "$schemaRef": "sch_13e0501d22c9"
+        },
+        "missingOrNullPercentage": 0.0,
+        "type": "array"
+      },
+      "sch_761578077b18": {
+        "missingOrNullPercentage": 0.0,
+        "properties": {
+          "presence_state": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "states": {
+            "$schemaRef": "sch_436931d89ace"
+          }
+        },
+        "type": "object"
+      },
+      "sch_328130b70518": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "power_id": {
+            "$schemaRef": "sch_33cae01c0fe5"
+          },
+          "presence_state": {
+            "$schemaRef": "sch_55bd470a62fe"
+          }
+        }
+      },
+      "sch_1b84e4c4d0db": {
+        "type": "array",
+        "items": {
+          "$schemaRef": "sch_328130b70518"
+        },
+        "missingOrNullPercentage": 0.0
+      },
+      "sch_08b292c7a074": {
+        "type": "object",
+        "properties": {
+          "power_count": {
+            "$schemaRef": "sch_33cae01c0fe5"
+          },
+          "powers": {
+            "$schemaRef": "sch_1b84e4c4d0db"
+          }
+        },
+        "missingOrNullPercentage": 57.29,
+        "missingOrNullPercentageRange": [
+          26.84,
+          85.25
+        ]
+      },
+      "sch_c449a40fe37a": {
+        "properties": {
+          "full_name_presence_state": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "hero_id": {
+            "$schemaRef": "sch_33cae01c0fe5"
+          },
+          "hero_name": {
+            "$schemaRef": "sch_55bd470a62fe"
+          }
+        },
+        "type": "object"
+      },
+      "sch_4a2f1350709e": {
+        "items": {
+          "$schemaRef": "sch_c449a40fe37a"
+        },
+        "missingOrNullPercentage": 0.0,
+        "type": "array"
+      },
+      "sch_cb02b08935b8": {
+        "type": "object",
+        "properties": {
+          "hero_id": {
+            "$schemaRef": "sch_33cae01c0fe5"
+          },
+          "hero_name": {
+            "$schemaRef": "sch_55bd470a62fe"
+          },
+          "power_id": {
+            "$schemaRef": "sch_33cae01c0fe5"
+          },
+          "power_name": {
+            "$schemaRef": "sch_55bd470a62fe"
+          }
+        }
+      },
+      "sch_6e7cea284a3e": {
+        "type": "array",
+        "items": {
+          "$schemaRef": "sch_cb02b08935b8"
+        },
+        "missingOrNullPercentage": 0.0
+      }
+    }
+  },
+  "validation": {
+    "coverage_passed": true,
+    "coverage_error_count": 0,
+    "coverage_errors": []
+  },
+  "metrics": {
+    "source_compact_bytes": 64660,
+    "output_compact_bytes": 21520,
+    "source_estimated_tokens": 21991,
+    "output_estimated_tokens": 6641,
+    "dynamic_key_groups": 11,
+    "generalized_key_count": 93,
+    "subtree_definitions": 21,
+    "exact_key_groups": 0,
+    "schema_references": 118,
+    "component_references": 0,
+    "template_references": 0,
+    "schema_nodes": 216,
+    "explicit_properties": 166
+  }
+}

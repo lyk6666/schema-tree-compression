@@ -1,0 +1,412 @@
+database debit_card_specializing
+profile covering
+collection fuel_customer_spend_profiles
+  _id -> @sch_55bd470a62fe
+  _provenance:object
+    source_keys:object
+      CustomerID -> @sch_33cae01c0fe5
+    source_tables -> @sch_e51b33f821ec
+  identity:object
+    currency -> @sch_37f76b6d0b43
+    customer_id -> @sch_33cae01c0fe5
+    customer_tags -> @sch_e51b33f821ec
+    segment -> @sch_37f76b6d0b43
+    source_db -> @sch_55bd470a62fe
+  market_context:object
+    merchant_countries_by_country:object
+      CZE:object [missing=98.37%]
+        gross_total -> @sch_390c5df8ba28
+        schema_state -> @sch_55bd470a62fe
+        station_ids:array
+          []:integer
+    station_segments_by_segment:object
+      Discount:object [missing=99.64%]
+        products_by_category:object
+          service -> @sch_18703f5868c1
+        schema_state -> @sch_55bd470a62fe
+        visit_count -> @sch_33cae01c0fe5
+      Noname:object [missing=99.66%]
+        products_by_category:object
+          diesel -> @sch_18703f5868c1
+          petrol -> @sch_230e05b68b6b
+        schema_state -> @sch_55bd470a62fe
+        visit_count -> @sch_33cae01c0fe5
+      Premium:object [missing=98.91%]
+        products_by_category:object
+          diesel:object [missing=37.5%]
+            gross_total -> @sch_390c5df8ba28
+            items -> @sch_c8cdd10174da
+            schema_state -> @sch_55bd470a62fe
+            transaction_count -> @sch_33cae01c0fe5
+          nemrz_kapal_:object [missing=75.0%]
+            gross_total -> @sch_390c5df8ba28
+            items -> @sch_c8cdd10174da
+            schema_state -> @sch_55bd470a62fe
+            transaction_count -> @sch_33cae01c0fe5
+          petrol:object [missing=70.0%]
+            gross_total -> @sch_390c5df8ba28
+            items -> @sch_c8cdd10174da
+            schema_state -> @sch_55bd470a62fe
+            transaction_count -> @sch_33cae01c0fe5
+          service:object [missing=88.89%]
+            gross_total -> @sch_390c5df8ba28
+            items -> @sch_c8cdd10174da
+            schema_state -> @sch_55bd470a62fe
+            transaction_count -> @sch_33cae01c0fe5
+        schema_state -> @sch_55bd470a62fe
+        visit_count -> @sch_33cae01c0fe5
+      Value_for_money:object [missing=99.5%]
+        products_by_category:object
+          diesel:object [missing=50.0%]
+            gross_total -> @sch_390c5df8ba28
+            items -> @sch_c8cdd10174da
+            schema_state -> @sch_55bd470a62fe
+            transaction_count -> @sch_33cae01c0fe5
+          lpg -> @sch_18703f5868c1
+          petrol -> @sch_230e05b68b6b
+        schema_state -> @sch_55bd470a62fe
+        visit_count -> @sch_33cae01c0fe5
+  schema_state:object
+    customer_segment -> @sch_55bd470a62fe
+    external_loyalty_tier -> @sch_55bd470a62fe
+    monthly_consumption -> @sch_55bd470a62fe
+    transaction_events -> @sch_55bd470a62fe
+  spend:object
+    consumption_by_month:object
+      <YYYY-MM#v1>:object [missing=37.47%]
+        consumption_total -> @sch_390c5df8ba28
+        month_number -> @sch_55bd470a62fe
+        periods:array
+          []:object
+            consumption -> @sch_390c5df8ba28
+            consumption_state -> @sch_55bd470a62fe
+            source_period -> @sch_55bd470a62fe
+            trend_context:object
+              has_pos_sample -> @sch_55bd470a62fe
+              period_key -> @sch_55bd470a62fe
+        schema_state -> @sch_55bd470a62fe
+        transaction_amount_total -> @sch_390c5df8ba28
+        transaction_count -> @sch_33cae01c0fe5
+        transaction_gross_total -> @sch_390c5df8ba28
+        year -> @sch_55bd470a62fe
+    consumption_by_year:object
+      2012:object [missing=10.6%]
+        consumption_total -> @sch_390c5df8ba28
+        months -> @sch_c4d639ebf6a9
+        period_count -> @sch_33cae01c0fe5
+        schema_state -> @sch_55bd470a62fe
+      2013:object [missing=12.4%]
+        consumption_total -> @sch_390c5df8ba28
+        months -> @sch_c4d639ebf6a9
+        period_count -> @sch_33cae01c0fe5
+        schema_state -> @sch_55bd470a62fe
+    customer_id -> @sch_33cae01c0fe5
+    total_consumption -> @sch_390c5df8ba28
+  transactions:object
+    basket_by_date:object
+      2012-08-24:object [missing=99.02%]
+        amount_total -> @sch_390c5df8ba28
+        payment_total -> @sch_390c5df8ba28
+        payments -> @sch_3fe7b977fe66
+        schema_state -> @sch_55bd470a62fe
+      2012-08-25:object [missing=98.94%]
+        amount_total -> @sch_390c5df8ba28
+        payment_total -> @sch_390c5df8ba28
+        payments -> @sch_3fe7b977fe66
+        schema_state -> @sch_55bd470a62fe
+    events:array
+      []:object
+        basket:object
+          amount -> @sch_33cae01c0fe5
+          amount_state -> @sch_55bd470a62fe
+          category -> @sch_55bd470a62fe
+          product -> @sch_9b86ef03f181
+          product_id -> @sch_33cae01c0fe5
+        card:object
+          card_id -> @sch_33cae01c0fe5
+          state -> @sch_55bd470a62fe
+        merchant_context:object
+          country_bucket -> @sch_55bd470a62fe
+          segment_bucket -> @sch_55bd470a62fe
+          station -> @sch_f3714d139524
+          station_id -> @sch_33cae01c0fe5
+        occurred_at:object
+          date -> @sch_55bd470a62fe
+          date_state -> @sch_55bd470a62fe
+          month -> @sch_55bd470a62fe
+          time -> @sch_55bd470a62fe
+          time_state -> @sch_55bd470a62fe
+        payment -> @sch_ddeb12266404
+        product_mix_by_category:object
+          <CATEGORY#v1>:object [missing=71.17%]
+            items:array
+              []:object
+                description -> @sch_55bd470a62fe
+                payment:object
+                  amount -> @sch_33cae01c0fe5
+                  gross_value -> @sch_390c5df8ba28
+                  unit_price -> @sch_390c5df8ba28
+                product_id -> @sch_33cae01c0fe5
+            schema_state -> @sch_55bd470a62fe
+        transaction_id -> @sch_33cae01c0fe5
+    schema_state -> @sch_55bd470a62fe
+    station_buckets_by_station_id:object
+      <INTEGER#v1>:object [missing=99.55%]
+        events:array
+          []:object
+            date -> @sch_55bd470a62fe
+            payment -> @sch_ddeb12266404
+            product_category -> @sch_55bd470a62fe
+            transaction_id -> @sch_33cae01c0fe5
+        gross_total -> @sch_390c5df8ba28
+        schema_state -> @sch_55bd470a62fe
+        visit_count -> @sch_33cae01c0fe5
+collection fuel_product_payment_timeline
+  _id -> @sch_55bd470a62fe
+  _provenance:object
+    source_keys:object
+      ProductID -> @sch_33cae01c0fe5
+    source_tables -> @sch_e51b33f821ec
+  identity:object
+    category -> @sch_55bd470a62fe
+    description -> @sch_55bd470a62fe
+    description_state -> @sch_55bd470a62fe
+    product_id -> @sch_33cae01c0fe5
+    source_db -> @sch_55bd470a62fe
+  market_reach:object
+    countries_by_country:object
+      CZE:object [missing=96.01%]
+        gross_total -> @sch_390c5df8ba28
+        schema_state -> @sch_55bd470a62fe
+        station_count -> @sch_33cae01c0fe5
+      SVK:object [missing=98.94%]
+        gross_total -> @sch_390c5df8ba28
+        schema_state -> @sch_55bd470a62fe
+        station_count -> @sch_33cae01c0fe5
+    station_segments_by_segment:object
+      Discount:object [missing=97.47%]
+        schema_state -> @sch_55bd470a62fe
+        station_buckets_by_station_id:object
+          <INTEGER#v1>:array [missing=82.67%]
+            [] -> @sch_56b1995f3d88
+        transaction_count -> @sch_33cae01c0fe5
+      Noname:object [missing=97.68%]
+        schema_state -> @sch_55bd470a62fe
+        station_buckets_by_station_id:object
+          <INTEGER#v1>:array [missing=83.81%]
+            [] -> @sch_56b1995f3d88
+        transaction_count -> @sch_33cae01c0fe5
+      Other:object [missing=99.12%]
+        schema_state -> @sch_55bd470a62fe
+        station_buckets_by_station_id:object
+          <INTEGER#v1>:array [missing=47.56%]
+            [] -> @sch_56b1995f3d88
+        transaction_count -> @sch_33cae01c0fe5
+      Premium:object [missing=95.6%]
+        schema_state -> @sch_55bd470a62fe
+        station_buckets_by_station_id:object
+          1944:array [missing=87.5%]
+            [] -> @sch_56b1995f3d88
+          2074:array [missing=94.12%]
+            [] -> @sch_56b1995f3d88
+          2099:array [missing=90.0%]
+            [] -> @sch_56b1995f3d88
+          <INTEGER#v1>:array [missing=88.68%]
+            [] -> @sch_56b1995f3d88
+        transaction_count -> @sch_33cae01c0fe5
+      Value_for_money:object [missing=97.46%]
+        schema_state -> @sch_55bd470a62fe
+        station_buckets_by_station_id:object
+          <INTEGER#v1>:array [missing=84.3%]
+            [] -> @sch_56b1995f3d88
+        transaction_count -> @sch_33cae01c0fe5
+  payment_timeline:object
+    by_date:object
+      2012-08-23:object [missing=99.29%]
+        payments -> @sch_12ccae70cb4e
+        schema_state -> @sch_55bd470a62fe
+        station_buckets_by_station_id:object
+          <INTEGER#v1>:array [missing=52.38%]
+            [] -> @sch_56b1995f3d88
+      2012-08-24:object [missing=96.13%]
+        payments -> @sch_12ccae70cb4e
+        schema_state -> @sch_55bd470a62fe
+        station_buckets_by_station_id:object
+          2099 -> @sch_e4e202aa4160
+          <INTEGER#v1>:array [missing=87.96%]
+            [] -> @sch_56b1995f3d88
+      2012-08-25:object [missing=95.64%]
+        payments -> @sch_12ccae70cb4e
+        schema_state -> @sch_55bd470a62fe
+        station_buckets_by_station_id:object
+          1944 -> @sch_e4e202aa4160
+          2074:array [missing=94.44%]
+            [] -> @sch_56b1995f3d88
+          2099:array [missing=90.91%]
+            [] -> @sch_56b1995f3d88
+          <INTEGER#v1>:array [missing=89.97%]
+            [] -> @sch_56b1995f3d88
+      2012-08-26:object [missing=98.53%]
+        payments -> @sch_12ccae70cb4e
+        schema_state -> @sch_55bd470a62fe
+        station_buckets_by_station_id:object
+          <INTEGER#v1>:array [missing=76.98%]
+            [] -> @sch_56b1995f3d88
+    by_station_id:object
+      1944:array [missing=99.6%]
+        [] -> @sch_56b1995f3d88
+      2074:array [missing=99.76%]
+        [] -> @sch_56b1995f3d88
+      2099:array [missing=99.64%]
+        [] -> @sch_56b1995f3d88
+      <INTEGER#v1>:array [missing=99.55%]
+        [] -> @sch_56b1995f3d88
+    events:array
+      []:object
+        card_id -> @sch_33cae01c0fe5
+        customer_id -> @sch_33cae01c0fe5
+        date -> @sch_55bd470a62fe
+        payment -> @sch_ddeb12266404
+        station -> @sch_f3714d139524
+        time -> @sch_55bd470a62fe
+        transaction_id -> @sch_33cae01c0fe5
+  schema_state:object
+    description -> @sch_55bd470a62fe
+    external_product_taxonomy -> @sch_55bd470a62fe
+    transactions -> @sch_55bd470a62fe
+collection fuel_station_market_catalog
+  _id -> @sch_55bd470a62fe
+  _provenance:object
+    source_keys:object
+      GasStationID -> @sch_33cae01c0fe5
+    source_tables -> @sch_e51b33f821ec
+  customers_by_segment:object
+    unknown_customer_segment:array
+      []:object
+        customer_id -> @sch_33cae01c0fe5
+        date -> @sch_55bd470a62fe
+        payment -> @sch_1f886565e4c9
+        transaction_id -> @sch_33cae01c0fe5
+  identity:object
+    chain_id -> @sch_33cae01c0fe5
+    chain_state -> @sch_55bd470a62fe
+    source_db -> @sch_55bd470a62fe
+    station_id -> @sch_33cae01c0fe5
+  merchant_dimension:object
+    chain_segment_key -> @sch_55bd470a62fe
+    country -> @sch_55bd470a62fe
+    country_state -> @sch_55bd470a62fe
+    regional_key -> @sch_55bd470a62fe
+    segment -> @sch_55bd470a62fe
+    segment_state -> @sch_55bd470a62fe
+  product_mix_by_category:object
+    <CATEGORY#v1>:object [missing=98.8%]
+      gross_total -> @sch_390c5df8ba28
+      items:array
+        []:object
+          payment -> @sch_1f886565e4c9
+          product -> @sch_9b86ef03f181
+          transaction_id -> @sch_33cae01c0fe5
+      schema_state -> @sch_55bd470a62fe
+      transaction_count -> @sch_33cae01c0fe5
+  schema_state:object
+    chain_id -> @sch_55bd470a62fe
+    external_merchant_rating -> @sch_55bd470a62fe
+    transactions -> @sch_55bd470a62fe
+  transactions_by_date:object
+    2012-08-24:object [missing=97.1%]
+      payments -> @sch_5d042b598d12
+      schema_state -> @sch_55bd470a62fe
+      transaction_count -> @sch_33cae01c0fe5
+    2012-08-25:object [missing=95.9%]
+      payments -> @sch_5d042b598d12
+      schema_state -> @sch_55bd470a62fe
+      transaction_count -> @sch_33cae01c0fe5
+    2012-08-26:object [missing=99.07%]
+      payments -> @sch_5d042b598d12
+      schema_state -> @sch_55bd470a62fe
+      transaction_count -> @sch_33cae01c0fe5
+definitions subtrees
+  @sch_55bd470a62fe:string
+  @sch_33cae01c0fe5:integer
+  @sch_e51b33f821ec:array
+    []:string
+  @sch_37f76b6d0b43:object
+    state -> @sch_55bd470a62fe
+    value -> @sch_55bd470a62fe
+  @sch_390c5df8ba28:number
+  @sch_ddeb12266404:object
+    amount -> @sch_33cae01c0fe5
+    amount_state -> @sch_55bd470a62fe
+    gross_value -> @sch_390c5df8ba28
+    price_state -> @sch_55bd470a62fe
+    unit_price -> @sch_390c5df8ba28
+  @sch_9b86ef03f181:object
+    category -> @sch_55bd470a62fe
+    description -> @sch_55bd470a62fe
+    product_id -> @sch_33cae01c0fe5
+    state -> @sch_55bd470a62fe
+  @sch_a7610d43b315:object
+    payment -> @sch_ddeb12266404
+    product -> @sch_9b86ef03f181
+    transaction_id -> @sch_33cae01c0fe5
+  @sch_c8cdd10174da:array
+    [] -> @sch_a7610d43b315
+  @sch_18703f5868c1:object
+    gross_total -> @sch_390c5df8ba28
+    items -> @sch_c8cdd10174da
+    schema_state -> @sch_55bd470a62fe
+    transaction_count -> @sch_33cae01c0fe5
+  @sch_230e05b68b6b:object [missing=66.67%]
+    gross_total -> @sch_390c5df8ba28
+    items -> @sch_c8cdd10174da
+    schema_state -> @sch_55bd470a62fe
+    transaction_count -> @sch_33cae01c0fe5
+  @sch_fb9ea5a88daa:object
+    consumption -> @sch_390c5df8ba28
+    month -> @sch_55bd470a62fe
+    state -> @sch_55bd470a62fe
+  @sch_c4d639ebf6a9:array
+    [] -> @sch_fb9ea5a88daa
+  @sch_f3714d139524:object
+    chain_id -> @sch_33cae01c0fe5
+    country -> @sch_55bd470a62fe
+    segment -> @sch_55bd470a62fe
+    state -> @sch_55bd470a62fe
+    station_id -> @sch_33cae01c0fe5
+  @sch_16ffeb02c2e1:object
+    payment -> @sch_ddeb12266404
+    product -> @sch_9b86ef03f181
+    station -> @sch_f3714d139524
+    time -> @sch_55bd470a62fe
+    transaction_id -> @sch_33cae01c0fe5
+  @sch_3fe7b977fe66:array
+    [] -> @sch_16ffeb02c2e1
+  @sch_56b1995f3d88:object
+    customer_id -> @sch_33cae01c0fe5
+    date -> @sch_55bd470a62fe
+    payment -> @sch_ddeb12266404
+    station -> @sch_f3714d139524
+    transaction_id -> @sch_33cae01c0fe5
+  @sch_098db70789bc:object
+    customer_id -> @sch_33cae01c0fe5
+    payment -> @sch_ddeb12266404
+    station -> @sch_f3714d139524
+    transaction_id -> @sch_33cae01c0fe5
+  @sch_12ccae70cb4e:array
+    [] -> @sch_098db70789bc
+  @sch_e4e202aa4160:array [missing=88.89%]
+    [] -> @sch_56b1995f3d88
+  @sch_1f886565e4c9:object
+    amount -> @sch_33cae01c0fe5
+    gross_value -> @sch_390c5df8ba28
+    state -> @sch_55bd470a62fe
+    unit_price -> @sch_390c5df8ba28
+  @sch_8c955e1fc305:object
+    card_id -> @sch_33cae01c0fe5
+    customer_id -> @sch_33cae01c0fe5
+    payment -> @sch_1f886565e4c9
+    product -> @sch_9b86ef03f181
+    transaction_id -> @sch_33cae01c0fe5
+  @sch_5d042b598d12:array
+    [] -> @sch_8c955e1fc305

@@ -1,0 +1,544 @@
+{
+  "format": "schema-compression-profiles/aggressive",
+  "format_version": 1,
+  "profile": "aggressive",
+  "database_name": "toxicology",
+  "source_exact_sha256": "47fe655364769b40b93ec2b2e46cf54feacd04578d07a853f3f86345f4f78b9d",
+  "source_covering_sha256": "1500151ce3af634b8cbfe4d5b641182fc2e515d10d8acd0d75ad9cc2fc271c21",
+  "token_budget": 12000,
+  "root": {
+    "collections": {
+      "molecular_components": {
+        "field_count": 6,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": false,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "type": "string"
+          },
+          "atom": {
+            "missingOrNullPercentage": 50.3,
+            "properties": {
+              "atom_id": {
+                "type": "string"
+              },
+              "element": {
+                "type": "string"
+              },
+              "neighbors": {
+                "$schemaRef": "sch_07e10bde873e"
+              },
+              "presence_state": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "bond": {
+            "missingOrNullPercentage": 49.35,
+            "properties": {
+              "bond_id": {
+                "type": "string"
+              },
+              "bond_type": {
+                "type": "string"
+              },
+              "bond_type_presence_state": {
+                "type": "string"
+              },
+              "endpoints": {
+                "$schemaRef": "sch_50f2d6aeba10"
+              }
+            },
+            "type": "object"
+          },
+          "component_type": {
+            "type": "string"
+          },
+          "molecule_id": {
+            "type": "string"
+          },
+          "source_db": {
+            "type": "string"
+          }
+        },
+        "total_documents": 18267
+      },
+      "molecule_graphs": {
+        "field_count": 5,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": true,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "type": "string"
+          },
+          "assay": {
+            "properties": {
+              "label": {
+                "properties": {
+                  "interpretation": {
+                    "type": "string"
+                  },
+                  "presence_state": {
+                    "type": "string"
+                  },
+                  "value": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "supplemental_panel": {
+                "properties": {
+                  "presence_state": {
+                    "type": "string"
+                  },
+                  "reason": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "tags": {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              "views": {
+                "items": {
+                  "properties": {
+                    "assay_id": {
+                      "type": "string"
+                    },
+                    "bonds_by_type": {
+                      "properties": {
+                        "#": {
+                          "items": {
+                            "$schemaRef": "sch_00dfd69d198e"
+                          },
+                          "missingOrNullPercentage": 98.76,
+                          "type": "array"
+                        },
+                        "-": {
+                          "items": {
+                            "$schemaRef": "sch_00dfd69d198e"
+                          },
+                          "missingOrNullPercentage": 0.58,
+                          "type": "array"
+                        },
+                        "=": {
+                          "items": {
+                            "$schemaRef": "sch_00dfd69d198e"
+                          },
+                          "missingOrNullPercentage": 15.16,
+                          "type": "array"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "label_presence_state": {
+                      "type": "string"
+                    },
+                    "outcome_by_label": {
+                      "properties": {
+                        "carcinogenic": {
+                          "missingOrNullPercentage": 55.56,
+                          "properties": {
+                            "presence_state": {
+                              "type": "string"
+                            },
+                            "raw_label": {
+                              "type": "string"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "non_carcinogenic": {
+                          "missingOrNullPercentage": 44.31,
+                          "properties": {
+                            "presence_state": {
+                              "type": "string"
+                            },
+                            "raw_label": {
+                              "type": "string"
+                            }
+                          },
+                          "type": "object"
+                        }
+                      },
+                      "type": "object"
+                    }
+                  },
+                  "type": "object"
+                },
+                "type": "array"
+              }
+            },
+            "type": "object"
+          },
+          "chemistry": {
+            "properties": {
+              "adjacency_by_atom_id": {
+                "dynamic_key": true,
+                "dynamic_key_format_version": 1,
+                "dynamic_keys": [
+                  {
+                    "example_keys": [
+                      "TR000_1"
+                    ],
+                    "key_pattern": "COMPOUND_ID",
+                    "key_regex": "^[A-Za-z][A-Za-z0-9]*[_-]\\d+(?:[_-]\\d+)*$",
+                    "observed_key_count": 9073,
+                    "value_schema": {
+                      "items": {
+                        "properties": {
+                          "bond_context": {
+                            "properties": {
+                              "connection_count": {
+                                "type": "integer"
+                              },
+                              "presence_state": {
+                                "type": "string"
+                              }
+                            },
+                            "type": "object"
+                          },
+                          "bond_id": {
+                            "type": "string"
+                          },
+                          "neighbor": {
+                            "$schemaRef": "sch_0984d427a2c3"
+                          },
+                          "neighbor_atom_id": {
+                            "type": "string"
+                          }
+                        },
+                        "type": "object"
+                      },
+                      "missingOrNullPercentage": 98.09,
+                      "type": "array"
+                    },
+                    "variant_id": "v1"
+                  },
+                  {
+                    "example_keys": [
+                      "TR006_42"
+                    ],
+                    "key_pattern": "COMPOUND_ID",
+                    "key_regex": "^[A-Za-z][A-Za-z0-9]*[_-]\\d+(?:[_-]\\d+)*$",
+                    "observed_key_count": 38,
+                    "value_schema": {
+                      "items": {},
+                      "missingOrNullPercentage": 96.19,
+                      "type": "array"
+                    },
+                    "variant_id": "v2"
+                  }
+                ],
+                "type": "object"
+              },
+              "component_presence": {
+                "properties": {
+                  "atoms": {
+                    "type": "string"
+                  },
+                  "bonds": {
+                    "type": "string"
+                  },
+                  "connected_pairs": {
+                    "type": "string"
+                  },
+                  "label": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "composition": {
+                "properties": {
+                  "atom_total": {
+                    "type": "integer"
+                  },
+                  "bond_total": {
+                    "type": "integer"
+                  },
+                  "bond_type_total": {
+                    "type": "integer"
+                  },
+                  "element_total": {
+                    "type": "integer"
+                  }
+                },
+                "type": "object"
+              },
+              "elements_by_symbol": {
+                "dynamic_key": true,
+                "dynamic_key_format_version": 1,
+                "dynamic_keys": [
+                  {
+                    "example_keys": [
+                      "br"
+                    ],
+                    "key_pattern": "CATEGORY",
+                    "key_regex": "^.+$",
+                    "observed_key_count": 15,
+                    "value_schema": {
+                      "missingOrNullPercentage": 74.1,
+                      "properties": {
+                        "atom_count": {
+                          "type": "integer"
+                        },
+                        "atoms": {
+                          "items": {
+                            "properties": {
+                              "atom_id": {
+                                "type": "string"
+                              },
+                              "element": {
+                                "type": "string"
+                              },
+                              "element_presence_state": {
+                                "type": "string"
+                              },
+                              "neighbors": {
+                                "$schemaRef": "sch_07e10bde873e"
+                              }
+                            },
+                            "type": "object"
+                          },
+                          "type": "array"
+                        },
+                        "presence_state": {
+                          "type": "string"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "variant_id": "v1"
+                  }
+                ],
+                "properties": {
+                  "k": {
+                    "missingOrNullPercentage": 99.64,
+                    "properties": {
+                      "atom_count": {
+                        "type": "integer"
+                      },
+                      "atoms": {
+                        "$schemaRef": "sch_89bd7012d059"
+                      },
+                      "presence_state": {
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "na": {
+                    "missingOrNullPercentage": 94.94,
+                    "properties": {
+                      "atom_count": {
+                        "type": "integer"
+                      },
+                      "atoms": {
+                        "$schemaRef": "sch_89bd7012d059"
+                      },
+                      "presence_state": {
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "zn": {
+                    "missingOrNullPercentage": 99.61,
+                    "properties": {
+                      "atom_count": {
+                        "type": "integer"
+                      },
+                      "atoms": {
+                        "$schemaRef": "sch_89bd7012d059"
+                      },
+                      "presence_state": {
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          },
+          "identity": {
+            "properties": {
+              "label": {
+                "type": "string"
+              },
+              "label_presence_state": {
+                "type": "string"
+              },
+              "molecule_id": {
+                "type": "string"
+              },
+              "source_db": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "provenance": {
+            "properties": {
+              "source_columns": {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              "source_tables": {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              }
+            },
+            "type": "object"
+          }
+        },
+        "total_documents": 343
+      }
+    },
+    "database_name": "toxicology",
+    "total_collections": 2
+  },
+  "definitions": {
+    "subtrees": {
+      "sch_0984d427a2c3": {
+        "properties": {
+          "atom_id": {
+            "type": "string"
+          },
+          "element": {
+            "type": "string"
+          },
+          "element_presence_state": {
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "sch_b5b06f3d1a32": {
+        "properties": {
+          "atom": {
+            "$schemaRef": "sch_0984d427a2c3"
+          },
+          "atom_id": {
+            "type": "string"
+          },
+          "bond_id": {
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "sch_07e10bde873e": {
+        "items": {
+          "$schemaRef": "sch_b5b06f3d1a32"
+        },
+        "type": "array"
+      },
+      "sch_a31babdc1867": {
+        "properties": {
+          "atom": {
+            "$schemaRef": "sch_0984d427a2c3"
+          },
+          "atom_id": {
+            "type": "string"
+          },
+          "paired_atom": {
+            "$schemaRef": "sch_0984d427a2c3"
+          },
+          "paired_atom_id": {
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "sch_50f2d6aeba10": {
+        "items": {
+          "$schemaRef": "sch_a31babdc1867"
+        },
+        "type": "array"
+      },
+      "sch_00dfd69d198e": {
+        "properties": {
+          "bond_id": {
+            "type": "string"
+          },
+          "bond_type": {
+            "type": "string"
+          },
+          "bond_type_presence_state": {
+            "type": "string"
+          },
+          "endpoints": {
+            "$schemaRef": "sch_50f2d6aeba10"
+          }
+        },
+        "type": "object"
+      },
+      "sch_cdbfc9ba3798": {
+        "properties": {
+          "atom_id": {
+            "type": "string"
+          },
+          "element": {
+            "type": "string"
+          },
+          "element_presence_state": {
+            "type": "string"
+          },
+          "neighbors": {
+            "items": {},
+            "type": "array"
+          }
+        },
+        "type": "object"
+      },
+      "sch_89bd7012d059": {
+        "items": {
+          "$schemaRef": "sch_cdbfc9ba3798"
+        },
+        "type": "array"
+      }
+    }
+  },
+  "omissions": {
+    "count": 0,
+    "by_collection": {}
+  },
+  "validation": {
+    "budget_met": true,
+    "output_estimated_tokens": 2592,
+    "token_budget": 12000
+  },
+  "metrics": {
+    "source_covering_compact_bytes": 9244,
+    "output_compact_bytes": 6849,
+    "source_covering_estimated_tokens": 2927,
+    "expanded_covering_estimated_tokens": 4356,
+    "root_estimated_tokens_after_projection": 3306,
+    "output_estimated_tokens": 2592,
+    "omitted_paths": 0,
+    "subtree_definitions": 8,
+    "dynamic_key_groups": 3,
+    "exact_key_groups": 0,
+    "schema_references": 10,
+    "component_references": 0,
+    "template_references": 0,
+    "schema_nodes": 96,
+    "explicit_properties": 73
+  }
+}

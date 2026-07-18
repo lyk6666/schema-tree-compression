@@ -1,0 +1,1478 @@
+database codebase_community
+profile exact
+collection community_threads
+  _id:objectId
+  answers:object
+    items:array
+      []:object
+        accepted_state -> @sch_55bd470a62fe
+        answer_id -> @sch_33cae01c0fe5
+        comments_by_year:object
+          2010:object [missing=94.12%;components=@cmp_9ec2262622aa]
+            count -> @sch_33cae01c0fe5
+            year -> @sch_55bd470a62fe
+          2011:object [missing=90.87%;components=@cmp_9ec2262622aa]
+            count -> @sch_33cae01c0fe5
+            year -> @sch_55bd470a62fe
+          2012:object [missing=87.75%;components=@cmp_9ec2262622aa]
+            count -> @sch_33cae01c0fe5
+            year -> @sch_55bd470a62fe
+          2013:object [missing=84.39%;components=@cmp_9ec2262622aa]
+            count -> @sch_33cae01c0fe5
+            year -> @sch_55bd470a62fe
+          2014:object [missing=84.96%;components=@cmp_9ec2262622aa]
+            count -> @sch_33cae01c0fe5
+            year -> @sch_55bd470a62fe
+        created_at -> @sch_55bd470a62fe
+        lifecycle:object
+          community_owned_state -> @sch_55bd470a62fe
+          last_activity_at -> @sch_55bd470a62fe
+          last_edit_at:string [missing=62.9%]
+        owner:object
+          display_name:string [missing=0.09%]
+          presence_state -> @sch_55bd470a62fe
+          reputation_bucket -> @sch_55bd470a62fe
+          user_id:integer [missing=1.56%]
+        quality_bucket -> @sch_55bd470a62fe
+        score -> @sch_33cae01c0fe5
+        votes_by_type:object
+          1:object [missing=95.61%;components=@cmp_ea85a7691488]
+            count -> @sch_33cae01c0fe5
+          16:object [missing=99.75%;components=@cmp_ea85a7691488]
+            count -> @sch_33cae01c0fe5
+          2:object [missing=83.76%;components=@cmp_ea85a7691488]
+            count -> @sch_33cae01c0fe5
+          3:object [missing=99.53%;components=@cmp_ea85a7691488]
+            count -> @sch_33cae01c0fe5
+          9:object [missing=99.63%;components=@cmp_ea85a7691488]
+            count -> @sch_33cae01c0fe5
+    summary:object
+      accepted_answer_state -> @sch_55bd470a62fe
+      declared_count -> @sch_33cae01c0fe5
+      materialized_count -> @sch_33cae01c0fe5
+  comments:object
+    by_year:object
+      2010:object [missing=96.46%;components=@cmp_9ec2262622aa]
+        count -> @sch_33cae01c0fe5
+        year -> @sch_55bd470a62fe
+      2011:object [missing=91.98%;components=@cmp_9ec2262622aa]
+        count -> @sch_33cae01c0fe5
+        year -> @sch_55bd470a62fe
+      2012:object [missing=85.87%;components=@cmp_9ec2262622aa]
+        count -> @sch_33cae01c0fe5
+        year -> @sch_55bd470a62fe
+      2013:object [missing=80.1%;components=@cmp_9ec2262622aa]
+        count -> @sch_33cae01c0fe5
+        year -> @sch_55bd470a62fe
+      2014:object [missing=78.51%;components=@cmp_9ec2262622aa]
+        count -> @sch_33cae01c0fe5
+        year -> @sch_55bd470a62fe
+    highlighted:array
+      []:object
+        author_state -> @sch_55bd470a62fe
+        comment_id -> @sch_33cae01c0fe5
+        created_at -> @sch_55bd470a62fe
+        display_name:string [missing=98.43%]
+        score -> @sch_33cae01c0fe5
+        user_id:integer [missing=1.57%]
+    summary_state -> @sch_55bd470a62fe
+  identity:object
+    accepted_answer_id:integer [missing=66.0%]
+    question_id -> @sch_33cae01c0fe5
+    source_post_type_id -> @sch_33cae01c0fe5
+    thread_id -> @sch_55bd470a62fe
+  link_graph:object
+    accepted_answer_snapshot:object
+      answer_id:integer [missing=66.1%]
+      created_at:string [missing=66.1%]
+      owner_user_id:integer [missing=66.4%]
+      score:integer [missing=66.1%]
+      state -> @sch_55bd470a62fe
+    by_type:object
+      1:array [missing=82.8%]
+        [] -> @sch_bac831dbb5dc
+      3:array [missing=97.6%]
+        [] -> @sch_bac831dbb5dc
+    state -> @sch_55bd470a62fe
+  observability:object
+    accepted_answer_state -> @sch_55bd470a62fe
+    closed_state -> @sch_55bd470a62fe
+    tag_state -> @sch_55bd470a62fe
+  owner:object
+    display_name -> @sch_55bd470a62fe
+    presence_state -> @sch_55bd470a62fe
+    reputation_bucket -> @sch_55bd470a62fe
+    user_id:integer [missing=1.7%]
+  question:object
+    created_at -> @sch_55bd470a62fe
+    favorite_count -> @sch_33cae01c0fe5
+    last_activity_at -> @sch_55bd470a62fe
+    lifecycle:object
+      closed_at:string [missing=95.9%]
+      community_owned_at:string [missing=99.0%]
+      last_edit_at:string [missing=35.4%]
+      last_editor:object
+        display_name:string [missing=99.1%]
+        presence_state -> @sch_55bd470a62fe
+        user_id:integer [missing=36.2%]
+    post_id -> @sch_33cae01c0fe5
+    score -> @sch_33cae01c0fe5
+    status_bucket -> @sch_55bd470a62fe
+    title -> @sch_55bd470a62fe
+    view_count -> @sch_33cae01c0fe5
+  revision_timeline:object
+    by_year:object
+      2010:object [missing=94.15%;components=@cmp_2444439081f4]
+        year -> @sch_55bd470a62fe
+      2011:object [missing=87.96%;components=@cmp_2444439081f4]
+        year -> @sch_55bd470a62fe
+      2012:object [missing=78.66%;components=@cmp_2444439081f4]
+        year -> @sch_55bd470a62fe
+      2013:object [missing=68.2%;components=@cmp_2444439081f4]
+        year -> @sch_55bd470a62fe
+      2014:object [missing=63.86%;components=@cmp_2444439081f4]
+        year -> @sch_55bd470a62fe
+    state -> @sch_55bd470a62fe
+  taxonomy:object
+    raw_tags:array
+      []:string
+    tags_by_name:object
+      ancova -> @sch_382ea06ff411
+      anova -> @sch_b1125e7ad949
+      arima -> @sch_465f98e2d101
+      arma -> @sch_8ce0b20652ee
+      assumptions -> @sch_f6627557b301
+      autocorrelation -> @sch_53ca26db6531
+      autoregressive -> @sch_041bf48410fa
+      average:object [missing=99.27%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      basic-concepts -> @sch_9c5c43aac7ed
+      bayesian:object [missing=96.8%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      bias -> @sch_4bf33f0b3467
+      bic -> @sch_7fde26246d4d
+      binary-data:object [missing=95.0%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      binomial -> @sch_4645ee2481b4
+      biostatistics -> @sch_c05bd7cdca99
+      boosting -> @sch_57049eaf6165
+      bootstrap -> @sch_7fde26246d4d
+      cart -> @sch_bcda7c6d8373
+      categorical-data -> @sch_1bcac1558b87
+      causal-inference -> @sch_abf4355714fe
+      cdf:object [missing=99.12%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      chi-squared:object [missing=97.83%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      classification -> @sch_b1125e7ad949
+      classification-tree -> @sch_382ea06ff411
+      climate -> @sch_515c1ee61577
+      clustering:object [missing=97.01%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      code:object [missing=97.67%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      coefficient -> @sch_cfb5b693b806
+      communication -> @sch_f6627557b301
+      computational-statistics -> @sch_cd88df004766
+      conditional-probability -> @sch_5ff45c9aab48
+      confidence-interval -> @sch_1bcac1558b87
+      continuous-data -> @sch_c05bd7cdca99
+      correlated-predictors -> @sch_c05bd7cdca99
+      correlation:object [missing=96.27%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      cross-validation:object [missing=98.49%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      data-mining -> @sch_fa0e30abd587
+      data-transformation:object [missing=98.38%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      data-visualization -> @sch_fa0e30abd587
+      dataset:object [missing=98.5%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      descriptive-statistics -> @sch_041bf48410fa
+      dimensionality-reduction:object [missing=99.06%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      distributions:object [missing=96.1%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      dlm -> @sch_9d51315e7b26
+      econometrics -> @sch_19e4755b0d58
+      endogeneity -> @sch_f5cc0af22300
+      environmental-data -> @sch_6b9f1a683e4b
+      error -> @sch_8759a98a0999
+      estimation:object [missing=98.06%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      excel -> @sch_a5d5d72d805b
+      expected-value -> @sch_628044a3a9a8
+      experiment-design -> @sch_2354b268505d
+      factor-analysis:object [missing=98.13%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      feature-selection:object [missing=97.46%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      fitting -> @sch_719c1751aa6e
+      forecasting:object [missing=98.76%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      funnel-plot:object [missing=99.71%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      gam -> @sch_2912cdf9ac20
+      garch -> @sch_8759a98a0999
+      gaussian-mixture -> @sch_0a810508c363
+      gaussian-process -> @sch_382ea06ff411
+      gee -> @sch_f5c1ce3a691d
+      generalized-linear-model:object [missing=98.18%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      geometric-distribution -> @sch_041bf48410fa
+      goodness-of-fit -> @sch_465f98e2d101
+      granger-causality -> @sch_adbe7d6fec3a
+      group-differences:object [missing=98.19%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      growth-mixture-model -> @sch_5dfcb13d53ed
+      heterogeneity:object [missing=98.04%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      hypothesis-testing:object [missing=94.64%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      independence -> @sch_4645ee2481b4
+      inference -> @sch_f5cc0af22300
+      instrumental-variables -> @sch_abf4355714fe
+      inter-rater:object [missing=98.91%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      interaction -> @sch_b9aa9257406e
+      interpretation -> @sch_67ae9c491501
+      intuition:object [missing=98.48%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      irt -> @sch_9d51315e7b26
+      k-means -> @sch_a5d5d72d805b
+      k-nearest-neighbour -> @sch_465f98e2d101
+      kappa -> @sch_4bf33f0b3467
+      kernel-density-estimate -> @sch_f5c1ce3a691d
+      lasso -> @sch_b2f78976df38
+      least-squares:object [missing=98.97%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      likelihood-ratio -> @sch_abf4355714fe
+      likert -> @sch_b801d5df88a2
+      linear-model:object [missing=99.02%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      lme4 -> @sch_eb3ae01cfb24
+      lmer:object [missing=99.31%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      logistic:object [missing=94.85%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      logit -> @sch_b2f78976df38
+      machine-learning:object [missing=93.42%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      mathematical-statistics:object [missing=98.14%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      matlab -> @sch_b9aa9257406e
+      matrix -> @sch_f01eb6dcf8a6
+      matrix-decomposition -> @sch_abf4355714fe
+      maximum-likelihood:object [missing=98.47%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      mcmc -> @sch_2912cdf9ac20
+      mean -> @sch_57049eaf6165
+      mgcv -> @sch_be5a20b79645
+      missing-data -> @sch_719c1751aa6e
+      mixed-effect:object [missing=98.99%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      mixed-model:object [missing=97.66%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      model -> @sch_9c5c43aac7ed
+      model-selection:object [missing=98.29%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      modeling -> @sch_19e4755b0d58
+      multicollinearity -> @sch_e5e76c48f391
+      multiple-comparisons:object [missing=98.56%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      multiple-regression:object [missing=96.88%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      multivariable -> @sch_06e95c27e05b
+      multivariate-analysis -> @sch_1410158198f6
+      naive-bayes -> @sch_be5a20b79645
+      neural-networks:object [missing=98.31%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      nonlinear -> @sch_f01eb6dcf8a6
+      nonlinear-regression -> @sch_e71c8d25ee4f
+      nonparametric -> @sch_e71c8d25ee4f
+      nonparametric-bayes:object [missing=98.59%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      normal-distribution:object [missing=97.48%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      normality -> @sch_06e95c27e05b
+      normalization:object [missing=98.73%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      optimization -> @sch_b801d5df88a2
+      ordered-logit:object [missing=97.96%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      ordinal -> @sch_bfbefd4ebc56
+      outliers -> @sch_cd88df004766
+      p-value -> @sch_5ff45c9aab48
+      package:object [missing=99.17%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      panel-data -> @sch_544d20ee94be
+      pca:object [missing=97.56%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      pdf -> @sch_0a810508c363
+      permutation -> @sch_f01eb6dcf8a6
+      pivot -> @sch_2354b268505d
+      point-estimation:object [missing=99.18%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      point-process -> @sch_544d20ee94be
+      poisson -> @sch_0a810508c363
+      power-law:object [missing=95.65%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      prediction:object [missing=98.93%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      predictive-models:object [missing=98.37%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      prior -> @sch_6b9f1a683e4b
+      probability:object [missing=95.69%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      proportion:object [missing=98.1%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      psychometrics -> @sch_53ca26db6531
+      python:object [missing=98.84%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      quantile-regression:object [missing=96.55%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      queueing:object [missing=96.43%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      r:object [missing=82.7%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      random-effects-model -> @sch_0a810508c363
+      random-forest -> @sch_91c83ed74537
+      random-variable -> @sch_eb3ae01cfb24
+      ranking:object [missing=99.14%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      rapidminer -> @sch_eb3ae01cfb24
+      references:object [missing=98.7%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      regression:object [missing=87.62%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      regression-coefficients -> @sch_adbe7d6fec3a
+      regularization -> @sch_628044a3a9a8
+      repeated-measures -> @sch_1410158198f6
+      resampling -> @sch_382ea06ff411
+      residuals:object [missing=98.95%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      ridge-regression -> @sch_e5e76c48f391
+      robust -> @sch_eb3ae01cfb24
+      sample -> @sch_b76472559530
+      sample-size -> @sch_5dfcb13d53ed
+      sampling:object [missing=98.16%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      sas -> @sch_b2f78976df38
+      scale-invariance -> @sch_2912cdf9ac20
+      scales -> @sch_bcda7c6d8373
+      scores:object [missing=98.72%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      search-theory -> @sch_a2f7d894a9ba
+      self-study:object [missing=95.67%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      sem -> @sch_465f98e2d101
+      semi-supervised -> @sch_b76472559530
+      signal-processing -> @sch_6b9f1a683e4b
+      simulation -> @sch_e71c8d25ee4f
+      skewness -> @sch_adbe7d6fec3a
+      sparse -> @sch_9d51315e7b26
+      spectral-analysis -> @sch_91c83ed74537
+      spss -> @sch_67ae9c491501
+      standard-error -> @sch_f5cc0af22300
+      standardization -> @sch_6b9f1a683e4b
+      stata:object [missing=98.4%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      statistical-control -> @sch_bfbefd4ebc56
+      statistical-significance:object [missing=96.63%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      survey -> @sch_4bf33f0b3467
+      survival:object [missing=98.68%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      svd -> @sch_bf037af7e9fc
+      svm:object [missing=97.23%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      t-test:object [missing=97.55%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      terminology -> @sch_f6627557b301
+      text-mining -> @sch_8ce0b20652ee
+      threshold -> @sch_b76472559530
+      time-series:object [missing=92.69%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      time-varying-covariate:object [missing=93.33%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      train:object [missing=87.5%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      treatment-effect -> @sch_9d51315e7b26
+      updating -> @sch_041bf48410fa
+      value-of-information -> @sch_2912cdf9ac20
+      var -> @sch_bf037af7e9fc
+      variance:object [missing=98.46%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      variance-covariance -> @sch_b76472559530
+      vif -> @sch_b9aa9257406e
+      white-noise -> @sch_515c1ee61577
+      z-statistic -> @sch_a2f7d894a9ba
+      z-test -> @sch_cfb5b693b806
+      keys([amos,consistency,dendrogram,hierarchical,hypergeometric,kaplan-meier,loess,rasch,+4]):object [missing=99.87%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([aggregation,caret,cross-correlation,f-test,learning,poisson-process,seasonality,small-sample]):object [missing=99.8%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([effect-size,igraph,kernel-trick,marginal,mode,negative-binomial,r-squared]):object [missing=99.47%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([deming-regression,eigenvalues,growth-model,integral,mgf,parameterization,tolerance-interval,underdetermined]):object [missing=99.86%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([central-limit-theorem,combination,curve-fitting,density-function,finance,lognormal,markov-process,mutual-information,+3]):object [missing=99.69%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([functional-data-analysis,history,parametric,residual-analysis,two-step-estimation,type-i-errors]):object [missing=99.85%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([association-measure,entropy,genetic-algorithms,intervention-analysis,journals,latent-variable,meta-analysis,model-comparison,+5]):object [missing=99.89%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([coda,decision-theory,hazard,information-retrieval,jags,median,nlme,predictor]):object [missing=99.6%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([bugs,centering,distance,exponential-family,fisher-information,multivariate,polynomial]):object [missing=99.66%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([bonferroni,copula,frequency,java,segmented-regression]):object [missing=99.74%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([bayes,kruskal-wallis,measurement,online,partitioning]):object [missing=99.48%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([bivariate,cross-section,distance-functions,empirical,error-propagation,uncertainty]):object [missing=99.82%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([clinical-trials,dirichlet-process,longitudinal,open-bugs,stan,stochastic-processes,topic-models]):object [missing=99.58%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([best-practices,education,gls,mann-whitney-u-test,multilevel-analysis,web]):object [missing=99.64%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([change-point,glmm,lm,mathematics,multilabel,natural-language,out-of-sample]):object [missing=99.75%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([algorithms,games,joint-distribution,reinforcement-learning,roc,similarities,standard-deviation,summary-statistics,+1]):object [missing=99.5%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([confidence,discrete-data,genetics,laplace-distribution,maximum,rating]):object [missing=99.57%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([arithmetic,censoring,epidemiology,generalized-moments,method-comparison,volatility-forecasting]):object [missing=99.62%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([confounding,convergence,ecology,pearson,reliability]):object [missing=99.53%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([degrees-of-freedom,estimators,fixed-effects-model,interpolation,mixed,networks,non-independent,poisson-regression]):object [missing=99.65%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([augmented-dickey-fuller,blocking,change-scores,delta-method,kullback-leibler,method-of-moments]):object [missing=99.9%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([contingency-tables,cox-model,credible-interval,fishersexact,multidimensional-scaling,multinomial,proof]):object [missing=99.45%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([bayes-network,confirmatory-factor,graph-theory,mse,real-time,supervised-learning]):object [missing=99.77%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([ab-test,coefficient-of-variation,dynamic-regression,kolmogorov-smirnov,rbm]):object [missing=99.81%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([beta,conditional-expectation,contrasts,dirichlet-distribution,glmnet,hidden-markov-model,identifiability,metropolis-hastings,+5]):object [missing=99.7%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([age,bayesian-network,density,gibbs,histogram,measurement-error,population,robust-standard-error]):object [missing=99.76%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([cohens-d,fdr,gradient-descent,hierarchical-bayesian,multiple-imputation,ordered-variables,pivot-table,pls,+8]):object [missing=99.79%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([ica,image-processing,multivariate-regression,rotation,uniform]):object [missing=99.49%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([back-transformation,barplot,control-chart,convolution,directional-statistics,frequentist,large-data,latex,+1]):object [missing=99.83%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([binary,correspondence-analysis,diagnostic,effects,gui,hotelling,lme,loss-functions,+7]):object [missing=99.88%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([approximation,asymptotics,discriminant-analysis,dispersion,gamma-distribution,information-theory,metric,quality-control,+3]):object [missing=99.68%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([breusch-pagan,elastic-net,likelihood,moments,posterior,power,theory,zero-inflation]):object [missing=99.72%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([c++,difference-in-difference,em-algorithm,ensemble,glmer,importance,importance-sampling,minimum,+5]):object [missing=99.78%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([books,matrix-inverse,methodology,stationarity,trend]):object [missing=99.59%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([aic,covariance,exponential,quantiles,weka]):object [missing=99.19%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([clustered-standard-errors,composite,hyperparameter,k-medoids,pcoa,qq-plot,spearman,univariate]):object [missing=99.84%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([conferences,monte-carlo,random-generation,recommender-system,sums-of-squares]):object [missing=99.55%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([hausman,microarray,naive,order-statistics,probabilistic-programming,rayleigh,stepwise-regression,unbalanced-classes]):object [missing=99.67%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([count-data,expectation-maximization,kernel,libsvm,state-space-models]):object [missing=99.36%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+      keys([bernoulli-distribution,bioinformatics,cointegration,heteroscedasticity,power-analysis]):object [missing=99.56%]
+        declared_count -> @sch_33cae01c0fe5
+        tag_name -> @sch_55bd470a62fe
+        threads -> @sch_e34c79c06124
+        wiki_state -> @sch_55bd470a62fe
+  votes:object
+    by_type:object
+      15:object [missing=99.69%;components=@cmp_ea85a7691488]
+        count -> @sch_33cae01c0fe5
+      2:object [missing=90.57%;components=@cmp_ea85a7691488]
+        count -> @sch_33cae01c0fe5
+      3:object [missing=99.23%;components=@cmp_ea85a7691488]
+        count -> @sch_33cae01c0fe5
+      5:object [missing=95.29%;components=@cmp_ea85a7691488]
+        count -> @sch_33cae01c0fe5
+      8:object [missing=99.6%;components=@cmp_ea85a7691488]
+        count -> @sch_33cae01c0fe5
+    state -> @sch_55bd470a62fe
+collection tag_topic_ecosystems
+  _id:objectId
+  identity:object
+    tag_id -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+  threads_by_status_by_year:object
+    accepted_closed:object [missing=80.2%]
+      2010:object [missing=95.26%]
+        threads -> @sch_2e00faca0fba
+      2011:object [missing=85.26%]
+        threads -> @sch_2e00faca0fba
+      2012:object [missing=61.22%]
+        threads -> @sch_2e00faca0fba
+      2013:object [missing=45.18%]
+        threads -> @sch_2e00faca0fba
+      2014:object [missing=51.79%]
+        threads -> @sch_2e00faca0fba
+    accepted_open:object [missing=9.8%]
+      2009:object [missing=99.35%]
+        threads -> @sch_2e00faca0fba
+      2010:object [missing=56.56%]
+        threads -> @sch_2e00faca0fba
+      2011:object [missing=40.13%]
+        threads -> @sch_2e00faca0fba
+      2012:object [missing=27.05%]
+        threads -> @sch_2e00faca0fba
+      2013:object [missing=21.95%]
+        threads -> @sch_2e00faca0fba
+      2014:object [missing=18.07%]
+        threads -> @sch_2e00faca0fba
+    unanswered_closed:object [missing=49.8%]
+      2010:object [missing=91.0%]
+        threads -> @sch_2e00faca0fba
+      2011:object [missing=74.7%]
+        threads -> @sch_2e00faca0fba
+      2012:object [missing=56.77%]
+        threads -> @sch_2e00faca0fba
+      2013:object [missing=42.12%]
+        threads -> @sch_2e00faca0fba
+      2014:object [missing=31.27%]
+        threads -> @sch_2e00faca0fba
+    unanswered_open:object [missing=3.2%]
+      2010:object [missing=70.09%]
+        threads -> @sch_2e00faca0fba
+      2011:object [missing=45.45%]
+        threads -> @sch_2e00faca0fba
+      2012:object [missing=27.79%]
+        threads -> @sch_2e00faca0fba
+      2013:object [missing=16.01%]
+        threads -> @sch_2e00faca0fba
+      2014:object [missing=9.19%]
+        threads -> @sch_2e00faca0fba
+  topic:object
+    count_bucket -> @sch_55bd470a62fe
+    declared_count -> @sch_33cae01c0fe5
+    excerpt_state -> @sch_55bd470a62fe
+    wiki_state -> @sch_55bd470a62fe
+  wiki_posts:object
+    excerpt:object
+      last_activity_at:string [missing=42.2%]
+      post_id:integer [missing=42.2%]
+      score:integer [missing=42.2%]
+      state -> @sch_55bd470a62fe
+    wiki:object
+      last_activity_at:string [missing=42.1%]
+      post_id:integer [missing=42.1%]
+      score:integer [missing=42.1%]
+      state -> @sch_55bd470a62fe
+collection user_reputation_profiles
+  _id:objectId
+  activity:object
+    by_year:object
+      2010:object [missing=95.77%]
+        answer:object [missing=34.15%]
+          count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          score_total -> @sch_33cae01c0fe5
+        comment:object [missing=39.02%]
+          count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          score_total -> @sch_33cae01c0fe5
+        other_post:object [missing=60.0%]
+          count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          score_total -> @sch_33cae01c0fe5
+        question_accepted:object [missing=53.66%]
+          count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          score_total -> @sch_33cae01c0fe5
+        question_open:object [missing=69.23%]
+          count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          score_total -> @sch_33cae01c0fe5
+      2011:object [missing=90.17%]
+        answer:object [missing=62.11%]
+          count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          score_total -> @sch_33cae01c0fe5
+        comment:object [missing=32.65%]
+          count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          score_total -> @sch_33cae01c0fe5
+        other_post:object [missing=94.44%]
+          count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          score_total -> @sch_33cae01c0fe5
+        question_accepted:object [missing=58.95%]
+          count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          score_total -> @sch_33cae01c0fe5
+        question_closed:object [missing=92.19%]
+          count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          score_total -> @sch_33cae01c0fe5
+        question_open:object [missing=45.36%]
+          count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          score_total -> @sch_33cae01c0fe5
+      2012:object [missing=84.31%]
+        answer:object [missing=69.54%]
+          count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          score_total -> @sch_33cae01c0fe5
+        comment:object [missing=30.77%]
+          count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          score_total -> @sch_33cae01c0fe5
+        other_post:object [missing=98.43%]
+          count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          score_total -> @sch_33cae01c0fe5
+        question_accepted:object [missing=60.65%]
+          count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          score_total -> @sch_33cae01c0fe5
+        question_closed:object [missing=91.92%]
+          count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          score_total -> @sch_33cae01c0fe5
+        question_open:object [missing=44.23%]
+          count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          score_total -> @sch_33cae01c0fe5
+      2013:object [missing=76.3%]
+        answer:object [missing=72.22%]
+          count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          score_total -> @sch_33cae01c0fe5
+        comment:object [missing=38.4%]
+          count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          score_total -> @sch_33cae01c0fe5
+        other_post:object [missing=99.46%]
+          count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          score_total -> @sch_33cae01c0fe5
+        question_accepted:object [missing=72.46%]
+          count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          score_total -> @sch_33cae01c0fe5
+        question_closed:object [missing=96.9%]
+          count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          score_total -> @sch_33cae01c0fe5
+        question_open:object [missing=35.02%]
+          count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          score_total -> @sch_33cae01c0fe5
+      2014:object [missing=77.28%]
+        answer:object [missing=78.48%]
+          count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          score_total -> @sch_33cae01c0fe5
+        comment:object [missing=38.33%]
+          count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          score_total -> @sch_33cae01c0fe5
+        other_post:object [missing=98.18%]
+          count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          score_total -> @sch_33cae01c0fe5
+        question_accepted:object [missing=76.34%]
+          count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          score_total -> @sch_33cae01c0fe5
+        question_closed:object [missing=94.67%]
+          count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          score_total -> @sch_33cae01c0fe5
+        question_open:object [missing=33.48%]
+          count -> @sch_33cae01c0fe5
+          presence_state -> @sch_55bd470a62fe
+          score_total -> @sch_33cae01c0fe5
+  badge_ecosystem:object
+    by_name:object
+      Analytical:object [missing=98.88%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Announcer:object [missing=99.34%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Autobiographer:object [missing=88.15%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Benefactor:object [missing=98.55%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Beta:object [missing=99.39%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Booster:object [missing=99.73%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Caucus:object [missing=98.66%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Citizen Patrol:object [missing=97.25%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Civic Duty:object [missing=99.12%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Cleanup -> @sch_3004ad9619e8
+      Commentator:object [missing=94.16%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Constituent:object [missing=99.07%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Copy Editor:object [missing=99.75%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Critic:object [missing=96.81%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Curious:object [missing=97.08%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Custodian:object [missing=97.94%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Deputy -> @sch_f1233c594838
+      Editor:object [missing=77.4%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Electorate -> @sch_bb61006d482a
+      Enlightened:object [missing=98.87%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Enthusiast:object [missing=98.29%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Excavator:object [missing=98.56%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Famous Question:object [missing=98.76%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Fanatic -> @sch_bb61006d482a
+      Favorite Question -> @sch_94f0c6610b95
+      Generalist -> @sch_3004ad9619e8
+      Good Answer -> @sch_e076df10bbd3
+      Good Question -> @sch_e076df10bbd3
+      Great Answer -> @sch_f1233c594838
+      Great Question -> @sch_b8fd6929ed6d
+      Guru -> @sch_94f0c6610b95
+      Informed -> @sch_9457b211ef1b
+      Inquisitive -> @sch_94f0c6610b95
+      Investor -> @sch_9457b211ef1b
+      Mortarboard:object [missing=99.55%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Necromancer:object [missing=98.65%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Nice Answer:object [missing=97.84%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Nice Question:object [missing=95.88%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Notable Question:object [missing=96.04%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Organizer:object [missing=98.18%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Popular Question:object [missing=91.25%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Precognitive:object [missing=99.04%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Promoter:object [missing=97.77%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Pundit:object [missing=98.35%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Quorum:object [missing=98.14%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Reviewer -> @sch_f1233c594838
+      Revival:object [missing=98.12%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Scholar:object [missing=81.29%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Self-Learner:object [missing=99.42%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Stellar Question -> @sch_b8fd6929ed6d
+      Strunk & White -> @sch_bb61006d482a
+      Student:object [missing=61.77%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Suffrage:object [missing=99.5%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Supporter:object [missing=73.92%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Tag Editor:object [missing=99.37%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Taxonomist:object [missing=99.18%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Teacher:object [missing=86.15%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Tumbleweed:object [missing=92.45%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      Vox Populi -> @sch_f1233c594838
+      Yearling:object [missing=95.17%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      r -> @sch_94f0c6610b95
+      regression:object [missing=98.19%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      keys([Altruist,Convention,distributions,Synonymizer,Talkative]):object [missing=99.17%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+      keys([anova,correlation,factor-analysis,hypothesis-testing,likert,Proofreader,Sportsmanship,spss]):object [missing=99.21%;components=@cmp_428ac5f10028]
+        count -> @sch_33cae01c0fe5
+    state -> @sch_55bd470a62fe
+  identity:object
+    account_id -> @sch_33cae01c0fe5
+    display_name -> @sch_55bd470a62fe
+    user_id -> @sch_33cae01c0fe5
+  profile:object
+    age:integer [missing=77.9%]
+    age_state -> @sch_55bd470a62fe
+    created_at -> @sch_55bd470a62fe
+    last_access_at -> @sch_55bd470a62fe
+    location:string [missing=69.4%]
+    location_state -> @sch_55bd470a62fe
+  reputation:object
+    bucket -> @sch_55bd470a62fe
+    down_votes -> @sch_33cae01c0fe5
+    score -> @sch_33cae01c0fe5
+    up_votes -> @sch_33cae01c0fe5
+    views -> @sch_33cae01c0fe5
+definitions subtrees
+  @sch_55bd470a62fe:string
+  @sch_33cae01c0fe5:integer
+  @sch_bac831dbb5dc:object
+    created_at -> @sch_55bd470a62fe
+    related_post_id -> @sch_33cae01c0fe5
+  @sch_c17085a6c719:object
+    accepted_answer_state -> @sch_55bd470a62fe
+    question_id -> @sch_33cae01c0fe5
+    status_bucket -> @sch_55bd470a62fe
+    thread_id -> @sch_55bd470a62fe
+    year -> @sch_55bd470a62fe
+  @sch_e34c79c06124:array
+    [] -> @sch_c17085a6c719
+  @sch_382ea06ff411:object [missing=99.51%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_b1125e7ad949:object [missing=96.49%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_465f98e2d101:object [missing=99.2%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_8ce0b20652ee:object [missing=99.07%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_f6627557b301:object [missing=99.39%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_53ca26db6531:object [missing=99.08%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_041bf48410fa:object [missing=99.54%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_9c5c43aac7ed:object [missing=99.37%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_4bf33f0b3467:object [missing=99.28%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_7fde26246d4d:object [missing=98.98%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_4645ee2481b4:object [missing=98.79%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_c05bd7cdca99:object [missing=99.26%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_57049eaf6165:object [missing=98.81%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_bcda7c6d8373:object [missing=99.23%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_1bcac1558b87:object [missing=98.39%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_abf4355714fe:object [missing=99.41%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_515c1ee61577:object [missing=99.29%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_cfb5b693b806:object [missing=98.21%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_cd88df004766:object [missing=99.34%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_5ff45c9aab48:object [missing=98.96%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_fa0e30abd587:object [missing=97.97%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_9d51315e7b26:object [missing=99.73%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_19e4755b0d58:object [missing=98.8%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_f5cc0af22300:object [missing=99.22%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_6b9f1a683e4b:object [missing=99.24%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_8759a98a0999:object [missing=99.42%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_a5d5d72d805b:object [missing=99.21%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_628044a3a9a8:object [missing=99.44%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_2354b268505d:object [missing=99.09%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_719c1751aa6e:object [missing=99.05%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_2912cdf9ac20:object [missing=99.43%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_0a810508c363:object [missing=99.1%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_f5c1ce3a691d:object [missing=99.63%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_adbe7d6fec3a:object [missing=99.38%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_5dfcb13d53ed:object [missing=98.89%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_b9aa9257406e:object [missing=98.78%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_67ae9c491501:object [missing=98.2%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_b2f78976df38:object [missing=99.33%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_b801d5df88a2:object [missing=98.6%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_eb3ae01cfb24:object [missing=99.4%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_f01eb6dcf8a6:object [missing=99.25%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_be5a20b79645:object [missing=99.32%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_e5e76c48f391:object [missing=99.46%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_06e95c27e05b:object [missing=99.3%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_1410158198f6:object [missing=98.08%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_e71c8d25ee4f:object [missing=99.0%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_bfbefd4ebc56:object [missing=98.92%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_544d20ee94be:object [missing=98.44%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_91c83ed74537:object [missing=98.94%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_b76472559530:object [missing=99.61%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_a2f7d894a9ba:object [missing=94.12%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_bf037af7e9fc:object [missing=99.52%]
+    declared_count -> @sch_33cae01c0fe5
+    tag_name -> @sch_55bd470a62fe
+    threads -> @sch_e34c79c06124
+    wiki_state -> @sch_55bd470a62fe
+  @sch_7cc4d5bdd068:object
+    answer_count -> @sch_33cae01c0fe5
+    question_id -> @sch_33cae01c0fe5
+    score -> @sch_33cae01c0fe5
+    status_bucket -> @sch_55bd470a62fe
+    title -> @sch_55bd470a62fe
+    year -> @sch_55bd470a62fe
+  @sch_2e00faca0fba:array
+    [] -> @sch_7cc4d5bdd068
+  @sch_3004ad9619e8:object [missing=98.41%;components=@cmp_428ac5f10028]
+    count -> @sch_33cae01c0fe5
+  @sch_f1233c594838:object [missing=99.87%;components=@cmp_428ac5f10028]
+    count -> @sch_33cae01c0fe5
+  @sch_bb61006d482a:object [missing=99.62%;components=@cmp_428ac5f10028]
+    count -> @sch_33cae01c0fe5
+  @sch_94f0c6610b95:object [missing=99.65%;components=@cmp_428ac5f10028]
+    count -> @sch_33cae01c0fe5
+  @sch_e076df10bbd3:object [missing=99.3%;components=@cmp_428ac5f10028]
+    count -> @sch_33cae01c0fe5
+  @sch_b8fd6929ed6d:object [missing=99.88%;components=@cmp_428ac5f10028]
+    count -> @sch_33cae01c0fe5
+  @sch_9457b211ef1b:object [missing=97.62%;components=@cmp_428ac5f10028]
+    count -> @sch_33cae01c0fe5
+definitions components
+  @cmp_428ac5f10028:unknown
+    badge_name:string
+    first_awarded_at:string
+    last_awarded_at:string
+  @cmp_ea85a7691488:unknown
+    bounty_total:integer
+    evidence:object
+      source:object
+        columns:array
+          []:string
+        table:string
+    first_vote_date:string
+    known_voter_state:string
+    last_vote_date:string
+    vote_type_id:integer
+  @cmp_2444439081f4:unknown
+    editor_presence_state:string
+    events:array
+      []:object
+        count:integer
+        history_type_id:integer
+        latest_event_at:string
+  @cmp_9ec2262622aa:unknown
+    max_score:integer
+    positive_count:integer
+  @cmp_c5eee548ed74:unknown
+    history_type_id:integer
+    latest_event_at:string

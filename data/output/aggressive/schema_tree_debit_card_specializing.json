@@ -1,0 +1,1280 @@
+{
+  "format": "schema-compression-profiles/aggressive",
+  "format_version": 1,
+  "profile": "aggressive",
+  "database_name": "debit_card_specializing",
+  "source_exact_sha256": "cd8edb2a5127cd21b13d55417c8d10e3ddad7a87031849ca4905a1c7c57a73a3",
+  "source_covering_sha256": "e64bbff2c5ce3bd49e366b58a67e355f51a3723a8b7df55e1027490ef1afa747",
+  "token_budget": 12000,
+  "root": {
+    "collections": {
+      "fuel_customer_spend_profiles": {
+        "field_count": 7,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": true,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "type": "string"
+          },
+          "_provenance": {
+            "properties": {
+              "source_keys": {
+                "properties": {
+                  "CustomerID": {
+                    "type": "integer"
+                  }
+                },
+                "type": "object"
+              },
+              "source_tables": {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              }
+            },
+            "type": "object"
+          },
+          "identity": {
+            "properties": {
+              "currency": {
+                "properties": {
+                  "state": {
+                    "type": "string"
+                  },
+                  "value": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "customer_id": {
+                "type": "integer"
+              },
+              "customer_tags": {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              "segment": {
+                "properties": {
+                  "state": {
+                    "type": "string"
+                  },
+                  "value": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "source_db": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "market_context": {
+            "properties": {
+              "merchant_countries_by_country": {
+                "properties": {
+                  "CZE": {
+                    "missingOrNullPercentage": 98.37,
+                    "properties": {
+                      "gross_total": {
+                        "type": "number"
+                      },
+                      "schema_state": {
+                        "type": "string"
+                      },
+                      "station_ids": {
+                        "items": {
+                          "type": "integer"
+                        },
+                        "type": "array"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          },
+          "schema_state": {
+            "properties": {
+              "customer_segment": {
+                "type": "string"
+              },
+              "external_loyalty_tier": {
+                "type": "string"
+              },
+              "monthly_consumption": {
+                "type": "string"
+              },
+              "transaction_events": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "spend": {
+            "properties": {
+              "consumption_by_month": {
+                "dynamic_key": true,
+                "dynamic_key_format_version": 1,
+                "dynamic_keys": [
+                  {
+                    "example_keys": [
+                      "2012-01"
+                    ],
+                    "key_pattern": "YYYY-MM",
+                    "key_regex": "^\\d{4}-(?:0[1-9]|1[0-2])$",
+                    "observed_key_count": 20,
+                    "value_schema": {
+                      "missingOrNullPercentage": 37.47,
+                      "properties": {
+                        "consumption_total": {
+                          "type": "number"
+                        },
+                        "month_number": {
+                          "type": "string"
+                        },
+                        "periods": {
+                          "items": {
+                            "properties": {
+                              "consumption": {
+                                "type": "number"
+                              },
+                              "consumption_state": {
+                                "type": "string"
+                              },
+                              "source_period": {
+                                "type": "string"
+                              },
+                              "trend_context": {
+                                "properties": {
+                                  "has_pos_sample": {
+                                    "type": "string"
+                                  },
+                                  "period_key": {
+                                    "type": "string"
+                                  }
+                                },
+                                "type": "object"
+                              }
+                            },
+                            "type": "object"
+                          },
+                          "type": "array"
+                        },
+                        "schema_state": {
+                          "type": "string"
+                        },
+                        "transaction_amount_total": {
+                          "type": "number"
+                        },
+                        "transaction_count": {
+                          "type": "integer"
+                        },
+                        "transaction_gross_total": {
+                          "type": "number"
+                        },
+                        "year": {
+                          "type": "string"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "variant_id": "v1"
+                  }
+                ],
+                "type": "object"
+              },
+              "consumption_by_year": {
+                "properties": {
+                  "2012": {
+                    "missingOrNullPercentage": 10.6,
+                    "properties": {
+                      "consumption_total": {
+                        "type": "number"
+                      },
+                      "months": {
+                        "$schemaRef": "sch_63fc03ce46a6"
+                      },
+                      "period_count": {
+                        "type": "integer"
+                      },
+                      "schema_state": {
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "2013": {
+                    "missingOrNullPercentage": 12.4,
+                    "properties": {
+                      "consumption_total": {
+                        "type": "number"
+                      },
+                      "months": {
+                        "$schemaRef": "sch_63fc03ce46a6"
+                      },
+                      "period_count": {
+                        "type": "integer"
+                      },
+                      "schema_state": {
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              },
+              "customer_id": {
+                "type": "integer"
+              },
+              "total_consumption": {
+                "type": "number"
+              }
+            },
+            "type": "object"
+          },
+          "transactions": {
+            "properties": {
+              "basket_by_date": {
+                "properties": {
+                  "2012-08-24": {
+                    "missingOrNullPercentage": 99.02,
+                    "properties": {
+                      "amount_total": {
+                        "type": "number"
+                      },
+                      "payment_total": {
+                        "type": "number"
+                      },
+                      "payments": {
+                        "$schemaRef": "sch_a9365102318e"
+                      },
+                      "schema_state": {
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "2012-08-25": {
+                    "missingOrNullPercentage": 98.94,
+                    "properties": {
+                      "amount_total": {
+                        "type": "number"
+                      },
+                      "payment_total": {
+                        "type": "number"
+                      },
+                      "payments": {
+                        "$schemaRef": "sch_a9365102318e"
+                      },
+                      "schema_state": {
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              },
+              "events": {
+                "items": {
+                  "properties": {
+                    "basket": {
+                      "properties": {
+                        "amount": {
+                          "type": "integer"
+                        },
+                        "amount_state": {
+                          "type": "string"
+                        },
+                        "category": {
+                          "type": "string"
+                        },
+                        "product": {
+                          "$schemaRef": "sch_2772a098cd65"
+                        },
+                        "product_id": {
+                          "type": "integer"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "card": {
+                      "properties": {
+                        "card_id": {
+                          "type": "integer"
+                        },
+                        "state": {
+                          "type": "string"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "merchant_context": {
+                      "properties": {
+                        "country_bucket": {
+                          "type": "string"
+                        },
+                        "segment_bucket": {
+                          "type": "string"
+                        },
+                        "station": {
+                          "$schemaRef": "sch_a3150f5f905d"
+                        },
+                        "station_id": {
+                          "type": "integer"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "occurred_at": {
+                      "properties": {
+                        "date": {
+                          "type": "string"
+                        },
+                        "date_state": {
+                          "type": "string"
+                        },
+                        "month": {
+                          "type": "string"
+                        },
+                        "time": {
+                          "type": "string"
+                        },
+                        "time_state": {
+                          "type": "string"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "payment": {
+                      "$schemaRef": "sch_bc54d98fbcf4"
+                    },
+                    "product_mix_by_category": {
+                      "dynamic_key": true,
+                      "dynamic_key_format_version": 1,
+                      "dynamic_keys": [
+                        {
+                          "example_keys": [
+                            "diesel"
+                          ],
+                          "key_pattern": "CATEGORY",
+                          "key_regex": "^.+$",
+                          "observed_key_count": 5,
+                          "value_schema": {
+                            "missingOrNullPercentage": 71.17,
+                            "properties": {
+                              "items": {
+                                "items": {
+                                  "properties": {
+                                    "description": {
+                                      "type": "string"
+                                    },
+                                    "payment": {
+                                      "properties": {
+                                        "amount": {
+                                          "type": "integer"
+                                        },
+                                        "gross_value": {
+                                          "type": "number"
+                                        },
+                                        "unit_price": {
+                                          "type": "number"
+                                        }
+                                      },
+                                      "type": "object"
+                                    },
+                                    "product_id": {
+                                      "type": "integer"
+                                    }
+                                  },
+                                  "type": "object"
+                                },
+                                "type": "array"
+                              },
+                              "schema_state": {
+                                "type": "string"
+                              }
+                            },
+                            "type": "object"
+                          },
+                          "variant_id": "v1"
+                        }
+                      ],
+                      "type": "object"
+                    },
+                    "transaction_id": {
+                      "type": "integer"
+                    }
+                  },
+                  "type": "object"
+                },
+                "type": "array"
+              },
+              "schema_state": {
+                "type": "string"
+              },
+              "station_buckets_by_station_id": {
+                "dynamic_key": true,
+                "dynamic_key_format_version": 1,
+                "dynamic_keys": [
+                  {
+                    "example_keys": [
+                      "236"
+                    ],
+                    "key_pattern": "INTEGER",
+                    "key_regex": "^\\d+$",
+                    "observed_key_count": 18,
+                    "value_schema": {
+                      "missingOrNullPercentage": 99.55,
+                      "properties": {
+                        "events": {
+                          "items": {
+                            "properties": {
+                              "date": {
+                                "type": "string"
+                              },
+                              "payment": {
+                                "$schemaRef": "sch_bc54d98fbcf4"
+                              },
+                              "product_category": {
+                                "type": "string"
+                              },
+                              "transaction_id": {
+                                "type": "integer"
+                              }
+                            },
+                            "type": "object"
+                          },
+                          "type": "array"
+                        },
+                        "gross_total": {
+                          "type": "number"
+                        },
+                        "schema_state": {
+                          "type": "string"
+                        },
+                        "visit_count": {
+                          "type": "integer"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "variant_id": "v1"
+                  }
+                ],
+                "type": "object"
+              }
+            },
+            "type": "object"
+          }
+        },
+        "total_documents": 32461
+      },
+      "fuel_product_payment_timeline": {
+        "field_count": 6,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": false,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "type": "string"
+          },
+          "_provenance": {
+            "properties": {
+              "source_keys": {
+                "properties": {
+                  "ProductID": {
+                    "type": "integer"
+                  }
+                },
+                "type": "object"
+              },
+              "source_tables": {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              }
+            },
+            "type": "object"
+          },
+          "identity": {
+            "properties": {
+              "category": {
+                "type": "string"
+              },
+              "description": {
+                "type": "string"
+              },
+              "description_state": {
+                "type": "string"
+              },
+              "product_id": {
+                "type": "integer"
+              },
+              "source_db": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "market_reach": {
+            "properties": {
+              "countries_by_country": {
+                "properties": {
+                  "CZE": {
+                    "missingOrNullPercentage": 96.01,
+                    "properties": {
+                      "gross_total": {
+                        "type": "number"
+                      },
+                      "schema_state": {
+                        "type": "string"
+                      },
+                      "station_count": {
+                        "type": "integer"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "SVK": {
+                    "missingOrNullPercentage": 98.94,
+                    "properties": {
+                      "gross_total": {
+                        "type": "number"
+                      },
+                      "schema_state": {
+                        "type": "string"
+                      },
+                      "station_count": {
+                        "type": "integer"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              },
+              "station_segments_by_segment": {
+                "properties": {
+                  "Discount": {
+                    "missingOrNullPercentage": 97.47,
+                    "properties": {
+                      "schema_state": {
+                        "type": "string"
+                      },
+                      "station_buckets_by_station_id": {
+                        "dynamic_key": true,
+                        "dynamic_key_format_version": 1,
+                        "dynamic_keys": [
+                          {
+                            "example_keys": [
+                              "104"
+                            ],
+                            "key_pattern": "INTEGER",
+                            "key_regex": "^\\d+$",
+                            "observed_key_count": 36,
+                            "value_schema": {
+                              "items": {
+                                "$schemaRef": "sch_1477377f03c5"
+                              },
+                              "missingOrNullPercentage": 82.67,
+                              "type": "array"
+                            },
+                            "variant_id": "v1"
+                          }
+                        ],
+                        "type": "object"
+                      },
+                      "transaction_count": {
+                        "type": "integer"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "Noname": {
+                    "missingOrNullPercentage": 97.68,
+                    "properties": {
+                      "schema_state": {
+                        "type": "string"
+                      },
+                      "station_buckets_by_station_id": {
+                        "dynamic_key": true,
+                        "dynamic_key_format_version": 1,
+                        "dynamic_keys": [
+                          {
+                            "example_keys": [
+                              "89"
+                            ],
+                            "key_pattern": "INTEGER",
+                            "key_regex": "^\\d+$",
+                            "observed_key_count": 73,
+                            "value_schema": {
+                              "items": {
+                                "$schemaRef": "sch_1477377f03c5"
+                              },
+                              "missingOrNullPercentage": 83.81,
+                              "type": "array"
+                            },
+                            "variant_id": "v1"
+                          }
+                        ],
+                        "type": "object"
+                      },
+                      "transaction_count": {
+                        "type": "integer"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "Other": {
+                    "missingOrNullPercentage": 99.12,
+                    "properties": {
+                      "schema_state": {
+                        "type": "string"
+                      },
+                      "station_buckets_by_station_id": {
+                        "dynamic_key": true,
+                        "dynamic_key_format_version": 1,
+                        "dynamic_keys": [
+                          {
+                            "example_keys": [
+                              "264"
+                            ],
+                            "key_pattern": "INTEGER",
+                            "key_regex": "^\\d+$",
+                            "observed_key_count": 15,
+                            "value_schema": {
+                              "items": {
+                                "$schemaRef": "sch_1477377f03c5"
+                              },
+                              "missingOrNullPercentage": 47.56,
+                              "type": "array"
+                            },
+                            "variant_id": "v1"
+                          }
+                        ],
+                        "type": "object"
+                      },
+                      "transaction_count": {
+                        "type": "integer"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "Premium": {
+                    "missingOrNullPercentage": 95.6,
+                    "properties": {
+                      "schema_state": {
+                        "type": "string"
+                      },
+                      "station_buckets_by_station_id": {
+                        "dynamic_key": true,
+                        "dynamic_key_format_version": 1,
+                        "dynamic_keys": [
+                          {
+                            "example_keys": [
+                              "48"
+                            ],
+                            "key_pattern": "INTEGER",
+                            "key_regex": "^\\d+$",
+                            "observed_key_count": 234,
+                            "value_schema": {
+                              "items": {
+                                "$schemaRef": "sch_1477377f03c5"
+                              },
+                              "missingOrNullPercentage": 88.68,
+                              "type": "array"
+                            },
+                            "variant_id": "v1"
+                          }
+                        ],
+                        "properties": {
+                          "1944": {
+                            "items": {
+                              "$schemaRef": "sch_1477377f03c5"
+                            },
+                            "missingOrNullPercentage": 87.5,
+                            "type": "array"
+                          },
+                          "2074": {
+                            "items": {
+                              "$schemaRef": "sch_1477377f03c5"
+                            },
+                            "missingOrNullPercentage": 94.12,
+                            "type": "array"
+                          },
+                          "2099": {
+                            "items": {
+                              "$schemaRef": "sch_1477377f03c5"
+                            },
+                            "missingOrNullPercentage": 90.0,
+                            "type": "array"
+                          }
+                        },
+                        "type": "object"
+                      },
+                      "transaction_count": {
+                        "type": "integer"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "Value_for_money": {
+                    "missingOrNullPercentage": 97.46,
+                    "properties": {
+                      "schema_state": {
+                        "type": "string"
+                      },
+                      "station_buckets_by_station_id": {
+                        "dynamic_key": true,
+                        "dynamic_key_format_version": 1,
+                        "dynamic_keys": [
+                          {
+                            "example_keys": [
+                              "94"
+                            ],
+                            "key_pattern": "INTEGER",
+                            "key_regex": "^\\d+$",
+                            "observed_key_count": 76,
+                            "value_schema": {
+                              "items": {
+                                "$schemaRef": "sch_1477377f03c5"
+                              },
+                              "missingOrNullPercentage": 84.3,
+                              "type": "array"
+                            },
+                            "variant_id": "v1"
+                          }
+                        ],
+                        "type": "object"
+                      },
+                      "transaction_count": {
+                        "type": "integer"
+                      }
+                    },
+                    "type": "object"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          },
+          "payment_timeline": {
+            "properties": {
+              "by_station_id": {
+                "dynamic_key": true,
+                "dynamic_key_format_version": 1,
+                "dynamic_keys": [
+                  {
+                    "example_keys": [
+                      "48"
+                    ],
+                    "key_pattern": "INTEGER",
+                    "key_regex": "^\\d+$",
+                    "observed_key_count": 434,
+                    "value_schema": {
+                      "items": {
+                        "$schemaRef": "sch_1477377f03c5"
+                      },
+                      "missingOrNullPercentage": 99.55,
+                      "type": "array"
+                    },
+                    "variant_id": "v1"
+                  }
+                ],
+                "properties": {
+                  "1944": {
+                    "items": {
+                      "$schemaRef": "sch_1477377f03c5"
+                    },
+                    "missingOrNullPercentage": 99.6,
+                    "type": "array"
+                  },
+                  "2074": {
+                    "items": {
+                      "$schemaRef": "sch_1477377f03c5"
+                    },
+                    "missingOrNullPercentage": 99.76,
+                    "type": "array"
+                  },
+                  "2099": {
+                    "items": {
+                      "$schemaRef": "sch_1477377f03c5"
+                    },
+                    "missingOrNullPercentage": 99.64,
+                    "type": "array"
+                  }
+                },
+                "type": "object"
+              },
+              "events": {
+                "items": {
+                  "properties": {
+                    "card_id": {
+                      "type": "integer"
+                    },
+                    "customer_id": {
+                      "type": "integer"
+                    },
+                    "date": {
+                      "type": "string"
+                    },
+                    "payment": {
+                      "$schemaRef": "sch_bc54d98fbcf4"
+                    },
+                    "station": {
+                      "$schemaRef": "sch_a3150f5f905d"
+                    },
+                    "time": {
+                      "type": "string"
+                    },
+                    "transaction_id": {
+                      "type": "integer"
+                    }
+                  },
+                  "type": "object"
+                },
+                "type": "array"
+              }
+            },
+            "type": "object"
+          },
+          "schema_state": {
+            "properties": {
+              "description": {
+                "type": "string"
+              },
+              "external_product_taxonomy": {
+                "type": "string"
+              },
+              "transactions": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          }
+        },
+        "total_documents": 591
+      },
+      "fuel_station_market_catalog": {
+        "field_count": 8,
+        "has_array_of_objects": true,
+        "has_multi_array_paths": false,
+        "has_objects": true,
+        "schema": {
+          "_id": {
+            "type": "string"
+          },
+          "_provenance": {
+            "properties": {
+              "source_keys": {
+                "properties": {
+                  "GasStationID": {
+                    "type": "integer"
+                  }
+                },
+                "type": "object"
+              },
+              "source_tables": {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              }
+            },
+            "type": "object"
+          },
+          "customers_by_segment": {
+            "properties": {
+              "unknown_customer_segment": {
+                "items": {
+                  "properties": {
+                    "customer_id": {
+                      "type": "integer"
+                    },
+                    "date": {
+                      "type": "string"
+                    },
+                    "payment": {
+                      "$schemaRef": "sch_4efced146f33"
+                    },
+                    "transaction_id": {
+                      "type": "integer"
+                    }
+                  },
+                  "type": "object"
+                },
+                "type": "array"
+              }
+            },
+            "type": "object"
+          },
+          "identity": {
+            "properties": {
+              "chain_id": {
+                "type": "integer"
+              },
+              "chain_state": {
+                "type": "string"
+              },
+              "source_db": {
+                "type": "string"
+              },
+              "station_id": {
+                "type": "integer"
+              }
+            },
+            "type": "object"
+          },
+          "merchant_dimension": {
+            "properties": {
+              "chain_segment_key": {
+                "type": "string"
+              },
+              "country": {
+                "type": "string"
+              },
+              "country_state": {
+                "type": "string"
+              },
+              "regional_key": {
+                "type": "string"
+              },
+              "segment": {
+                "type": "string"
+              },
+              "segment_state": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "product_mix_by_category": {
+            "dynamic_key": true,
+            "dynamic_key_format_version": 1,
+            "dynamic_keys": [
+              {
+                "example_keys": [
+                  "autokosmet_"
+                ],
+                "key_pattern": "CATEGORY",
+                "key_regex": "^.+$",
+                "observed_key_count": 11,
+                "value_schema": {
+                  "missingOrNullPercentage": 98.8,
+                  "properties": {
+                    "gross_total": {
+                      "type": "number"
+                    },
+                    "items": {
+                      "items": {
+                        "properties": {
+                          "payment": {
+                            "$schemaRef": "sch_4efced146f33"
+                          },
+                          "product": {
+                            "$schemaRef": "sch_2772a098cd65"
+                          },
+                          "transaction_id": {
+                            "type": "integer"
+                          }
+                        },
+                        "type": "object"
+                      },
+                      "type": "array"
+                    },
+                    "schema_state": {
+                      "type": "string"
+                    },
+                    "transaction_count": {
+                      "type": "integer"
+                    }
+                  },
+                  "type": "object"
+                },
+                "variant_id": "v1"
+              }
+            ],
+            "type": "object"
+          },
+          "schema_state": {
+            "properties": {
+              "chain_id": {
+                "type": "string"
+              },
+              "external_merchant_rating": {
+                "type": "string"
+              },
+              "transactions": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "transactions_by_date": {
+            "properties": {
+              "2012-08-24": {
+                "missingOrNullPercentage": 97.1,
+                "properties": {
+                  "payments": {
+                    "$schemaRef": "sch_bdffd93b5ad4"
+                  },
+                  "schema_state": {
+                    "type": "string"
+                  },
+                  "transaction_count": {
+                    "type": "integer"
+                  }
+                },
+                "type": "object"
+              },
+              "2012-08-25": {
+                "missingOrNullPercentage": 95.9,
+                "properties": {
+                  "payments": {
+                    "$schemaRef": "sch_bdffd93b5ad4"
+                  },
+                  "schema_state": {
+                    "type": "string"
+                  },
+                  "transaction_count": {
+                    "type": "integer"
+                  }
+                },
+                "type": "object"
+              },
+              "2012-08-26": {
+                "missingOrNullPercentage": 99.07,
+                "properties": {
+                  "payments": {
+                    "$schemaRef": "sch_bdffd93b5ad4"
+                  },
+                  "schema_state": {
+                    "type": "string"
+                  },
+                  "transaction_count": {
+                    "type": "integer"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          }
+        },
+        "total_documents": 5716
+      }
+    },
+    "database_name": "debit_card_specializing",
+    "total_collections": 3
+  },
+  "definitions": {
+    "subtrees": {
+      "sch_63fc03ce46a6": {
+        "items": {
+          "properties": {
+            "consumption": {
+              "type": "number"
+            },
+            "month": {
+              "type": "string"
+            },
+            "state": {
+              "type": "string"
+            }
+          },
+          "type": "object"
+        },
+        "type": "array"
+      },
+      "sch_bc54d98fbcf4": {
+        "properties": {
+          "amount": {
+            "type": "integer"
+          },
+          "amount_state": {
+            "type": "string"
+          },
+          "gross_value": {
+            "type": "number"
+          },
+          "price_state": {
+            "type": "string"
+          },
+          "unit_price": {
+            "type": "number"
+          }
+        },
+        "type": "object"
+      },
+      "sch_2772a098cd65": {
+        "properties": {
+          "category": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "product_id": {
+            "type": "integer"
+          },
+          "state": {
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "sch_a3150f5f905d": {
+        "properties": {
+          "chain_id": {
+            "type": "integer"
+          },
+          "country": {
+            "type": "string"
+          },
+          "segment": {
+            "type": "string"
+          },
+          "state": {
+            "type": "string"
+          },
+          "station_id": {
+            "type": "integer"
+          }
+        },
+        "type": "object"
+      },
+      "sch_d49eff825008": {
+        "properties": {
+          "payment": {
+            "$schemaRef": "sch_bc54d98fbcf4"
+          },
+          "product": {
+            "$schemaRef": "sch_2772a098cd65"
+          },
+          "station": {
+            "$schemaRef": "sch_a3150f5f905d"
+          },
+          "time": {
+            "type": "string"
+          },
+          "transaction_id": {
+            "type": "integer"
+          }
+        },
+        "type": "object"
+      },
+      "sch_a9365102318e": {
+        "items": {
+          "$schemaRef": "sch_d49eff825008"
+        },
+        "type": "array"
+      },
+      "sch_1477377f03c5": {
+        "properties": {
+          "customer_id": {
+            "type": "integer"
+          },
+          "date": {
+            "type": "string"
+          },
+          "payment": {
+            "$schemaRef": "sch_bc54d98fbcf4"
+          },
+          "station": {
+            "$schemaRef": "sch_a3150f5f905d"
+          },
+          "transaction_id": {
+            "type": "integer"
+          }
+        },
+        "type": "object"
+      },
+      "sch_4efced146f33": {
+        "properties": {
+          "amount": {
+            "type": "integer"
+          },
+          "gross_value": {
+            "type": "number"
+          },
+          "state": {
+            "type": "string"
+          },
+          "unit_price": {
+            "type": "number"
+          }
+        },
+        "type": "object"
+      },
+      "sch_c8a635afeeb3": {
+        "properties": {
+          "card_id": {
+            "type": "integer"
+          },
+          "customer_id": {
+            "type": "integer"
+          },
+          "payment": {
+            "$schemaRef": "sch_4efced146f33"
+          },
+          "product": {
+            "$schemaRef": "sch_2772a098cd65"
+          },
+          "transaction_id": {
+            "type": "integer"
+          }
+        },
+        "type": "object"
+      },
+      "sch_bdffd93b5ad4": {
+        "items": {
+          "$schemaRef": "sch_c8a635afeeb3"
+        },
+        "type": "array"
+      }
+    }
+  },
+  "omissions": {
+    "count": 2,
+    "by_collection": {
+      "fuel_customer_spend_profiles": 1,
+      "fuel_product_payment_timeline": 1
+    }
+  },
+  "validation": {
+    "budget_met": true,
+    "output_estimated_tokens": 5928,
+    "token_budget": 12000
+  },
+  "metrics": {
+    "source_covering_compact_bytes": 29817,
+    "output_compact_bytes": 15617,
+    "source_covering_estimated_tokens": 9181,
+    "expanded_covering_estimated_tokens": 22203,
+    "root_estimated_tokens_after_projection": 9669,
+    "output_estimated_tokens": 5928,
+    "omitted_paths": 2,
+    "subtree_definitions": 10,
+    "dynamic_key_groups": 10,
+    "exact_key_groups": 0,
+    "schema_references": 28,
+    "component_references": 0,
+    "template_references": 0,
+    "schema_nodes": 255,
+    "explicit_properties": 198
+  }
+}
