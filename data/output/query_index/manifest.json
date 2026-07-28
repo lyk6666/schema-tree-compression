@@ -1,0 +1,141 @@
+{
+  "format": "groundwork-schema-index/v1",
+  "fts_index_version": "2",
+  "generated_at": "2026-07-28T04:23:33.792372+00:00",
+  "profile_directory": "D:\\Natural_Language_Queries\\Schema Compression Profiles\\data\\output\\covering",
+  "database_count": 11,
+  "databases": {
+    "california_schools": {
+      "profile_file": "schema_tree_california_schools.json",
+      "profile_sha256": "bccc73b95e85f4606c321daf09fbace58ff1d72326aaa38dc36f0820366fccd4",
+      "profile_size": 469280,
+      "profile_mtime_ns": 1784345783586003000,
+      "path_count": 5695,
+      "collection_count": 3,
+      "paths_file": "california_schools.paths.jsonl",
+      "paths_sha256": "efeb96e1b96a2b78128ed26548c175ae4fff24abf94691c5b000aa172d2cf544",
+      "fts_file": "california_schools.fts.sqlite3",
+      "fts_sha256": "d6021d35fc8dd1d4d7416ea474f7a40f256232881438eb0f6241a9e2613e4d5e"
+    },
+    "card_games": {
+      "profile_file": "schema_tree_card_games.json",
+      "profile_sha256": "2c6e97e64ab98d2b0ef702ff7cdc9c3c4ce76af3f1a73c730cd2be183c4ce569",
+      "profile_size": 27646,
+      "profile_mtime_ns": 1784345884239924400,
+      "path_count": 186,
+      "collection_count": 2,
+      "paths_file": "card_games.paths.jsonl",
+      "paths_sha256": "9f5144d6f82672dd8569ae50faa5c68bad28b7eda32a238e13ec485f11c69fcb",
+      "fts_file": "card_games.fts.sqlite3",
+      "fts_sha256": "59678c571cadbae5929ca4de0582e8766a98f74774895e7affcc14db99a7c589"
+    },
+    "codebase_community": {
+      "profile_file": "schema_tree_codebase_community.json",
+      "profile_sha256": "56f2b9c798b01fe5bf977712c4285006378c6ec9c98a9dc4e04b0a6f647e9a90",
+      "profile_size": 46596,
+      "profile_mtime_ns": 1784345784131367000,
+      "path_count": 263,
+      "collection_count": 3,
+      "paths_file": "codebase_community.paths.jsonl",
+      "paths_sha256": "fbc2ded105ce0e6e56cbf4026833412abc77621b5b0cec9f19539a9815384eda",
+      "fts_file": "codebase_community.fts.sqlite3",
+      "fts_sha256": "9c78e211da53d85e1766c997ed03293c75c6adf6e55ffe9428c02f5e03fd43ca"
+    },
+    "debit_card_specializing": {
+      "profile_file": "schema_tree_debit_card_specializing.json",
+      "profile_sha256": "7a1c8471ac13747aaa419ea855733ed56fa0287db584511cf1717459bfbd5b6a",
+      "profile_size": 70738,
+      "profile_mtime_ns": 1784345785617364600,
+      "path_count": 977,
+      "collection_count": 3,
+      "paths_file": "debit_card_specializing.paths.jsonl",
+      "paths_sha256": "8d50fcaf2ef151abf54cadd0842b1de61cfd40b6a27b9c5a05ae24de93a7277b",
+      "fts_file": "debit_card_specializing.fts.sqlite3",
+      "fts_sha256": "b0e7414e167f770ab044ef9c9899e96294abb9f4b3c9e6f88fb8d93de7c19089"
+    },
+    "european_football_2": {
+      "profile_file": "schema_tree_european_football_2.json",
+      "profile_sha256": "9e3736354e99f1377a564684f6196cdce771904845e3fa98ef760d13dc981406",
+      "profile_size": 55997,
+      "profile_mtime_ns": 1784345786009270700,
+      "path_count": 536,
+      "collection_count": 4,
+      "paths_file": "european_football_2.paths.jsonl",
+      "paths_sha256": "5f5ad03b79e256687980c26ce0a16b8d670dc5a2ef9dbc03e39088ce44e3806b",
+      "fts_file": "european_football_2.fts.sqlite3",
+      "fts_sha256": "61cb87eea5a99084f1c7f5fac331bd937045c752de03ee386bab133848ddde2b"
+    },
+    "financial": {
+      "profile_file": "schema_tree_financial.json",
+      "profile_sha256": "03600ed62a747dafa1512dcc6e187a408401eeb560d3879bdc4ca70c87787e4b",
+      "profile_size": 243220,
+      "profile_mtime_ns": 1784345792939060700,
+      "path_count": 3357,
+      "collection_count": 4,
+      "paths_file": "financial.paths.jsonl",
+      "paths_sha256": "c19aa555cbc29e6a8ea294d5cc2fb27aa82e00e8f818a6465db357eaa503cc13",
+      "fts_file": "financial.fts.sqlite3",
+      "fts_sha256": "e5ea6ba59c321facfef9843727c87fe9795b8e5064c935aefd5831bb7de72701"
+    },
+    "formula_1": {
+      "profile_file": "schema_tree_formula_1.json",
+      "profile_sha256": "6d27c98e24c76e472819812d1a582eb7ad6113513c1d90aad3f49645b764740d",
+      "profile_size": 58529,
+      "profile_mtime_ns": 1784599029650110900,
+      "path_count": 326,
+      "collection_count": 2,
+      "paths_file": "formula_1.paths.jsonl",
+      "paths_sha256": "cfb23d9fddaff8c24002639e41f626f42b9e1c1fecdb8bb35206590b6172cfc3",
+      "fts_file": "formula_1.fts.sqlite3",
+      "fts_sha256": "ae2b1c56c0243dcfa55aba2ad41bcabc8cf53f7d419d1c95270e4a81481d406c"
+    },
+    "student_club": {
+      "profile_file": "schema_tree_student_club.json",
+      "profile_sha256": "a1b84019d2854b54d17bfff839176a2cf1133f388370453c90e24aee3f10f4ff",
+      "profile_size": 42354,
+      "profile_mtime_ns": 1784345794989557500,
+      "path_count": 276,
+      "collection_count": 2,
+      "paths_file": "student_club.paths.jsonl",
+      "paths_sha256": "aeaeb84624f52d00e0b794aad2f9990afcb7d19e8a23cfc9702a94cfa5c73d47",
+      "fts_file": "student_club.fts.sqlite3",
+      "fts_sha256": "09995cffd94e11684c188913919378bf5dabed9266ba40fbe81a2b7eff0ead6c"
+    },
+    "superhero": {
+      "profile_file": "schema_tree_superhero.json",
+      "profile_sha256": "2cb53a5df8dee21a49b718559fff9479a1d30ff7c9306f050b0f10dd74a95a04",
+      "profile_size": 48458,
+      "profile_mtime_ns": 1784345795108309800,
+      "path_count": 393,
+      "collection_count": 4,
+      "paths_file": "superhero.paths.jsonl",
+      "paths_sha256": "f5339415b8e69704504f54f7ed78eb0c1f32241cb2b1451ad2f56069c2bed2d8",
+      "fts_file": "superhero.fts.sqlite3",
+      "fts_sha256": "2ac9253aeef1ca7fb25e0ff18152a5419f26593a44b13e68ef7a98fd155af4f8"
+    },
+    "thrombosis_prediction": {
+      "profile_file": "schema_tree_thrombosis_prediction.json",
+      "profile_sha256": "22b5469158b6ff632e75382775597d10c8cf314d0f51ca103faf19444595c7fa",
+      "profile_size": 82237,
+      "profile_mtime_ns": 1784345795705671200,
+      "path_count": 535,
+      "collection_count": 3,
+      "paths_file": "thrombosis_prediction.paths.jsonl",
+      "paths_sha256": "74c76cf0544fca0dfe3d52e0a8faba08918c0c476cc58187f02ff15141dea33c",
+      "fts_file": "thrombosis_prediction.fts.sqlite3",
+      "fts_sha256": "3ecc3c6b03e98b08307422d9c6765065bd6d264081391fee3d9f9962ece3785f"
+    },
+    "toxicology": {
+      "profile_file": "schema_tree_toxicology.json",
+      "profile_sha256": "99886da54995f10e18d0887d9eeb0d70e7ad480972bbc26fe10bc8145d902d84",
+      "profile_size": 19934,
+      "profile_mtime_ns": 1784345799294950300,
+      "path_count": 190,
+      "collection_count": 2,
+      "paths_file": "toxicology.paths.jsonl",
+      "paths_sha256": "73cd07bb34296b20a2ff6b7c6ea117cb406156ba3b38d5d03727a585a85e421c",
+      "fts_file": "toxicology.fts.sqlite3",
+      "fts_sha256": "2efe78774b22ee46e2cc14ae6cb66a2fd544d0d955544152aa01d04bdb887212"
+    }
+  }
+}
